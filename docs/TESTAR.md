@@ -40,7 +40,7 @@ npm test
 
 ## 4. Publicar
 
-O Cloudflare Workers Builds compila, roda os testes e publica em `mcp.ifsc.forum` a cada push no branch `feat/bases-sem-api` (configuração no `wrangler.toml`). Depois do merge, o gatilho passa para a `main`. O domínio só pode receber publicação com o aplicativo do Access criado.
+O Cloudflare Workers Builds compila, roda os testes e publica em `mcp.ifsc.forum` a cada push na `main` (configuração no `wrangler.toml`). O domínio só pode receber publicação com o aplicativo do Access criado.
 
 ## 5. Varredura de mais cidades (GitHub Actions)
 
