@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4201703",
+  "nome": "Ascurra",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.ascurra.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://ascurra.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T14:34:17+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
