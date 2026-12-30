@@ -198,7 +198,7 @@ jobs:
     name: Notify deployment status
     runs-on: [self-hosted, linux, x64, dadosbr-ubuntu-24.04]
     needs: deploy
-    if: always()
+    if: always() && github.repository == 'cristianoaredes/mcp-dadosbr'
 
     steps:
       - name: Notify success
