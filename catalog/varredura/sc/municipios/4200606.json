@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4200606",
+  "nome": "Águas Mornas",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.aguasmornas.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://aguasmornas.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T01:34:45+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

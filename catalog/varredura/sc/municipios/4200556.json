@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4200556",
+  "nome": "Águas Frias",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.aguasfrias.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://aguasfrias.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T01:34:23+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

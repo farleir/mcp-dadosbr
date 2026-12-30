@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4200408",
+  "nome": "Água Doce",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.aguadoce.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://aguadoce.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T01:33:41+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
