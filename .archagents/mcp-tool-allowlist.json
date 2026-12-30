@@ -331,6 +331,28 @@
       "rationale": "Read-only fixed-HTTPS IBGE Agregados v3 query validated by IbgeIndicadoresSchema.strict() with strict 2- or 7-digit IBGE code regex.",
       "network_access": "external-https",
       "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-30",
+      "name": "catalogo_buscar",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "Find where a public dataset is, in a bundled catalogue of sources.",
+      "rationale": "Read-only search over data bundled with the server; no network access.",
+      "network_access": "none",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-31",
+      "name": "catalogo_detalhar",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "Details of one bundled catalogue item.",
+      "rationale": "Read-only search over data bundled with the server; no network access.",
+      "network_access": "none",
+      "api_key_env": null
     }
   ]
 }

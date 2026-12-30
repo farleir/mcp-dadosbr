@@ -1,21 +1,14 @@
 /**
  * Catálogo de fontes sem API (planilhas, PDFs, páginas de transparência): diz onde o dado está.
  */
-import { z } from "zod";
+import type { z } from "zod";
 import { criarBusca } from "../catalogo/busca.js";
 import { CATALOGO } from "../catalogo/dados.js";
 import { registerTool } from "../core/registry.js";
+import { CatalogoBuscarSchema, CatalogoDetalharSchema } from "../core/tool-schemas.js";
 
 let busca: ReturnType<typeof criarBusca> | undefined;
 const catalogo = () => (busca ??= criarBusca(CATALOGO));
-
-const BuscarSchema = z
-  .object({
-    pergunta: z.string().trim().min(2).max(500),
-    limite: z.number().int().min(1).max(15).optional(),
-  })
-  .strict();
-const DetalharSchema = z.object({ id: z.string().min(3).max(300) }).strict();
 
 export function registerCatalogoTools(): void {
   registerTool({
@@ -31,9 +24,9 @@ export function registerCatalogoTools(): void {
       },
       required: ["pergunta"],
     },
-    zodSchema: BuscarSchema,
+    zodSchema: CatalogoBuscarSchema,
     execute: async (args) => {
-      const { pergunta, limite = 5 } = args as z.infer<typeof BuscarSchema>;
+      const { pergunta, limite = 5 } = args as z.infer<typeof CatalogoBuscarSchema>;
       const { municipios, itens } = catalogo().buscar(pergunta, limite);
       return {
         ok: true,
@@ -63,9 +56,9 @@ export function registerCatalogoTools(): void {
       properties: { id: { type: "string", description: "Campo id de um resultado de catalogo_buscar." } },
       required: ["id"],
     },
-    zodSchema: DetalharSchema,
+    zodSchema: CatalogoDetalharSchema,
     execute: async (args) => {
-      const item = catalogo().detalhar((args as z.infer<typeof DetalharSchema>).id);
+      const item = catalogo().detalhar((args as z.infer<typeof CatalogoDetalharSchema>).id);
       return item
         ? { ok: true, data: item }
         : { ok: false, error: "Item não encontrado. Use o id devolvido por catalogo_buscar." };

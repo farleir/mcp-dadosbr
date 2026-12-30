@@ -265,6 +265,15 @@ export const StrategicOsintPromptSchema = z.object({
   context: z.string().trim().max(2000).optional(),
 });
 
+export const CatalogoBuscarSchema = z
+  .object({
+    pergunta: z.string().trim().min(2).max(500),
+    limite: z.number().int().min(1).max(15).optional(),
+  })
+  .strict();
+
+export const CatalogoDetalharSchema = z.object({ id: z.string().min(3).max(300) }).strict();
+
 export const TOOL_SCHEMAS: Record<string, ZodType> = {
   cnpj_lookup: CnpjLookupSchema,
   cep_lookup: CepLookupSchema,
@@ -295,4 +304,6 @@ export const TOOL_SCHEMAS: Record<string, ZodType> = {
   feriados_ddd_lookup: FeriadosDddSchema,
   bcb_olinda: BcbOlindaSchema,
   ibge_indicadores: IbgeIndicadoresSchema,
+  catalogo_buscar: CatalogoBuscarSchema,
+  catalogo_detalhar: CatalogoDetalharSchema,
 };
