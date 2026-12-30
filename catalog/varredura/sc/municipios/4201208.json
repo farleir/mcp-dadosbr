@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4201208",
+  "nome": "Antônio Carlos",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.antoniocarlos.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://antoniocarlos.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T14:32:12+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

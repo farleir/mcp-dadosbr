@@ -1,0 +1,3253 @@
+{
+ "uf": "SC",
+ "gerado_em": "2026-12-30T01:32:15+00:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/SC/municipios",
+ "nota": "Candidatos seguem o padrão <nome>.<uf>.gov.br e são conferidos na varredura. Corrija em portais.json.",
+ "municipios": [
+  {
+   "codigo_ibge": "4200051",
+   "nome": "Abdon Batista",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.abdonbatista.sc.gov.br/",
+    "https://abdonbatista.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200101",
+   "nome": "Abelardo Luz",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.abelardoluz.sc.gov.br/",
+    "https://abelardoluz.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200200",
+   "nome": "Agrolândia",
+   "uf": "SC",
+   "microrregiao": "Ituporanga",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.agrolandia.sc.gov.br/",
+    "https://agrolandia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200309",
+   "nome": "Agronômica",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.agronomica.sc.gov.br/",
+    "https://agronomica.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200408",
+   "nome": "Água Doce",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.aguadoce.sc.gov.br/",
+    "https://aguadoce.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200507",
+   "nome": "Águas de Chapecó",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.aguasdechapeco.sc.gov.br/",
+    "https://aguasdechapeco.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200556",
+   "nome": "Águas Frias",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.aguasfrias.sc.gov.br/",
+    "https://aguasfrias.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200606",
+   "nome": "Águas Mornas",
+   "uf": "SC",
+   "microrregiao": "Tabuleiro",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.aguasmornas.sc.gov.br/",
+    "https://aguasmornas.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200705",
+   "nome": "Alfredo Wagner",
+   "uf": "SC",
+   "microrregiao": "Tabuleiro",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.alfredowagner.sc.gov.br/",
+    "https://alfredowagner.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200754",
+   "nome": "Alto Bela Vista",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.altobelavista.sc.gov.br/",
+    "https://altobelavista.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200804",
+   "nome": "Anchieta",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.anchieta.sc.gov.br/",
+    "https://anchieta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4200903",
+   "nome": "Angelina",
+   "uf": "SC",
+   "microrregiao": "Tijucas",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.angelina.sc.gov.br/",
+    "https://angelina.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201000",
+   "nome": "Anita Garibaldi",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.anitagaribaldi.sc.gov.br/",
+    "https://anitagaribaldi.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201109",
+   "nome": "Anitápolis",
+   "uf": "SC",
+   "microrregiao": "Tabuleiro",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.anitapolis.sc.gov.br/",
+    "https://anitapolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201208",
+   "nome": "Antônio Carlos",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.antoniocarlos.sc.gov.br/",
+    "https://antoniocarlos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201257",
+   "nome": "Apiúna",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.apiuna.sc.gov.br/",
+    "https://apiuna.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201273",
+   "nome": "Arabutã",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.arabuta.sc.gov.br/",
+    "https://arabuta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201307",
+   "nome": "Araquari",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.araquari.sc.gov.br/",
+    "https://araquari.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201406",
+   "nome": "Araranguá",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.ararangua.sc.gov.br/",
+    "https://ararangua.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201505",
+   "nome": "Armazém",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.armazem.sc.gov.br/",
+    "https://armazem.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201604",
+   "nome": "Arroio Trinta",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.arroiotrinta.sc.gov.br/",
+    "https://arroiotrinta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201653",
+   "nome": "Arvoredo",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.arvoredo.sc.gov.br/",
+    "https://arvoredo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201703",
+   "nome": "Ascurra",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.ascurra.sc.gov.br/",
+    "https://ascurra.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201802",
+   "nome": "Atalanta",
+   "uf": "SC",
+   "microrregiao": "Ituporanga",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.atalanta.sc.gov.br/",
+    "https://atalanta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201901",
+   "nome": "Aurora",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.aurora.sc.gov.br/",
+    "https://aurora.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4201950",
+   "nome": "Balneário Arroio do Silva",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.balnearioarroiodosilva.sc.gov.br/",
+    "https://balnearioarroiodosilva.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202008",
+   "nome": "Balneário Camboriú",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.balneariocamboriu.sc.gov.br/",
+    "https://balneariocamboriu.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202057",
+   "nome": "Balneário Barra do Sul",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.balneariobarradosul.sc.gov.br/",
+    "https://balneariobarradosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202073",
+   "nome": "Balneário Gaivota",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.balneariogaivota.sc.gov.br/",
+    "https://balneariogaivota.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202081",
+   "nome": "Bandeirante",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.bandeirante.sc.gov.br/",
+    "https://bandeirante.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202099",
+   "nome": "Barra Bonita",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.barrabonita.sc.gov.br/",
+    "https://barrabonita.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202107",
+   "nome": "Barra Velha",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.barravelha.sc.gov.br/",
+    "https://barravelha.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202131",
+   "nome": "Bela Vista do Toldo",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.belavistadotoldo.sc.gov.br/",
+    "https://belavistadotoldo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202156",
+   "nome": "Belmonte",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.belmonte.sc.gov.br/",
+    "https://belmonte.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202206",
+   "nome": "Benedito Novo",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.beneditonovo.sc.gov.br/",
+    "https://beneditonovo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202305",
+   "nome": "Biguaçu",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.biguacu.sc.gov.br/",
+    "https://biguacu.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202404",
+   "nome": "Blumenau",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.blumenau.sc.gov.br/",
+    "https://blumenau.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202438",
+   "nome": "Bocaina do Sul",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.bocainadosul.sc.gov.br/",
+    "https://bocainadosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202453",
+   "nome": "Bombinhas",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.bombinhas.sc.gov.br/",
+    "https://bombinhas.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202503",
+   "nome": "Bom Jardim da Serra",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.bomjardimdaserra.sc.gov.br/",
+    "https://bomjardimdaserra.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202537",
+   "nome": "Bom Jesus",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.bomjesus.sc.gov.br/",
+    "https://bomjesus.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202578",
+   "nome": "Bom Jesus do Oeste",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.bomjesusdooeste.sc.gov.br/",
+    "https://bomjesusdooeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202602",
+   "nome": "Bom Retiro",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.bomretiro.sc.gov.br/",
+    "https://bomretiro.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202701",
+   "nome": "Botuverá",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Brusque",
+   "candidatos": [
+    "https://www.botuvera.sc.gov.br/",
+    "https://botuvera.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202800",
+   "nome": "Braço do Norte",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.bracodonorte.sc.gov.br/",
+    "https://bracodonorte.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202859",
+   "nome": "Braço do Trombudo",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.bracodotrombudo.sc.gov.br/",
+    "https://bracodotrombudo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202875",
+   "nome": "Brunópolis",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Curitibanos",
+   "candidatos": [
+    "https://www.brunopolis.sc.gov.br/",
+    "https://brunopolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4202909",
+   "nome": "Brusque",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Brusque",
+   "candidatos": [
+    "https://www.brusque.sc.gov.br/",
+    "https://brusque.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203006",
+   "nome": "Caçador",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Caçador",
+   "candidatos": [
+    "https://www.cacador.sc.gov.br/",
+    "https://cacador.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203105",
+   "nome": "Caibi",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.caibi.sc.gov.br/",
+    "https://caibi.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203154",
+   "nome": "Calmon",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Caçador",
+   "candidatos": [
+    "https://www.calmon.sc.gov.br/",
+    "https://calmon.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203204",
+   "nome": "Camboriú",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.camboriu.sc.gov.br/",
+    "https://camboriu.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203253",
+   "nome": "Capão Alto",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.capaoalto.sc.gov.br/",
+    "https://capaoalto.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203303",
+   "nome": "Campo Alegre",
+   "uf": "SC",
+   "microrregiao": "São Bento do Sul",
+   "regiao_imediata": "São Bento do Sul - Rio Negrinho",
+   "candidatos": [
+    "https://www.campoalegre.sc.gov.br/",
+    "https://campoalegre.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203402",
+   "nome": "Campo Belo do Sul",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.campobelodosul.sc.gov.br/",
+    "https://campobelodosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203501",
+   "nome": "Campo Erê",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "São Lourenço do Oeste",
+   "candidatos": [
+    "https://www.campoere.sc.gov.br/",
+    "https://campoere.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203600",
+   "nome": "Campos Novos",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.camposnovos.sc.gov.br/",
+    "https://camposnovos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203709",
+   "nome": "Canelinha",
+   "uf": "SC",
+   "microrregiao": "Tijucas",
+   "regiao_imediata": "Brusque",
+   "candidatos": [
+    "https://www.canelinha.sc.gov.br/",
+    "https://canelinha.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203808",
+   "nome": "Canoinhas",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.canoinhas.sc.gov.br/",
+    "https://canoinhas.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203907",
+   "nome": "Capinzal",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.capinzal.sc.gov.br/",
+    "https://capinzal.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4203956",
+   "nome": "Capivari de Baixo",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.capivaridebaixo.sc.gov.br/",
+    "https://capivaridebaixo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204004",
+   "nome": "Catanduvas",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.catanduvas.sc.gov.br/",
+    "https://catanduvas.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204103",
+   "nome": "Caxambu do Sul",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.caxambudosul.sc.gov.br/",
+    "https://caxambudosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204152",
+   "nome": "Celso Ramos",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.celsoramos.sc.gov.br/",
+    "https://celsoramos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204178",
+   "nome": "Cerro Negro",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.cerronegro.sc.gov.br/",
+    "https://cerronegro.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204194",
+   "nome": "Chapadão do Lageado",
+   "uf": "SC",
+   "microrregiao": "Ituporanga",
+   "regiao_imediata": "Ituporanga",
+   "candidatos": [
+    "https://www.chapadaodolageado.sc.gov.br/",
+    "https://chapadaodolageado.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204202",
+   "nome": "Chapecó",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.chapeco.sc.gov.br/",
+    "https://chapeco.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204251",
+   "nome": "Cocal do Sul",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.cocaldosul.sc.gov.br/",
+    "https://cocaldosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204301",
+   "nome": "Concórdia",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.concordia.sc.gov.br/",
+    "https://concordia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204350",
+   "nome": "Cordilheira Alta",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.cordilheiraalta.sc.gov.br/",
+    "https://cordilheiraalta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204400",
+   "nome": "Coronel Freitas",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.coronelfreitas.sc.gov.br/",
+    "https://coronelfreitas.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204459",
+   "nome": "Coronel Martins",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.coronelmartins.sc.gov.br/",
+    "https://coronelmartins.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204509",
+   "nome": "Corupá",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.corupa.sc.gov.br/",
+    "https://corupa.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204558",
+   "nome": "Correia Pinto",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.correiapinto.sc.gov.br/",
+    "https://correiapinto.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204608",
+   "nome": "Criciúma",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.criciuma.sc.gov.br/",
+    "https://criciuma.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204707",
+   "nome": "Cunha Porã",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.cunhapora.sc.gov.br/",
+    "https://cunhapora.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204756",
+   "nome": "Cunhataí",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.cunhatai.sc.gov.br/",
+    "https://cunhatai.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204806",
+   "nome": "Curitibanos",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Curitibanos",
+   "candidatos": [
+    "https://www.curitibanos.sc.gov.br/",
+    "https://curitibanos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4204905",
+   "nome": "Descanso",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.descanso.sc.gov.br/",
+    "https://descanso.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205001",
+   "nome": "Dionísio Cerqueira",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.dionisiocerqueira.sc.gov.br/",
+    "https://dionisiocerqueira.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205100",
+   "nome": "Dona Emma",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Ibirama - Presidente Getúlio",
+   "candidatos": [
+    "https://www.donaemma.sc.gov.br/",
+    "https://donaemma.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205159",
+   "nome": "Doutor Pedrinho",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.doutorpedrinho.sc.gov.br/",
+    "https://doutorpedrinho.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205175",
+   "nome": "Entre Rios",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.entrerios.sc.gov.br/",
+    "https://entrerios.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205191",
+   "nome": "Ermo",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.ermo.sc.gov.br/",
+    "https://ermo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205209",
+   "nome": "Erval Velho",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.ervalvelho.sc.gov.br/",
+    "https://ervalvelho.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205308",
+   "nome": "Faxinal dos Guedes",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.faxinaldosguedes.sc.gov.br/",
+    "https://faxinaldosguedes.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205357",
+   "nome": "Flor do Sertão",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.flordosertao.sc.gov.br/",
+    "https://flordosertao.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205407",
+   "nome": "Florianópolis",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.florianopolis.sc.gov.br/",
+    "https://florianopolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205431",
+   "nome": "Formosa do Sul",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.formosadosul.sc.gov.br/",
+    "https://formosadosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205456",
+   "nome": "Forquilhinha",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.forquilhinha.sc.gov.br/",
+    "https://forquilhinha.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205506",
+   "nome": "Fraiburgo",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.fraiburgo.sc.gov.br/",
+    "https://fraiburgo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205555",
+   "nome": "Frei Rogério",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Curitibanos",
+   "candidatos": [
+    "https://www.freirogerio.sc.gov.br/",
+    "https://freirogerio.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205605",
+   "nome": "Galvão",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "São Lourenço do Oeste",
+   "candidatos": [
+    "https://www.galvao.sc.gov.br/",
+    "https://galvao.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205704",
+   "nome": "Garopaba",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.garopaba.sc.gov.br/",
+    "https://garopaba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205803",
+   "nome": "Garuva",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.garuva.sc.gov.br/",
+    "https://garuva.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4205902",
+   "nome": "Gaspar",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.gaspar.sc.gov.br/",
+    "https://gaspar.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206009",
+   "nome": "Governador Celso Ramos",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.governadorcelsoramos.sc.gov.br/",
+    "https://governadorcelsoramos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206108",
+   "nome": "Grão-Pará",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.graopara.sc.gov.br/",
+    "https://graopara.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206207",
+   "nome": "Gravatal",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.gravatal.sc.gov.br/",
+    "https://gravatal.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206306",
+   "nome": "Guabiruba",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Brusque",
+   "candidatos": [
+    "https://www.guabiruba.sc.gov.br/",
+    "https://guabiruba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206405",
+   "nome": "Guaraciaba",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.guaraciaba.sc.gov.br/",
+    "https://guaraciaba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206504",
+   "nome": "Guaramirim",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.guaramirim.sc.gov.br/",
+    "https://guaramirim.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206603",
+   "nome": "Guarujá do Sul",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.guarujadosul.sc.gov.br/",
+    "https://guarujadosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206652",
+   "nome": "Guatambú",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.guatambu.sc.gov.br/",
+    "https://guatambu.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206702",
+   "nome": "Herval d'Oeste",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.hervaldoeste.sc.gov.br/",
+    "https://hervaldoeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206751",
+   "nome": "Ibiam",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.ibiam.sc.gov.br/",
+    "https://ibiam.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206801",
+   "nome": "Ibicaré",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.ibicare.sc.gov.br/",
+    "https://ibicare.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4206900",
+   "nome": "Ibirama",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Ibirama - Presidente Getúlio",
+   "candidatos": [
+    "https://www.ibirama.sc.gov.br/",
+    "https://ibirama.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207007",
+   "nome": "Içara",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.icara.sc.gov.br/",
+    "https://icara.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207106",
+   "nome": "Ilhota",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.ilhota.sc.gov.br/",
+    "https://ilhota.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207205",
+   "nome": "Imaruí",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.imarui.sc.gov.br/",
+    "https://imarui.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207304",
+   "nome": "Imbituba",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.imbituba.sc.gov.br/",
+    "https://imbituba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207403",
+   "nome": "Imbuia",
+   "uf": "SC",
+   "microrregiao": "Ituporanga",
+   "regiao_imediata": "Ituporanga",
+   "candidatos": [
+    "https://www.imbuia.sc.gov.br/",
+    "https://imbuia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207502",
+   "nome": "Indaial",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.indaial.sc.gov.br/",
+    "https://indaial.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207577",
+   "nome": "Iomerê",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.iomere.sc.gov.br/",
+    "https://iomere.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207601",
+   "nome": "Ipira",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.ipira.sc.gov.br/",
+    "https://ipira.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207650",
+   "nome": "Iporã do Oeste",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.iporadooeste.sc.gov.br/",
+    "https://iporadooeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207684",
+   "nome": "Ipuaçu",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.ipuacu.sc.gov.br/",
+    "https://ipuacu.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207700",
+   "nome": "Ipumirim",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.ipumirim.sc.gov.br/",
+    "https://ipumirim.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207759",
+   "nome": "Iraceminha",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.iraceminha.sc.gov.br/",
+    "https://iraceminha.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207809",
+   "nome": "Irani",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.irani.sc.gov.br/",
+    "https://irani.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207858",
+   "nome": "Irati",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.irati.sc.gov.br/",
+    "https://irati.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4207908",
+   "nome": "Irineópolis",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.irineopolis.sc.gov.br/",
+    "https://irineopolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208005",
+   "nome": "Itá",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.ita.sc.gov.br/",
+    "https://ita.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208104",
+   "nome": "Itaiópolis",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.itaiopolis.sc.gov.br/",
+    "https://itaiopolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208203",
+   "nome": "Itajaí",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.itajai.sc.gov.br/",
+    "https://itajai.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208302",
+   "nome": "Itapema",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.itapema.sc.gov.br/",
+    "https://itapema.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208401",
+   "nome": "Itapiranga",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.itapiranga.sc.gov.br/",
+    "https://itapiranga.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208450",
+   "nome": "Itapoá",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.itapoa.sc.gov.br/",
+    "https://itapoa.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208500",
+   "nome": "Ituporanga",
+   "uf": "SC",
+   "microrregiao": "Ituporanga",
+   "regiao_imediata": "Ituporanga",
+   "candidatos": [
+    "https://www.ituporanga.sc.gov.br/",
+    "https://ituporanga.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208609",
+   "nome": "Jaborá",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.jabora.sc.gov.br/",
+    "https://jabora.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208708",
+   "nome": "Jacinto Machado",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.jacintomachado.sc.gov.br/",
+    "https://jacintomachado.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208807",
+   "nome": "Jaguaruna",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.jaguaruna.sc.gov.br/",
+    "https://jaguaruna.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208906",
+   "nome": "Jaraguá do Sul",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.jaraguadosul.sc.gov.br/",
+    "https://jaraguadosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4208955",
+   "nome": "Jardinópolis",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.jardinopolis.sc.gov.br/",
+    "https://jardinopolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209003",
+   "nome": "Joaçaba",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.joacaba.sc.gov.br/",
+    "https://joacaba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209102",
+   "nome": "Joinville",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.joinville.sc.gov.br/",
+    "https://joinville.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209151",
+   "nome": "José Boiteux",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Ibirama - Presidente Getúlio",
+   "candidatos": [
+    "https://www.joseboiteux.sc.gov.br/",
+    "https://joseboiteux.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209177",
+   "nome": "Jupiá",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "São Lourenço do Oeste",
+   "candidatos": [
+    "https://www.jupia.sc.gov.br/",
+    "https://jupia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209201",
+   "nome": "Lacerdópolis",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.lacerdopolis.sc.gov.br/",
+    "https://lacerdopolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209300",
+   "nome": "Lages",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.lages.sc.gov.br/",
+    "https://lages.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209409",
+   "nome": "Laguna",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.laguna.sc.gov.br/",
+    "https://laguna.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209458",
+   "nome": "Lajeado Grande",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.lajeadogrande.sc.gov.br/",
+    "https://lajeadogrande.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209508",
+   "nome": "Laurentino",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.laurentino.sc.gov.br/",
+    "https://laurentino.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209607",
+   "nome": "Lauro Müller",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.lauromuller.sc.gov.br/",
+    "https://lauromuller.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209706",
+   "nome": "Lebon Régis",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Caçador",
+   "candidatos": [
+    "https://www.lebonregis.sc.gov.br/",
+    "https://lebonregis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209805",
+   "nome": "Leoberto Leal",
+   "uf": "SC",
+   "microrregiao": "Tijucas",
+   "regiao_imediata": "Ituporanga",
+   "candidatos": [
+    "https://www.leobertoleal.sc.gov.br/",
+    "https://leobertoleal.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209854",
+   "nome": "Lindóia do Sul",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.lindoiadosul.sc.gov.br/",
+    "https://lindoiadosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4209904",
+   "nome": "Lontras",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.lontras.sc.gov.br/",
+    "https://lontras.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210001",
+   "nome": "Luiz Alves",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.luizalves.sc.gov.br/",
+    "https://luizalves.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210035",
+   "nome": "Luzerna",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.luzerna.sc.gov.br/",
+    "https://luzerna.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210050",
+   "nome": "Macieira",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Caçador",
+   "candidatos": [
+    "https://www.macieira.sc.gov.br/",
+    "https://macieira.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210100",
+   "nome": "Mafra",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.mafra.sc.gov.br/",
+    "https://mafra.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210209",
+   "nome": "Major Gercino",
+   "uf": "SC",
+   "microrregiao": "Tijucas",
+   "regiao_imediata": "Brusque",
+   "candidatos": [
+    "https://www.majorgercino.sc.gov.br/",
+    "https://majorgercino.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210308",
+   "nome": "Major Vieira",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.majorvieira.sc.gov.br/",
+    "https://majorvieira.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210407",
+   "nome": "Maracajá",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.maracaja.sc.gov.br/",
+    "https://maracaja.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210506",
+   "nome": "Maravilha",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.maravilha.sc.gov.br/",
+    "https://maravilha.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210555",
+   "nome": "Marema",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.marema.sc.gov.br/",
+    "https://marema.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210605",
+   "nome": "Massaranduba",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.massaranduba.sc.gov.br/",
+    "https://massaranduba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210704",
+   "nome": "Matos Costa",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Caçador",
+   "candidatos": [
+    "https://www.matoscosta.sc.gov.br/",
+    "https://matoscosta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210803",
+   "nome": "Meleiro",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.meleiro.sc.gov.br/",
+    "https://meleiro.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210852",
+   "nome": "Mirim Doce",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.mirimdoce.sc.gov.br/",
+    "https://mirimdoce.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4210902",
+   "nome": "Modelo",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.modelo.sc.gov.br/",
+    "https://modelo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211009",
+   "nome": "Mondaí",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.mondai.sc.gov.br/",
+    "https://mondai.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211058",
+   "nome": "Monte Carlo",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.montecarlo.sc.gov.br/",
+    "https://montecarlo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211108",
+   "nome": "Monte Castelo",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.montecastelo.sc.gov.br/",
+    "https://montecastelo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211207",
+   "nome": "Morro da Fumaça",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.morrodafumaca.sc.gov.br/",
+    "https://morrodafumaca.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211256",
+   "nome": "Morro Grande",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.morrogrande.sc.gov.br/",
+    "https://morrogrande.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211306",
+   "nome": "Navegantes",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.navegantes.sc.gov.br/",
+    "https://navegantes.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211405",
+   "nome": "Nova Erechim",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.novaerechim.sc.gov.br/",
+    "https://novaerechim.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211454",
+   "nome": "Nova Itaberaba",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.novaitaberaba.sc.gov.br/",
+    "https://novaitaberaba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211504",
+   "nome": "Nova Trento",
+   "uf": "SC",
+   "microrregiao": "Tijucas",
+   "regiao_imediata": "Brusque",
+   "candidatos": [
+    "https://www.novatrento.sc.gov.br/",
+    "https://novatrento.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211603",
+   "nome": "Nova Veneza",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.novaveneza.sc.gov.br/",
+    "https://novaveneza.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211652",
+   "nome": "Novo Horizonte",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "São Lourenço do Oeste",
+   "candidatos": [
+    "https://www.novohorizonte.sc.gov.br/",
+    "https://novohorizonte.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211702",
+   "nome": "Orleans",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.orleans.sc.gov.br/",
+    "https://orleans.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211751",
+   "nome": "Otacílio Costa",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.otaciliocosta.sc.gov.br/",
+    "https://otaciliocosta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211801",
+   "nome": "Ouro",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.ouro.sc.gov.br/",
+    "https://ouro.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211850",
+   "nome": "Ouro Verde",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.ouroverde.sc.gov.br/",
+    "https://ouroverde.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211876",
+   "nome": "Paial",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.paial.sc.gov.br/",
+    "https://paial.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211892",
+   "nome": "Painel",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.painel.sc.gov.br/",
+    "https://painel.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4211900",
+   "nome": "Palhoça",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.palhoca.sc.gov.br/",
+    "https://palhoca.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212007",
+   "nome": "Palma Sola",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.palmasola.sc.gov.br/",
+    "https://palmasola.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212056",
+   "nome": "Palmeira",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.palmeira.sc.gov.br/",
+    "https://palmeira.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212106",
+   "nome": "Palmitos",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.palmitos.sc.gov.br/",
+    "https://palmitos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212205",
+   "nome": "Papanduva",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.papanduva.sc.gov.br/",
+    "https://papanduva.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212239",
+   "nome": "Paraíso",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.paraiso.sc.gov.br/",
+    "https://paraiso.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212254",
+   "nome": "Passo de Torres",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.passodetorres.sc.gov.br/",
+    "https://passodetorres.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212270",
+   "nome": "Passos Maia",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.passosmaia.sc.gov.br/",
+    "https://passosmaia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212304",
+   "nome": "Paulo Lopes",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.paulolopes.sc.gov.br/",
+    "https://paulolopes.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212403",
+   "nome": "Pedras Grandes",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.pedrasgrandes.sc.gov.br/",
+    "https://pedrasgrandes.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212502",
+   "nome": "Penha",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.penha.sc.gov.br/",
+    "https://penha.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212601",
+   "nome": "Peritiba",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.peritiba.sc.gov.br/",
+    "https://peritiba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212650",
+   "nome": "Pescaria Brava",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.pescariabrava.sc.gov.br/",
+    "https://pescariabrava.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212700",
+   "nome": "Petrolândia",
+   "uf": "SC",
+   "microrregiao": "Ituporanga",
+   "regiao_imediata": "Ituporanga",
+   "candidatos": [
+    "https://www.petrolandia.sc.gov.br/",
+    "https://petrolandia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212809",
+   "nome": "Balneário Piçarras",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.balneariopicarras.sc.gov.br/",
+    "https://balneariopicarras.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4212908",
+   "nome": "Pinhalzinho",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.pinhalzinho.sc.gov.br/",
+    "https://pinhalzinho.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213005",
+   "nome": "Pinheiro Preto",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.pinheiropreto.sc.gov.br/",
+    "https://pinheiropreto.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213104",
+   "nome": "Piratuba",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.piratuba.sc.gov.br/",
+    "https://piratuba.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213153",
+   "nome": "Planalto Alegre",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.planaltoalegre.sc.gov.br/",
+    "https://planaltoalegre.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213203",
+   "nome": "Pomerode",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.pomerode.sc.gov.br/",
+    "https://pomerode.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213302",
+   "nome": "Ponte Alta",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.pontealta.sc.gov.br/",
+    "https://pontealta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213351",
+   "nome": "Ponte Alta do Norte",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Curitibanos",
+   "candidatos": [
+    "https://www.pontealtadonorte.sc.gov.br/",
+    "https://pontealtadonorte.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213401",
+   "nome": "Ponte Serrada",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.ponteserrada.sc.gov.br/",
+    "https://ponteserrada.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213500",
+   "nome": "Porto Belo",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.portobelo.sc.gov.br/",
+    "https://portobelo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213609",
+   "nome": "Porto União",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.portouniao.sc.gov.br/",
+    "https://portouniao.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213708",
+   "nome": "Pouso Redondo",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.pousoredondo.sc.gov.br/",
+    "https://pousoredondo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213807",
+   "nome": "Praia Grande",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.praiagrande.sc.gov.br/",
+    "https://praiagrande.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4213906",
+   "nome": "Presidente Castello Branco",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.presidentecastellobranco.sc.gov.br/",
+    "https://presidentecastellobranco.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214003",
+   "nome": "Presidente Getúlio",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Ibirama - Presidente Getúlio",
+   "candidatos": [
+    "https://www.presidentegetulio.sc.gov.br/",
+    "https://presidentegetulio.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214102",
+   "nome": "Presidente Nereu",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.presidentenereu.sc.gov.br/",
+    "https://presidentenereu.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214151",
+   "nome": "Princesa",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.princesa.sc.gov.br/",
+    "https://princesa.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214201",
+   "nome": "Quilombo",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.quilombo.sc.gov.br/",
+    "https://quilombo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214300",
+   "nome": "Rancho Queimado",
+   "uf": "SC",
+   "microrregiao": "Tabuleiro",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.ranchoqueimado.sc.gov.br/",
+    "https://ranchoqueimado.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214409",
+   "nome": "Rio das Antas",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.riodasantas.sc.gov.br/",
+    "https://riodasantas.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214508",
+   "nome": "Rio do Campo",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.riodocampo.sc.gov.br/",
+    "https://riodocampo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214607",
+   "nome": "Rio do Oeste",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.riodooeste.sc.gov.br/",
+    "https://riodooeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214706",
+   "nome": "Rio dos Cedros",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.riodoscedros.sc.gov.br/",
+    "https://riodoscedros.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214805",
+   "nome": "Rio do Sul",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.riodosul.sc.gov.br/",
+    "https://riodosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4214904",
+   "nome": "Rio Fortuna",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.riofortuna.sc.gov.br/",
+    "https://riofortuna.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215000",
+   "nome": "Rio Negrinho",
+   "uf": "SC",
+   "microrregiao": "São Bento do Sul",
+   "regiao_imediata": "São Bento do Sul - Rio Negrinho",
+   "candidatos": [
+    "https://www.rionegrinho.sc.gov.br/",
+    "https://rionegrinho.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215059",
+   "nome": "Rio Rufino",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.riorufino.sc.gov.br/",
+    "https://riorufino.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215075",
+   "nome": "Riqueza",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.riqueza.sc.gov.br/",
+    "https://riqueza.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215109",
+   "nome": "Rodeio",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.rodeio.sc.gov.br/",
+    "https://rodeio.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215208",
+   "nome": "Romelândia",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.romelandia.sc.gov.br/",
+    "https://romelandia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215307",
+   "nome": "Salete",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.salete.sc.gov.br/",
+    "https://salete.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215356",
+   "nome": "Saltinho",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.saltinho.sc.gov.br/",
+    "https://saltinho.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215406",
+   "nome": "Salto Veloso",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.saltoveloso.sc.gov.br/",
+    "https://saltoveloso.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215455",
+   "nome": "Sangão",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.sangao.sc.gov.br/",
+    "https://sangao.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215505",
+   "nome": "Santa Cecília",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Curitibanos",
+   "candidatos": [
+    "https://www.santacecilia.sc.gov.br/",
+    "https://santacecilia.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215554",
+   "nome": "Santa Helena",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.santahelena.sc.gov.br/",
+    "https://santahelena.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215604",
+   "nome": "Santa Rosa de Lima",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.santarosadelima.sc.gov.br/",
+    "https://santarosadelima.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215653",
+   "nome": "Santa Rosa do Sul",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.santarosadosul.sc.gov.br/",
+    "https://santarosadosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215679",
+   "nome": "Santa Terezinha",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.santaterezinha.sc.gov.br/",
+    "https://santaterezinha.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215687",
+   "nome": "Santa Terezinha do Progresso",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.santaterezinhadoprogresso.sc.gov.br/",
+    "https://santaterezinhadoprogresso.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215695",
+   "nome": "Santiago do Sul",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.santiagodosul.sc.gov.br/",
+    "https://santiagodosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215703",
+   "nome": "Santo Amaro da Imperatriz",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.santoamarodaimperatriz.sc.gov.br/",
+    "https://santoamarodaimperatriz.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215752",
+   "nome": "São Bernardino",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "São Lourenço do Oeste",
+   "candidatos": [
+    "https://www.saobernardino.sc.gov.br/",
+    "https://saobernardino.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215802",
+   "nome": "São Bento do Sul",
+   "uf": "SC",
+   "microrregiao": "São Bento do Sul",
+   "regiao_imediata": "São Bento do Sul - Rio Negrinho",
+   "candidatos": [
+    "https://www.saobentodosul.sc.gov.br/",
+    "https://saobentodosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4215901",
+   "nome": "São Bonifácio",
+   "uf": "SC",
+   "microrregiao": "Tabuleiro",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.saobonifacio.sc.gov.br/",
+    "https://saobonifacio.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216008",
+   "nome": "São Carlos",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.saocarlos.sc.gov.br/",
+    "https://saocarlos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216057",
+   "nome": "São Cristóvão do Sul",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Curitibanos",
+   "candidatos": [
+    "https://www.saocristovaodosul.sc.gov.br/",
+    "https://saocristovaodosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216107",
+   "nome": "São Domingos",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.saodomingos.sc.gov.br/",
+    "https://saodomingos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216206",
+   "nome": "São Francisco do Sul",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.saofranciscodosul.sc.gov.br/",
+    "https://saofranciscodosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216255",
+   "nome": "São João do Oeste",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.saojoaodooeste.sc.gov.br/",
+    "https://saojoaodooeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216305",
+   "nome": "São João Batista",
+   "uf": "SC",
+   "microrregiao": "Tijucas",
+   "regiao_imediata": "Brusque",
+   "candidatos": [
+    "https://www.saojoaobatista.sc.gov.br/",
+    "https://saojoaobatista.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216354",
+   "nome": "São João do Itaperiú",
+   "uf": "SC",
+   "microrregiao": "Itajaí",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.saojoaodoitaperiu.sc.gov.br/",
+    "https://saojoaodoitaperiu.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216404",
+   "nome": "São João do Sul",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.saojoaodosul.sc.gov.br/",
+    "https://saojoaodosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216503",
+   "nome": "São Joaquim",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.saojoaquim.sc.gov.br/",
+    "https://saojoaquim.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216602",
+   "nome": "São José",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.saojose.sc.gov.br/",
+    "https://saojose.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216701",
+   "nome": "São José do Cedro",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.saojosedocedro.sc.gov.br/",
+    "https://saojosedocedro.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216800",
+   "nome": "São José do Cerrito",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.saojosedocerrito.sc.gov.br/",
+    "https://saojosedocerrito.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4216909",
+   "nome": "São Lourenço do Oeste",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "São Lourenço do Oeste",
+   "candidatos": [
+    "https://www.saolourencodooeste.sc.gov.br/",
+    "https://saolourencodooeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217006",
+   "nome": "São Ludgero",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.saoludgero.sc.gov.br/",
+    "https://saoludgero.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217105",
+   "nome": "São Martinho",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.saomartinho.sc.gov.br/",
+    "https://saomartinho.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217154",
+   "nome": "São Miguel da Boa Vista",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.saomigueldaboavista.sc.gov.br/",
+    "https://saomigueldaboavista.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217204",
+   "nome": "São Miguel do Oeste",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.saomigueldooeste.sc.gov.br/",
+    "https://saomigueldooeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217253",
+   "nome": "São Pedro de Alcântara",
+   "uf": "SC",
+   "microrregiao": "Florianópolis",
+   "regiao_imediata": "Florianópolis",
+   "candidatos": [
+    "https://www.saopedrodealcantara.sc.gov.br/",
+    "https://saopedrodealcantara.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217303",
+   "nome": "Saudades",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.saudades.sc.gov.br/",
+    "https://saudades.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217402",
+   "nome": "Schroeder",
+   "uf": "SC",
+   "microrregiao": "Joinville",
+   "regiao_imediata": "Joinville",
+   "candidatos": [
+    "https://www.schroeder.sc.gov.br/",
+    "https://schroeder.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217501",
+   "nome": "Seara",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Concórdia",
+   "candidatos": [
+    "https://www.seara.sc.gov.br/",
+    "https://seara.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217550",
+   "nome": "Serra Alta",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.serraalta.sc.gov.br/",
+    "https://serraalta.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217600",
+   "nome": "Siderópolis",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.sideropolis.sc.gov.br/",
+    "https://sideropolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217709",
+   "nome": "Sombrio",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.sombrio.sc.gov.br/",
+    "https://sombrio.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217758",
+   "nome": "Sul Brasil",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.sulbrasil.sc.gov.br/",
+    "https://sulbrasil.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217808",
+   "nome": "Taió",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.taio.sc.gov.br/",
+    "https://taio.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217907",
+   "nome": "Tangará",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.tangara.sc.gov.br/",
+    "https://tangara.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4217956",
+   "nome": "Tigrinhos",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Maravilha",
+   "candidatos": [
+    "https://www.tigrinhos.sc.gov.br/",
+    "https://tigrinhos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218004",
+   "nome": "Tijucas",
+   "uf": "SC",
+   "microrregiao": "Tijucas",
+   "regiao_imediata": "Itajaí",
+   "candidatos": [
+    "https://www.tijucas.sc.gov.br/",
+    "https://tijucas.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218103",
+   "nome": "Timbé do Sul",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.timbedosul.sc.gov.br/",
+    "https://timbedosul.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218202",
+   "nome": "Timbó",
+   "uf": "SC",
+   "microrregiao": "Blumenau",
+   "regiao_imediata": "Blumenau",
+   "candidatos": [
+    "https://www.timbo.sc.gov.br/",
+    "https://timbo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218251",
+   "nome": "Timbó Grande",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Caçador",
+   "candidatos": [
+    "https://www.timbogrande.sc.gov.br/",
+    "https://timbogrande.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218301",
+   "nome": "Três Barras",
+   "uf": "SC",
+   "microrregiao": "Canoinhas",
+   "regiao_imediata": "Mafra",
+   "candidatos": [
+    "https://www.tresbarras.sc.gov.br/",
+    "https://tresbarras.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218350",
+   "nome": "Treviso",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.treviso.sc.gov.br/",
+    "https://treviso.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218400",
+   "nome": "Treze de Maio",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.trezedemaio.sc.gov.br/",
+    "https://trezedemaio.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218509",
+   "nome": "Treze Tílias",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.trezetilias.sc.gov.br/",
+    "https://trezetilias.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218608",
+   "nome": "Trombudo Central",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Rio do Sul",
+   "candidatos": [
+    "https://www.trombudocentral.sc.gov.br/",
+    "https://trombudocentral.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218707",
+   "nome": "Tubarão",
+   "uf": "SC",
+   "microrregiao": "Tubarão",
+   "regiao_imediata": "Tubarão",
+   "candidatos": [
+    "https://www.tubarao.sc.gov.br/",
+    "https://tubarao.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218756",
+   "nome": "Tunápolis",
+   "uf": "SC",
+   "microrregiao": "São Miguel do Oeste",
+   "regiao_imediata": "São Miguel do Oeste",
+   "candidatos": [
+    "https://www.tunapolis.sc.gov.br/",
+    "https://tunapolis.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218806",
+   "nome": "Turvo",
+   "uf": "SC",
+   "microrregiao": "Araranguá",
+   "regiao_imediata": "Araranguá",
+   "candidatos": [
+    "https://www.turvo.sc.gov.br/",
+    "https://turvo.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218855",
+   "nome": "União do Oeste",
+   "uf": "SC",
+   "microrregiao": "Chapecó",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.uniaodooeste.sc.gov.br/",
+    "https://uniaodooeste.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218905",
+   "nome": "Urubici",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.urubici.sc.gov.br/",
+    "https://urubici.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4218954",
+   "nome": "Urupema",
+   "uf": "SC",
+   "microrregiao": "Campos de Lages",
+   "regiao_imediata": "Lages",
+   "candidatos": [
+    "https://www.urupema.sc.gov.br/",
+    "https://urupema.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219002",
+   "nome": "Urussanga",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.urussanga.sc.gov.br/",
+    "https://urussanga.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219101",
+   "nome": "Vargeão",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.vargeao.sc.gov.br/",
+    "https://vargeao.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219150",
+   "nome": "Vargem",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.vargem.sc.gov.br/",
+    "https://vargem.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219176",
+   "nome": "Vargem Bonita",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.vargembonita.sc.gov.br/",
+    "https://vargembonita.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219200",
+   "nome": "Vidal Ramos",
+   "uf": "SC",
+   "microrregiao": "Ituporanga",
+   "regiao_imediata": "Ituporanga",
+   "candidatos": [
+    "https://www.vidalramos.sc.gov.br/",
+    "https://vidalramos.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219309",
+   "nome": "Videira",
+   "uf": "SC",
+   "microrregiao": "Joaçaba",
+   "regiao_imediata": "Videira",
+   "candidatos": [
+    "https://www.videira.sc.gov.br/",
+    "https://videira.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219358",
+   "nome": "Vitor Meireles",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Ibirama - Presidente Getúlio",
+   "candidatos": [
+    "https://www.vitormeireles.sc.gov.br/",
+    "https://vitormeireles.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219408",
+   "nome": "Witmarsum",
+   "uf": "SC",
+   "microrregiao": "Rio do Sul",
+   "regiao_imediata": "Ibirama - Presidente Getúlio",
+   "candidatos": [
+    "https://www.witmarsum.sc.gov.br/",
+    "https://witmarsum.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219507",
+   "nome": "Xanxerê",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.xanxere.sc.gov.br/",
+    "https://xanxere.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219606",
+   "nome": "Xavantina",
+   "uf": "SC",
+   "microrregiao": "Concórdia",
+   "regiao_imediata": "Xanxerê",
+   "candidatos": [
+    "https://www.xavantina.sc.gov.br/",
+    "https://xavantina.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219705",
+   "nome": "Xaxim",
+   "uf": "SC",
+   "microrregiao": "Xanxerê",
+   "regiao_imediata": "Chapecó",
+   "candidatos": [
+    "https://www.xaxim.sc.gov.br/",
+    "https://xaxim.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4219853",
+   "nome": "Zortéa",
+   "uf": "SC",
+   "microrregiao": "Curitibanos",
+   "regiao_imediata": "Joaçaba - Herval d'Oeste",
+   "candidatos": [
+    "https://www.zortea.sc.gov.br/",
+    "https://zortea.sc.gov.br/"
+   ]
+  },
+  {
+   "codigo_ibge": "4220000",
+   "nome": "Balneário Rincão",
+   "uf": "SC",
+   "microrregiao": "Criciúma",
+   "regiao_imediata": "Criciúma",
+   "candidatos": [
+    "https://www.balneariorincao.sc.gov.br/",
+    "https://balneariorincao.sc.gov.br/"
+   ]
+  }
+ ]
+}

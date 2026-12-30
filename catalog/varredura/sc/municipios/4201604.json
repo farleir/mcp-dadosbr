@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4201604",
+  "nome": "Arroio Trinta",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.arroiotrinta.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://arroiotrinta.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T14:33:54+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
