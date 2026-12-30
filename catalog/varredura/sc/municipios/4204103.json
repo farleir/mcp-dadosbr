@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4204103",
+  "nome": "Caxambu do Sul",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.caxambudosul.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   },
+   {
+    "url": "https://caxambudosul.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T23:56:14+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
