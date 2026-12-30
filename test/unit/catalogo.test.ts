@@ -18,7 +18,14 @@ describe("catálogo de fontes sem API", () => {
   it("está em dia com o catalogo.json", () => {
     const json = JSON.parse(readFileSync(resolve(ROOT, "catalogo.json"), "utf8"));
     expect(CATALOGO.fontes).toEqual(json.fontes);
-    expect(CATALOGO.descobertos).toEqual(json.descobertos);
+    // Do catalogo.json vão no máximo 8 achados por município (ver scripts/gerar-catalogo.mjs).
+    const vistos = new Map<unknown, number>();
+    const recorte = (json.descobertos as { codigo_ibge?: unknown }[]).filter((a) => {
+      if (!a.codigo_ibge) return true;
+      vistos.set(a.codigo_ibge, (vistos.get(a.codigo_ibge) ?? 0) + 1);
+      return vistos.get(a.codigo_ibge)! <= 8;
+    });
+    expect(CATALOGO.descobertos).toEqual(recorte);
     expect(CATALOGO.municipios).toEqual(json.municipios);
   });
 
