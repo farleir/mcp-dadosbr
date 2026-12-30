@@ -13,7 +13,7 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 ## Modifications in this fork
 
-Modified by Farleir Minozzo (<https://github.com/farleir/mcp-dadosbr>), December 2026, also under `AGPL-3.0-only`: a catalogue of public data sources without an API (`catalog/`, `catalogo.json`, `lib/catalogo/`), the tools `catalogo_buscar` and `catalogo_detalhar`, a question page at `/`, a municipal portal scanner (`scripts/varrer_portais.py`) and deployment settings.
+Modified by Farleir Minozzo (<https://github.com/farleir/mcp-dadosbr>), December 2026, also under `AGPL-3.0-only`: a catalogue of public data sources without an API (`catalog/`, `catalogo.json`), nine catalogue tools (`lib/tools/catalogo.ts`), a web portal with a prompt library (`portal/`, `lib/portal/`), a federal credit agreement (TED) lookup, a source crawler and a municipal portal scanner (`scripts/`) and deployment settings. The catalogue, portal and tool logic were brought from the author's own project mcp.farleir.com.
 
 ---
 

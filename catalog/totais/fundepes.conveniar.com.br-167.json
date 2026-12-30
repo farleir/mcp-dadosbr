@@ -1,0 +1,119 @@
+{
+ "portal": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx",
+ "projeto": 167,
+ "ano_inicio": 2024,
+ "coletado_em": "2026-12-29T15:06:08+00:00",
+ "completo": true,
+ "faltou": [],
+ "valor_aprovado": 31579080.0,
+ "total_pago_lido": 23101446.38,
+ "pagamentos_lidos": 5574,
+ "bolsas": {
+  "pagamentos": 4616,
+  "total": 19752579.62,
+  "favorecidos": 488,
+  "primeira_data": "2024-11-29",
+  "ultima_data": "2026-12-04"
+ },
+ "grupos": {
+  "pessoa_juridica": {
+   "pagamentos": 348,
+   "total": 2659954.28,
+   "favorecidos": 36,
+   "paginas": 12,
+   "primeira_data": "2024-11-13",
+   "ultima_data": "2026-12-24",
+   "por_tipo": {}
+  },
+  "pessoa_fisica": {
+   "pagamentos": 4099,
+   "total": 14953164.83,
+   "favorecidos": 402,
+   "paginas": 137,
+   "primeira_data": "2024-11-22",
+   "ultima_data": "2026-12-04",
+   "por_tipo": {
+    "Pagamento de Adiantamento": {
+     "pagamentos": 4,
+     "total": 31200.0,
+     "favorecidos": 2,
+     "primeira_data": "2024-11-26",
+     "ultima_data": "2026-11-19"
+    },
+    "Pagamento de Bolsa Pesquisa": {
+     "pagamentos": 3615,
+     "total": 14484939.75,
+     "favorecidos": 394,
+     "primeira_data": "2024-11-29",
+     "ultima_data": "2026-12-04"
+    },
+    "Pagamento de Despesas": {
+     "pagamentos": 214,
+     "total": 21185.0,
+     "favorecidos": 90,
+     "primeira_data": "2025-06-06",
+     "ultima_data": "2026-12-04"
+    },
+    "Pagamento de Diária": {
+     "pagamentos": 261,
+     "total": 406579.7,
+     "favorecidos": 101,
+     "primeira_data": "2024-11-22",
+     "ultima_data": "2026-12-04"
+    },
+    "Pagamento de Reembolso": {
+     "pagamentos": 5,
+     "total": 9260.38,
+     "favorecidos": 2,
+     "primeira_data": "2025-04-17",
+     "ultima_data": "2026-02-27"
+    }
+   }
+  },
+  "servidores": {
+   "pagamentos": 1127,
+   "total": 5488327.27,
+   "favorecidos": 96,
+   "paginas": 38,
+   "primeira_data": "2024-11-13",
+   "ultima_data": "2026-12-11",
+   "por_tipo": {
+    "Pagamento de Adiantamento": {
+     "pagamentos": 5,
+     "total": 31200.0,
+     "favorecidos": 3,
+     "primeira_data": "2024-11-26",
+     "ultima_data": "2026-10-02"
+    },
+    "Pagamento de Bolsa Pesquisa": {
+     "pagamentos": 1001,
+     "total": 5267639.87,
+     "favorecidos": 94,
+     "primeira_data": "2024-11-29",
+     "ultima_data": "2026-12-04"
+    },
+    "Pagamento de Despesas": {
+     "pagamentos": 41,
+     "total": 3895.0,
+     "favorecidos": 19,
+     "primeira_data": "2025-07-18",
+     "ultima_data": "2026-12-11"
+    },
+    "Pagamento de Diária": {
+     "pagamentos": 72,
+     "total": 174811.39,
+     "favorecidos": 24,
+     "primeira_data": "2024-11-13",
+     "ultima_data": "2026-12-11"
+    },
+    "Pagamento de Reembolso": {
+     "pagamentos": 8,
+     "total": 10781.01,
+     "favorecidos": 2,
+     "primeira_data": "2025-01-10",
+     "ultima_data": "2026-10-27"
+    }
+   }
+  }
+ }
+}

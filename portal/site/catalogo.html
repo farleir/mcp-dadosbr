@@ -1,0 +1,64 @@
+<div class="inicio">
+  <p class="etiqueta">Catálogo · Santa Catarina primeiro</p>
+  <h1>Encontre dados públicos. Descubra o que eles podem revelar.</h1>
+  <p class="lead">Um catálogo inteligente para descobrir, compreender e utilizar dados abertos de governos, universidades, instituições e outras fontes públicas, inclusive o que <strong>não tem API</strong>.</p>
+  <form class="busca" role="search" action="/catalogo/" method="get">
+    <label class="visivel-so-leitor" for="q">Pergunta, tema, instituição, município ou conjunto de dados</label>
+    <input id="q" name="q" type="search" maxlength="300" autocomplete="off" placeholder="Quanto Joinville gastou com saúde?">
+    <button type="submit" class="pill principal">Buscar</button>
+  </form>
+  <ul class="exemplos" aria-label="Exemplos de perguntas">
+    <li><button type="button">Quanto Florianópolis gastou com saúde?</button></li>
+    <li><button type="button">Quais municípios de Santa Catarina possuem dados de saneamento?</button></li>
+    <li><button type="button">Onde encontrar dados de consumo de água?</button></li>
+    <li><button type="button">Quais são os dados de despesas públicas municipais?</button></li>
+    <li><button type="button">Quais universidades disponibilizam dados de pesquisa?</button></li>
+  </ul>
+</div>
+
+<section aria-labelledby="t-categorias">
+  <h2 id="t-categorias">Categorias</h2>
+  <div class="categorias" role="group" aria-label="Filtrar por categoria">
+{{CATEGORIAS}}
+  </div>
+</section>
+
+<section id="catalogo" aria-labelledby="t-catalogo">
+  <h2 id="t-catalogo">Catálogo</h2>
+  <details class="gaveta">
+    <summary>Filtros</summary>
+    <form class="campos" id="filtros">
+{{FILTROS}}
+      <button type="reset" class="pill">Limpar filtros</button>
+    </form>
+  </details>
+  <p class="resumo" id="resumo" role="status">{{TOTAL_ITENS}} itens no catálogo.</p>
+  <p class="alerta" id="alerta" hidden></p>
+  <div class="grade" id="resultados">
+{{CARTOES}}
+  </div>
+  <div class="mais"><button type="button" class="pill" id="mais" hidden>Mostrar mais</button></div>
+  <div class="barra" id="barra" hidden>
+    <span id="barra-texto"></span>
+    <div>
+      <button type="button" class="pill" id="limpar-selecao">Limpar</button>
+      <button type="button" class="pill principal" id="abrir-ia">Pesquisar com minha IA</button>
+    </div>
+  </div>
+  <noscript><p class="alerta">A busca e os filtros precisam de JavaScript. Os itens do catálogo estão todos listados acima.</p></noscript>
+</section>
+
+<section aria-labelledby="t-numeros">
+  <h2 id="t-numeros">O catálogo em números</h2>
+  <dl class="numeros estatisticas">
+    <div><dt>fontes</dt><dd>{{N_FONTES}}</dd></div>
+    <div><dt>conjuntos de dados</dt><dd>{{N_CONJUNTOS}}</dd></div>
+    <div><dt>instituições</dt><dd>{{N_INSTITUICOES}}</dd></div>
+    <div><dt>municípios com dados próprios</dt><dd>{{N_MUNICIPIOS}}</dd></div>
+    <div><dt>fontes com API</dt><dd>{{N_COM_API}}</dd></div>
+    <div><dt>fontes sem API</dt><dd>{{N_SEM_API}}</dd></div>
+    <div><dt>fontes com API a confirmar</dt><dd>{{N_API_A_CONFIRMAR}}</dd></div>
+    <div><dt>itens verificados</dt><dd>{{N_VERIFICADOS}}</dd></div>
+  </dl>
+  <p class="nota">Números contados dos registros do catálogo, atualizado em {{ATUALIZADO_EM}}. “Verificado” quer dizer testado ao vivo; outros {{N_PARCIAIS}} itens foram conferidos em parte.</p>
+</section>

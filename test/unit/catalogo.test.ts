@@ -1,61 +1,82 @@
+import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { describe, expect, it } from "vitest";
-import { criarBusca } from "../../lib/catalogo/busca.js";
-import { CATALOGO } from "../../lib/catalogo/dados.js";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import "../../lib/tools/index.js";
 import { resolveApiConfig } from "../../lib/config/index.js";
-import { executeTool } from "../../lib/core/tools.js";
+import { executeRegisteredTool } from "../../lib/core/registry.js";
+import { TOOL_DEFINITIONS } from "../../lib/core/tools.js";
+import { FERRAMENTAS_INFO } from "../../lib/portal/ferramentas-info.js";
 import worker from "../../lib/workers/worker.js";
 
-const ROOT = resolve(import.meta.dirname, "../..");
-const ctx = { waitUntil() {}, passThroughOnException() {} } as unknown as ExecutionContext;
-const pagina = (url: string) =>
-  worker.fetch(new Request(url, { headers: { Accept: "text/html" } }), { MCP_DISABLE_RATE_LIMIT: "true" }, ctx);
+const chamar = async (nome: string, args: unknown) => {
+  const r = await executeRegisteredTool(nome, args, resolveApiConfig());
+  expect(r.ok, r.error).toBe(true);
+  return r.data as any;
+};
 
-describe("catálogo de fontes sem API", () => {
-  const busca = criarBusca(CATALOGO);
+afterEach(() => {
+  vi.restoreAllMocks();
+});
 
-  it("está em dia com o catalogo.json", () => {
-    const json = JSON.parse(readFileSync(resolve(ROOT, "catalogo.json"), "utf8"));
-    expect(CATALOGO.fontes).toEqual(json.fontes);
-    // Do catalogo.json vão no máximo 8 achados por município (ver scripts/gerar-catalogo.mjs).
-    const vistos = new Map<unknown, number>();
-    const recorte = (json.descobertos as { codigo_ibge?: unknown }[]).filter((a) => {
-      if (!a.codigo_ibge) return true;
-      vistos.set(a.codigo_ibge, (vistos.get(a.codigo_ibge) ?? 0) + 1);
-      return vistos.get(a.codigo_ibge)! <= 8;
-    });
-    expect(CATALOGO.descobertos).toEqual(recorte);
-    expect(CATALOGO.municipios).toEqual(json.municipios);
+describe("ferramentas do catálogo", () => {
+  it("registra todas as ferramentas que o portal anuncia", () => {
+    const nomes = TOOL_DEFINITIONS.map((t) => t.name);
+    for (const [nome] of FERRAMENTAS_INFO) expect(nomes).toContain(nome);
   });
 
-  it("acha a fonte sem API de uma pergunta e reconhece o município", () => {
-    expect(busca.buscar("Quanto o projeto Pé-de-Meia pagou em bolsas?").itens[0]?.id).toBe(
-      "recurso:fundepes-transparencia/totais-projeto-167",
+  it("busca, detalha, lista e cruza sem acessar a rede", async () => {
+    const fetchSpy = vi.spyOn(globalThis, "fetch");
+    const busca = await chamar("buscar_catalogo", { q: "licitações contratos", limite: 3 });
+    expect(busca.itens.length).toBeGreaterThan(0);
+    expect((await chamar("descrever_item", { id: busca.itens[0].id })).url).toMatch(/^https?:/);
+    const fontes = await chamar("listar_fontes", {});
+    expect(fontes.total).toBeGreaterThan(0);
+    await chamar("sugerir_cruzamentos", { fonte_id: fontes.fontes[0].id });
+    const mun = await chamar("resolver_municipio", { municipio: "Joinville" });
+    expect(mun.municipios[0].codigo_ibge).toBe("4209102");
+    expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
+  it("soma os TEDs devolvidos pela API", async () => {
+    vi.spyOn(globalThis, "fetch").mockImplementation(async (url) =>
+      Response.json(
+        String(url).includes("programas")
+          ? { data: [] }
+          : { total_pages: 1, data: [{ vl_total_plano_acao: 100.5 }, { vl_total_plano_acao: 200 }] },
+      ),
     );
-    const bc = busca.buscar("prestação de contas de Balneário Camboriú");
-    expect(bc.municipios.map((m) => m.nome)).toEqual(["Balneário Camboriú"]);
-    expect(bc.itens.some((i) => i.id.startsWith("recurso:prefeitura-balneario-camboriu/"))).toBe(true);
-    expect(busca.buscar("qual a taxa selic").itens[0]?.ferramenta).toBe("bacen_taxas");
-    expect(busca.buscar("xyzzy").itens).toEqual([]);
+    const teds = await chamar("buscar_teds", { sigla: "ufsc" });
+    expect(teds.total_planos).toBe(2);
+    expect(teds.soma_valor_planos).toBe(300.5);
   });
 
-  it("expõe catalogo_buscar e catalogo_detalhar como ferramentas", async () => {
-    const config = resolveApiConfig();
-    const achou = await executeTool("catalogo_buscar", { pergunta: "TEDs da UFSC", limite: 3 }, config);
-    expect(achou.ok).toBe(true);
-    const id = (achou.data as { resultados: { id: string }[] }).resultados[0]!.id;
-    const detalhe = await executeTool("catalogo_detalhar", { id }, config);
-    expect(detalhe.ok).toBe(true);
-    expect((await executeTool("catalogo_detalhar", { id: "fonte:nao-existe" }, config)).ok).toBe(false);
+  it("devolve erro legível quando o item não existe", async () => {
+    const r = await executeRegisteredTool("descrever_item", { id: "fonte:nao-existe" }, resolveApiConfig());
+    expect(r).toMatchObject({ ok: false });
+    expect(r.error).toContain("buscar_catalogo");
+  });
+});
+
+describe("portal", () => {
+  const ler = (caminho: string) => readFileSync(resolve(process.cwd(), "portal/dist", caminho), "utf8");
+
+  it("monta as páginas com crédito ao autor original e a licença", () => {
+    execFileSync("node", ["portal/montar.mjs"], { cwd: process.cwd() });
+    for (const pagina of ["index.html", "catalogo/index.html", "ia/index.html", "creditos/index.html"]) {
+      expect(ler(pagina)).toContain("Cristiano Arêdes");
+      expect(ler(pagina)).toContain("AGPL");
+    }
+    expect(ler("index.html")).toContain('action="/catalogo/"');
   });
 
-  it("serve a página de perguntas ao navegador, com a pergunta escapada", async () => {
-    const vazia = await pagina("https://worker.example/");
-    expect(vazia.headers.get("Content-Type")).toContain("text/html");
-    const resposta = await pagina(`https://worker.example/?q=${encodeURIComponent("<script>x</script> Pé-de-Meia")}`);
-    const html = await resposta.text();
-    expect(html).toContain("Seu prompt");
-    expect(html).not.toContain("<script>x");
+  it("entrega o portal ao navegador e o JSON aos demais clientes", async () => {
+    const ASSETS = { fetch: vi.fn(async () => new Response("portal", { headers: { "Content-Type": "text/html" } })) };
+    const ctx = { waitUntil: () => {}, passThroughOnException: () => {} };
+    const pagina = await worker.fetch(new Request("https://x.example/", { headers: { Accept: "text/html" } }), { ASSETS }, ctx);
+    expect(await pagina.text()).toBe("portal");
+    const info = await worker.fetch(new Request("https://x.example/"), { ASSETS }, ctx);
+    expect(((await info.json()) as any).tools).toContain("buscar_catalogo");
+    expect(ASSETS.fetch).toHaveBeenCalledTimes(1);
   });
 });

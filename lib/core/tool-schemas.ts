@@ -265,14 +265,56 @@ export const StrategicOsintPromptSchema = z.object({
   context: z.string().trim().max(2000).optional(),
 });
 
-export const CatalogoBuscarSchema = z
-  .object({
-    pergunta: z.string().trim().min(2).max(500),
-    limite: z.number().int().min(1).max(15).optional(),
-  })
-  .strict();
+export const CATALOGO_TIPOS = ["fonte", "recurso", "descoberto", "dataset_ckan"] as const;
+export const CATALOGO_NIVEIS = ["municipal", "estadual", "federal"] as const;
 
-export const CatalogoDetalharSchema = z.object({ id: z.string().min(3).max(300) }).strict();
+const palavras = z.string().trim().min(2).max(500);
+const identificador = z.string().trim().min(1).max(300);
+
+/** Ferramentas do catálogo (lib/tools/catalogo.ts). */
+export const CATALOGO_SCHEMAS = {
+  buscar_catalogo: z
+    .object({
+      q: palavras,
+      municipio: z.string().trim().min(2).max(100).optional(),
+      tipo: z.enum(CATALOGO_TIPOS).optional(),
+      formato: z.string().trim().max(20).optional(),
+      incluir_nao_validados: z.boolean().optional(),
+      limite: z.number().int().min(1).max(50).optional(),
+    })
+    .strict(),
+  descrever_item: z
+    .object({ id: z.string().trim().max(300).regex(/^(fonte|recurso|descoberto|ckan):.+/) })
+    .strict(),
+  listar_fontes: z
+    .object({ nivel: z.enum(CATALOGO_NIVEIS).optional(), tema: z.string().trim().max(100).optional() })
+    .strict(),
+  sugerir_cruzamentos: z.object({ fonte_id: identificador }).strict(),
+  resolver_municipio: z
+    .object({ municipio: z.string().trim().min(2).max(100), uf: z.string().trim().regex(/^[A-Za-z]{2}$/).optional() })
+    .strict(),
+  buscar_teds: z
+    .object({
+      sigla: z.string().trim().min(2).max(20),
+      ano: z.number().int().min(2000).max(2100).optional(),
+      q: z.string().trim().max(200).optional(),
+      limite: z.number().int().min(1).max(30).optional(),
+    })
+    .strict(),
+  buscar_ckan_ao_vivo: z
+    .object({ q: palavras, portais: z.string().trim().max(500).optional(), limite: z.number().int().min(1).max(30).optional() })
+    .strict(),
+  descrever_dataset_ckan: z.object({ portal: identificador, dataset: identificador }).strict(),
+  ler_amostra: z
+    .object({
+      item_id: identificador.optional(),
+      portal: identificador.optional(),
+      resource_id: identificador.optional(),
+      q: z.string().trim().max(200).optional(),
+      limite: z.number().int().min(1).max(100).optional(),
+    })
+    .strict(),
+};
 
 export const TOOL_SCHEMAS: Record<string, ZodType> = {
   cnpj_lookup: CnpjLookupSchema,
@@ -304,6 +346,5 @@ export const TOOL_SCHEMAS: Record<string, ZodType> = {
   feriados_ddd_lookup: FeriadosDddSchema,
   bcb_olinda: BcbOlindaSchema,
   ibge_indicadores: IbgeIndicadoresSchema,
-  catalogo_buscar: CatalogoBuscarSchema,
-  catalogo_detalhar: CatalogoDetalharSchema,
+  ...CATALOGO_SCHEMAS,
 };

@@ -54,8 +54,8 @@ describe("TCK-0041: MTE Lista Suja CSV, Consumidor.gov.br Sanitized Fallback & T
   });
 
   describe("Architectural & Wave-2 catalog registration invariants", () => {
-    it("registers tcu_certidoes in the integrated 31-tool v0.7.0 catalogue", () => {
-      expect(getToolCount()).toBe(31);
+    it("registers tcu_certidoes in the integrated 38-tool v0.7.0 catalogue", () => {
+      expect(getToolCount()).toBe(38);
       expect(hasTool("tcu_certidoes")).toBe(true);
     });
 
@@ -80,12 +80,12 @@ describe("TCK-0041: MTE Lista Suja CSV, Consumidor.gov.br Sanitized Fallback & T
       const registry = await import("../../lib/core/registry.js");
       const tcuMod = await import("../../lib/tools/tcu.js");
 
-      expect(registry.getToolCount()).toBe(31);
+      expect(registry.getToolCount()).toBe(38);
       expect(registry.hasTool("tcu_certidoes")).toBe(true);
 
       const warnSpy = vi.spyOn(console, "warn").mockImplementation(() => {});
       tcuMod.registerTcuTool();
-      expect(registry.getToolCount()).toBe(31);
+      expect(registry.getToolCount()).toBe(38);
       expect(warnSpy).not.toHaveBeenCalled();
     });
   });
