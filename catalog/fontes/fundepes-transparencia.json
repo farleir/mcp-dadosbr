@@ -1,0 +1,84 @@
+{
+  "id": "fundepes-transparencia",
+  "nome": "Fundepes (Alagoas): portal de transparência de projetos",
+  "nivel": "federal",
+  "mantenedor": "Fundepes, fundação de apoio da Ufal",
+  "tipo": "arquivo",
+  "url": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx",
+  "api_base": null,
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "temas": [
+    "fundação de apoio",
+    "projetos",
+    "pagamentos",
+    "bolsas",
+    "universidade"
+  ],
+  "chaves": [],
+  "licenca": "não declarada",
+  "verificacao": {
+    "data": "2026-12-29",
+    "metodo": "portal aberto e consultado ao vivo no navegador",
+    "status": "verificado",
+    "notas": "Lista pagamentos nominais (bolsas, pessoas físicas e jurídicas): o catálogo guarda só o link. O catálogo traz só totais, sem nomes."
+  },
+  "fontes_da_informacao": [
+    "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx"
+  ],
+  "recursos": [
+    {
+      "id": "projetos-por-ano",
+      "titulo": "Fundepes: projetos por ano de início, com valor aprovado, financiador e vigência",
+      "url": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx?txtNomeProjeto=&txtNomePessoaResponsavel=&txtNomePessoaFinanciador=&txtDataAssinatura=2024&ddlCodStatusConvenio=-1&ddlFiltroTipoProjeto=0&ddlFiltroCategoriaProjeto=0&ddlFiltroInstrumentoJuridico=0&ddlFiltroEmendaParlamentar=Todos&pagina=projetos",
+      "formato": "html",
+      "perguntas": [
+        "Quais projetos a Fundepes gerencia e com que valor aprovado?",
+        "Quanto foi pago e quantas bolsas tem o projeto Pé-de-Meia (167, TED 13914)?",
+        "Qual o valor aprovado e a vigência de um projeto da Ufal na Fundepes?"
+      ],
+      "descricao": "Tabela de projetos (referência, início, vigência, tipo, financiador, valor aprovado). O detalhe de cada projeto lista pagamentos item a item, sem total.",
+      "cobertura": "Projetos geridos pela Fundepes (Ufal e outros)",
+      "como_extrair": "Trocar txtDataAssinatura no link para o ano desejado. O detalhe abre por postback; ao somar pagamentos, descarte os nomes.",
+      "licenca": "não declarada",
+      "temas": [
+        "projetos",
+        "bolsas",
+        "pagamentos",
+        "Pé-de-Meia"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "busca por ano 2024 e detalhe do projeto 167 abertos ao vivo no navegador",
+        "status": "verificado"
+      }
+    },
+    {
+      "id": "totais-projeto-167",
+      "titulo": "Pé-de-Meia na Fundepes (projeto 167, TED 13914): aprovado, pago e bolsas",
+      "url": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx",
+      "formato": "html",
+      "temas": [
+        "Pé-de-Meia",
+        "TED",
+        "MEC",
+        "Ufal",
+        "bolsas",
+        "pagamentos"
+      ],
+      "perguntas": [
+        "Quanto o projeto Pé-de-Meia da Ufal já recebeu ou pagou (dinheiro do MEC/FNDE)?",
+        "Quantas bolsas o Pé-de-Meia (TED 13914) paga na Ufal e quanto somam?",
+        "Qual o valor aprovado do projeto 167 da Fundepes?"
+      ],
+      "como_extrair": "Abrir o projeto 167 (ano de início 2024) no portal e somar os pagamentos, sem guardar nomes.",
+      "licenca": "não declarada",
+      "descricao": "Lido no portal em 29/12/2026 (leitura completa). Aprovado na fundação: R$ 31.579.080,00. Pago: R$ 23.101.446,38 em 5574 pagamentos, de 13/11/2024 a 24/12/2026. Do pago, bolsas: R$ 19.752.579,62 em 4616 pagamentos a 488 favorecidos. Aprovado, pago e o valor pactuado no TED são medidas diferentes e não se somam. Sem nomes de pessoas.",
+      "verificacao": {
+        "data": "2026-12-29",
+        "status": "verificado",
+        "metodo": "pagamentos lidos no portal e somados sem nomes"
+      }
+    }
+  ]
+}

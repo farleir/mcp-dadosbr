@@ -1,0 +1,27 @@
+{
+  "id": "camara-deputados",
+  "nome": "Câmara dos Deputados: Dados Abertos v2",
+  "nivel": "federal",
+  "mantenedor": "Câmara dos Deputados",
+  "tipo": "rest",
+  "url": "https://dadosabertos.camara.leg.br/swagger/api.html",
+  "api_base": "https://dadosabertos.camara.leg.br/api/v2/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "deputados federais de SC",
+    "despesas de gabinete",
+    "votações"
+  ],
+  "chaves": [
+    "cnpj"
+  ],
+  "licenca": "dados abertos",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; não testado ao vivo nesta sessão",
+    "status": "a_validar",
+    "notas": "Filtro siglaUf=SC."
+  },
+  "fontes_da_informacao": []
+}

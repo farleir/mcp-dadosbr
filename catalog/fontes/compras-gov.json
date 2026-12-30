@@ -1,0 +1,29 @@
+{
+  "id": "compras-gov",
+  "nome": "Compras.gov.br: API de Dados Abertos",
+  "nivel": "federal",
+  "mantenedor": "Ministério da Gestão e da Inovação",
+  "tipo": "rest",
+  "url": "https://dadosabertos.compras.gov.br/swagger-ui/index.html",
+  "api_base": "https://dadosabertos.compras.gov.br/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "compras federais",
+    "fornecedores",
+    "itens de contrato"
+  ],
+  "chaves": [
+    "cnpj"
+  ],
+  "licenca": "dados abertos",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "já documentada em docs/SOURCES.md",
+    "status": "parcial",
+    "notas": "Recorte SC: unidades federais sediadas em SC (UFSC, IFSC, IFC, UFFS etc.)."
+  },
+  "fontes_da_informacao": [
+    "https://www.gov.br/compras/pt-br/cidadao/portal-de-dados-abertos/documentacao-interativa-da-api-de-dados-abertos"
+  ]
+}

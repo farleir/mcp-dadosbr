@@ -1,0 +1,30 @@
+{
+  "id": "sc-dados-abertos",
+  "nome": "Portal de Dados Abertos do Estado de Santa Catarina",
+  "nivel": "estadual",
+  "mantenedor": "Governo do Estado de SC (Controladoria-Geral do Estado)",
+  "tipo": "ckan",
+  "url": "https://dados.sc.gov.br",
+  "api_base": "https://dados.sc.gov.br/api/3/action/",
+  "autenticacao": "nenhuma para leitura",
+  "ao_vivo": true,
+  "temas": [
+    "transparência",
+    "gestão estadual",
+    "diversos"
+  ],
+  "chaves": [
+    "cnpj"
+  ],
+  "licenca": "não declarada no catálogo do APIs.io; conferir por dataset",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "página do portal (rodapé CKAN 2.8.3) e ficha no APIs.io",
+    "status": "parcial",
+    "notas": "CKAN 2.8.3 (versão antiga), cerca de 112 datasets segundo o APIs.io (out/2026). O robots.txt bloqueou /api/3/action/status_show para o fetcher usado; tratar como restrição de robôs e confirmar com a CGE-SC antes de consultar em volume."
+  },
+  "fontes_da_informacao": [
+    "https://dados.sc.gov.br/en/dataset?tags=Logo",
+    "https://apis.io/providers/dados-sc-gov-br/"
+  ]
+}

@@ -21,6 +21,7 @@ import {
   RequestContext,
 } from '../infrastructure/tracing.js';
 import { authenticateRequest, isPublicPath } from './auth.js';
+import { paginaInicial, querPagina } from '../catalogo/pagina.js';
 import { checkRateLimit } from './rate-limit.js';
 import { handleSSEEndpoint } from './sse.js';
 import {
@@ -94,7 +95,8 @@ async function routeRequest(
       return handleOpenAPIEndpoint(request, env);
 
     case '/': {
-      // Root endpoint with basic info
+      // Navegador recebe a página de perguntas; clientes de API, o JSON de informações
+      if (querPagina(request)) return paginaInicial(request);
       const rawDpoContact = (env as { MCP_DPO_CONTACT?: unknown } | undefined)?.MCP_DPO_CONTACT;
       const dpoContact =
         typeof rawDpoContact === 'string' && rawDpoContact.trim().length > 0

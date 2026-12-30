@@ -1,0 +1,26 @@
+{
+  "id": "querido-diario",
+  "nome": "Querido Diário (Open Knowledge Brasil)",
+  "nivel": "municipal",
+  "mantenedor": "Open Knowledge Brasil",
+  "tipo": "rest",
+  "url": "https://queridodiario.ok.org.br",
+  "api_base": "https://api.queridodiario.ok.org.br/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "diários oficiais municipais",
+    "busca textual"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "a validar",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; cobertura de SC não confirmada",
+    "status": "a_validar",
+    "notas": "Conferir se cobre o DOM/SC. Se não, o CIGA Dados é a fonte primária dos diários municipais de SC."
+  },
+  "fontes_da_informacao": []
+}

@@ -1,0 +1,78 @@
+{
+ "host": "dadosabertos.camara.leg.br",
+ "atualizado_em": "2026-12-29T15:40:56+00:00",
+ "achados": [
+  {
+   "url": "https://dadosabertos.camara.leg.br/swagger/api.html",
+   "formato": "html",
+   "titulo": "Dados Abertos da Câmara dos Deputados",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:49+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "formato": "html",
+   "titulo": "Dados Abertos da Câmara dos Deputados",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=staticfile",
+   "formato": "html",
+   "titulo": "Arquivos",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.camara.leg.br/contact/contact.html",
+   "formato": "html",
+   "titulo": "CONTATO",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.camara.leg.br/faq/faq-home.html",
+   "formato": "html",
+   "titulo": "FAQ",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.camara.leg.br/howtouse/2023-12-26-dados-ceap.html",
+   "formato": "html",
+   "titulo": "Explicações sobre os campos",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.camara.leg.br/howtouse/central-tutoriais.hbs",
+   "formato": "html",
+   "titulo": "Central de Tutoriais",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.camara.leg.br/index.html",
+   "formato": "html",
+   "titulo": "HOME",
+   "pagina": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+   "visto_primeiro_em": "2026-12-29T14:29:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:46+00:00",
+   "relevancia": 5
+  }
+ ]
+}

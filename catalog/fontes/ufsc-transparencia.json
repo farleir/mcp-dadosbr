@@ -1,0 +1,96 @@
+{
+  "id": "ufsc-transparencia",
+  "nome": "UFSC: TEDs e contratos com fundações de apoio",
+  "nivel": "federal",
+  "mantenedor": "Universidade Federal de Santa Catarina",
+  "tipo": "arquivo",
+  "url": "https://projetos.ufsc.br/",
+  "api_base": null,
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "temas": [
+    "TED",
+    "fundação de apoio",
+    "contratos",
+    "universidade"
+  ],
+  "chaves": [],
+  "licenca": "não declarada",
+  "verificacao": {
+    "data": "2026-12-29",
+    "metodo": "páginas abertas ao vivo no navegador",
+    "status": "verificado"
+  },
+  "fontes_da_informacao": [
+    "https://projetos.ufsc.br/transparencia/contratos-fundacionais/feesc/",
+    "https://contratos.ufsc.br/termos-de-execucao-descentralizada/ted-2019/"
+  ],
+  "recursos": [
+    {
+      "id": "ted-2019",
+      "titulo": "UFSC: TEDs firmados em 2019, com valor, vigência e documentos assinados",
+      "url": "https://contratos.ufsc.br/termos-de-execucao-descentralizada/ted-2019/",
+      "formato": "html",
+      "perguntas": [
+        "Quais TEDs a UFSC assinou em 2019 e com que valor?"
+      ],
+      "descricao": "Lista por TED: concedente, objeto, vigência, valor, processo e PDFs do termo e dos aditivos.",
+      "cobertura": "UFSC, TEDs de 2019",
+      "como_extrair": "Ler a página; cada TED traz o valor em texto.",
+      "licenca": "não declarada",
+      "temas": [
+        "TED",
+        "UFSC"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "página aberta ao vivo no navegador",
+        "status": "verificado"
+      }
+    },
+    {
+      "id": "contratos-feesc",
+      "titulo": "UFSC: contratos fundacionais com a FEESC, por ano",
+      "url": "https://projetos.ufsc.br/transparencia/contratos-fundacionais/feesc/",
+      "formato": "html",
+      "perguntas": [
+        "Quais contratos a UFSC firmou com a FEESC?"
+      ],
+      "descricao": "Índice por ano dos contratos entre a UFSC e a Fundação de Ensino e Engenharia de SC.",
+      "cobertura": "Contratos UFSC e FEESC (anos 2012 a 2019 no índice visto)",
+      "como_extrair": "Abrir o ano desejado a partir do índice.",
+      "licenca": "não declarada",
+      "temas": [
+        "fundação de apoio",
+        "FEESC"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "índice aberto ao vivo no navegador",
+        "status": "verificado"
+      }
+    },
+    {
+      "id": "fapeu-transparencia",
+      "titulo": "FAPEU: portal de transparência (projetos e dados institucionais)",
+      "url": "https://fapeu.org.br/projetostransparencia",
+      "formato": "html",
+      "perguntas": [
+        "Onde consultar os projetos geridos pela FAPEU na UFSC?"
+      ],
+      "descricao": "Página que leva aos portais de projetos e institucional da fundação.",
+      "cobertura": "Projetos geridos pela FAPEU",
+      "como_extrair": "Abrir a página e seguir o portal de projetos (endereço próprio da fundação, sem https).",
+      "licenca": "não declarada",
+      "temas": [
+        "fundação de apoio",
+        "FAPEU"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "página aberta ao vivo; o portal de projetos não foi aberto",
+        "status": "parcial"
+      }
+    }
+  ]
+}

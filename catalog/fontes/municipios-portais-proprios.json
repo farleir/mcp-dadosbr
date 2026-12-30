@@ -1,0 +1,26 @@
+{
+  "id": "municipios-portais-proprios",
+  "nome": "Portais municipais próprios (Florianópolis, Joinville, Blumenau e outros)",
+  "nivel": "municipal",
+  "mantenedor": "Prefeituras",
+  "instituicao_generica": true,
+  "tipo": "a_definir",
+  "url": null,
+  "api_base": null,
+  "autenticacao": "a validar",
+  "ao_vivo": null,
+  "temas": [
+    "transparência municipal"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "a validar",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "buscas na web",
+    "status": "a_validar",
+    "notas": "Nenhum CKAN municipal próprio localizado nas buscas. A maioria publica via sistemas de transparência de fornecedores (sem API padrão). CIGA e TCE-SC são o atalho para cobrir os 295 municípios."
+  },
+  "fontes_da_informacao": []
+}

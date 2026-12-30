@@ -1,0 +1,33 @@
+{
+ "host": "fundepes.conveniar.com.br",
+ "atualizado_em": "2026-12-29T15:37:42+00:00",
+ "achados": [
+  {
+   "url": "https://fundepes.conveniar.com.br/portaltransparencia/",
+   "formato": "html",
+   "titulo": "Conveniar - Portal da Transparência",
+   "pagina": "https://fundepes.conveniar.com.br/portaltransparencia/",
+   "visto_primeiro_em": "2026-12-29T14:25:04+00:00",
+   "visto_ultimo_em": "2026-12-29T15:36:19+00:00",
+   "relevancia": 9
+  },
+  {
+   "url": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx",
+   "formato": "html",
+   "titulo": "Conveniar - Portal da Transparência",
+   "pagina": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx",
+   "visto_primeiro_em": "2026-12-29T14:25:04+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:32+00:00",
+   "relevancia": 9
+  },
+  {
+   "url": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx?txtNomeProjeto=&txtNomePessoaResponsavel=&txtNomePessoaFinanciador=&txtDataAssinatura=2024&ddlCodStatusConvenio=-1&ddlFiltroTipoProjeto=0&ddlFiltroCategoriaProjeto=0&ddlFiltroInstrumentoJuridico=0&ddlFiltroEmendaParlamentar=Todos&pagina=projetos",
+   "formato": "html",
+   "titulo": "Conveniar - Portal da Transparência",
+   "pagina": "https://fundepes.conveniar.com.br/portaltransparencia/Default.aspx?txtNomeProjeto=&txtNomePessoaResponsavel=&txtNomePessoaFinanciador=&txtDataAssinatura=2024&ddlCodStatusConvenio=-1&ddlFiltroTipoProjeto=0&ddlFiltroCategoriaProjeto=0&ddlFiltroInstrumentoJuridico=0&ddlFiltroEmendaParlamentar=Todos&pagina=projetos",
+   "visto_primeiro_em": "2026-12-29T14:29:10+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:30+00:00",
+   "relevancia": 9
+  }
+ ]
+}

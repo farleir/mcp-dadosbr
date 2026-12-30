@@ -1,0 +1,25 @@
+{
+  "id": "dados-gov-br",
+  "nome": "Portal Brasileiro de Dados Abertos (dados.gov.br)",
+  "nivel": "federal",
+  "mantenedor": "CGU",
+  "tipo": "rest",
+  "url": "https://dados.gov.br/swagger-ui/index.html",
+  "api_base": "https://dados.gov.br/",
+  "autenticacao": "a validar (o catálogo Conecta não informa)",
+  "ao_vivo": true,
+  "temas": [
+    "catálogo federal de datasets"
+  ],
+  "chaves": [],
+  "licenca": "varia por dataset",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "ficha no catálogo Conecta gov.br",
+    "status": "parcial",
+    "notas": "API REST própria com Swagger; não é a Action API do CKAN padrão."
+  },
+  "fontes_da_informacao": [
+    "https://www.gov.br/conecta/catalogo/apis/api-portal-de-dados-abertos"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "prefeitura-chapeco",
+  "nome": "Prefeitura de Chapecó: documentos e mapas publicados no site",
+  "nivel": "municipal",
+  "mantenedor": "Prefeitura de Chapecó",
+  "tipo": "arquivo",
+  "url": "https://chapeco.sc.gov.br/",
+  "api_base": null,
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "municipio": { "codigo_ibge": "4204202", "nome": "Chapecó", "uf": "SC" },
+  "temas": [
+    "mapas de bairros",
+    "geoprocessamento",
+    "transparência municipal"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "não declarada",
+  "verificacao": {
+    "data": "2026-12-26",
+    "metodo": "página inicial lida e diretório de mapas aberto no navegador",
+    "status": "parcial",
+    "notas": "A página inicial também aponta um Observatório de Dados em Power BI, boletins epidemiológicos de dengue e influenza em pastas do Google Drive e o portal de transparência terceirizado (e-Pública). Esses não foram abertos e ficam para o próximo lote."
+  },
+  "fontes_da_informacao": [
+    "https://chapeco.sc.gov.br/",
+    "https://web.chapeco.sc.gov.br/documentos/Bairros/"
+  ],
+  "recursos": [
+    {
+      "id": "mapas-de-bairros",
+      "titulo": "Mapas dos bairros de Chapecó (um PDF por bairro, mais o mapa geral)",
+      "url": "https://web.chapeco.sc.gov.br/documentos/Bairros/",
+      "formato": "pdf",
+      "perguntas": [
+        "Quais são os bairros de Chapecó e onde ficam os limites de cada um?",
+        "Existe um mapa oficial do bairro Efapi (ou outro bairro) de Chapecó?"
+      ],
+      "descricao": "Diretório público com 51 PDFs: 00_GERAL.pdf (mapa geral) e um arquivo por bairro, de 01_AGUA_SANTA.pdf a 50_VILA_RICA.pdf. Ligado na página inicial como \"Tributos Bairros\".",
+      "codigo_ibge": ["4204202"],
+      "cobertura": "Município de Chapecó (SC), 50 bairros",
+      "atualizacao": "não informada",
+      "como_extrair": "Baixar o PDF do bairro. São mapas em imagem/vetor dentro do PDF, não arquivos geográficos (sem shapefile).",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "não declarada",
+      "temas": ["bairros", "mapas", "limites"],
+      "verificacao": { "data": "2026-12-26", "metodo": "diretório aberto no navegador e 51 arquivos listados; PDFs não abertos um a um", "status": "parcial" }
+    }
+  ]
+}

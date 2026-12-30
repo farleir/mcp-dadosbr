@@ -1,0 +1,51 @@
+{
+ "host": "olinda.bcb.gov.br",
+ "atualizado_em": "2026-12-29T15:45:06+00:00",
+ "achados": [
+  {
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/aplicacao",
+   "formato": "html",
+   "titulo": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/aplicacao#!/",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/documentacao",
+   "formato": "html",
+   "titulo": "documentação",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/odata/",
+   "formato": "html",
+   "titulo": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/odata/",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/ad02192b-67c7-47bf-b8c3-c90e2a54c5eb",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:16+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/swagger-ui2",
+   "formato": "html",
+   "titulo": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/swagger-ui2#/",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/4729e00c-0043-4c3e-ae56-fc5f04682f19",
+   "visto_primeiro_em": "2026-12-29T14:47:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/swagger-ui3",
+   "formato": "html",
+   "titulo": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/swagger-ui3#/",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/4729e00c-0043-4c3e-ae56-fc5f04682f19",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:26+00:00",
+   "relevancia": 5
+  }
+ ]
+}

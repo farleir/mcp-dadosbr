@@ -1,0 +1,28 @@
+{
+  "id": "sef-sc-api-portal",
+  "nome": "SEF/SC: api-portal (documentos)",
+  "nivel": "estadual",
+  "mantenedor": "Secretaria de Estado da Fazenda de SC",
+  "tipo": "a_definir",
+  "url": "https://www.sef.sc.gov.br/api-portal/",
+  "api_base": null,
+  "autenticacao": "a validar",
+  "ao_vivo": null,
+  "temas": [
+    "finanças estaduais",
+    "repasses a municípios"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "a validar",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "apareceu em resultados de busca",
+    "status": "a_validar",
+    "notas": "O caminho api-portal/Documento/Ver sugere um serviço de documentos, não necessariamente API de dados."
+  },
+  "fontes_da_informacao": [
+    "https://sef.sc.gov.br/api-portal/Documento/Ver/6639"
+  ]
+}

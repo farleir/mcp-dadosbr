@@ -1,0 +1,27 @@
+{
+  "id": "opendatasus",
+  "nome": "OpenDataSUS",
+  "nivel": "federal",
+  "mantenedor": "Ministério da Saúde",
+  "tipo": "ckan",
+  "url": "https://opendatasus.saude.gov.br",
+  "api_base": "https://opendatasus.saude.gov.br/api/3/action/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "temas": [
+    "estabelecimentos",
+    "vacinação",
+    "internações"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "dados abertos",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; não testado ao vivo nesta sessão",
+    "status": "a_validar",
+    "notas": "Código de município do SUS tem 6 dígitos (IBGE sem dígito verificador)."
+  },
+  "fontes_da_informacao": []
+}

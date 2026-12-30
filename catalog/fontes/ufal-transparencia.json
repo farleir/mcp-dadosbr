@@ -1,0 +1,80 @@
+{
+  "id": "ufal-transparencia",
+  "nome": "Ufal: transparência de TEDs, emendas e programas",
+  "nivel": "federal",
+  "mantenedor": "Universidade Federal de Alagoas",
+  "tipo": "arquivo",
+  "url": "https://ufal.br/transparencia",
+  "api_base": null,
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "temas": [
+    "TED",
+    "emendas parlamentares",
+    "programas",
+    "universidade",
+    "fundação de apoio"
+  ],
+  "chaves": [],
+  "licenca": "não declarada",
+  "verificacao": {
+    "data": "2026-12-29",
+    "metodo": "painel aberto ao vivo no navegador; planilha linkada nele",
+    "status": "verificado"
+  },
+  "fontes_da_informacao": [
+    "https://ufal.br/transparencia/parcerias/termo-de-execucao-descentralizada/painel-de-teds"
+  ],
+  "recursos": [
+    {
+      "id": "teds-emendas-programas-xlsx",
+      "titulo": "Ufal: planilha de projetos de TED, emendas e programas (XLSX)",
+      "url": "https://ufal.br/transparencia/parcerias/anexos-programas-e-projetos/ted/documentos/projetos-teds-e-programas.xlsx",
+      "formato": "xlsx",
+      "perguntas": [
+        "Quanto o MEC ou o FNDE pactuou em TED com a Ufal?",
+        "Qual o valor do TED do Pé-de-Meia na Ufal (NEES, TED 13914)?",
+        "Quais projetos da Ufal são executados pela Fundepes, com valor e vigência?",
+        "Quanto a Ufal recebe por emenda parlamentar?"
+      ],
+      "descricao": "Três abas: PROJETOS TEDS (tipo, identificação do TED, situação, processo, contrato, instituição, projeto, órgão concedente, unidade, valor pactuado, início, fim, sistema), EMENDAS e PROGRAMAS (valor projetado e captado, despesas por rubrica). Em 29/12/2026, a linha do TED 13914 (Pé-de-Meia, FNDE) trazia R$ 31.579.080,00 pactuados, de 25/09/2024 a 25/03/2027; pactuado não é o mesmo que pago.",
+      "cobertura": "Universidade Federal de Alagoas",
+      "como_extrair": "Baixar o xlsx; cabeçalho na linha 1; datas e valores como tipos nativos do Excel. A planilha tem nomes e e-mails de coordenadores: não copiar para o catálogo.",
+      "licenca": "não declarada",
+      "temas": [
+        "TED",
+        "emendas",
+        "programas",
+        "Pé-de-Meia"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "link listado ao vivo no painel; estrutura conferida numa cópia da planilha",
+        "status": "verificado"
+      }
+    },
+    {
+      "id": "painel-de-teds",
+      "titulo": "Ufal: painel de TEDs, emendas e programas",
+      "url": "https://ufal.br/transparencia/parcerias/termo-de-execucao-descentralizada/painel-de-teds",
+      "formato": "html",
+      "perguntas": [
+        "Onde a Ufal publica a relação de TEDs?",
+        "Há transparência dos recursos que o MEC manda para a Ufal?"
+      ],
+      "descricao": "Painel Power BI embutido e link para baixar a planilha completa.",
+      "cobertura": "Universidade Federal de Alagoas",
+      "como_extrair": "Abrir no navegador; para dados, usar a planilha.",
+      "licenca": "não declarada",
+      "temas": [
+        "TED",
+        "transparência"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "página aberta ao vivo no navegador",
+        "status": "verificado"
+      }
+    }
+  ]
+}

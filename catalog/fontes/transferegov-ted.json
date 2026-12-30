@@ -1,0 +1,110 @@
+{
+  "id": "transferegov-ted",
+  "nome": "Transferegov: API de dados abertos de TEDs",
+  "nivel": "federal",
+  "mantenedor": "Ministério da Gestão e da Inovação (Transferegov.br)",
+  "tipo": "rest",
+  "url": "https://api-publica.transferegov.gestao.gov.br/ted/docs",
+  "api_base": "https://api-publica.transferegov.gestao.gov.br/ted/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "TED",
+    "termo de execução descentralizada",
+    "transferências",
+    "orçamento federal",
+    "universidades"
+  ],
+  "chaves": [],
+  "licenca": "não declarada",
+  "verificacao": {
+    "data": "2026-12-29",
+    "metodo": "documentação, openapi.json e consultas abertas ao vivo no navegador",
+    "status": "verificado",
+    "notas": "API aberta, sem chave. Cobre os TEDs do módulo TED do Transferegov; um TED do SIMEC (13914, FNDE/Ufal) não apareceu na consulta por valor."
+  },
+  "fontes_da_informacao": [
+    "https://api-publica.transferegov.gestao.gov.br/ted/docs",
+    "https://api-publica.transferegov.gestao.gov.br/ted/openapi.json"
+  ],
+  "recursos": [
+    {
+      "id": "planos-acao-ufal",
+      "titulo": "TEDs recebidos pela UFAL no Transferegov (planos de ação, com valor e vigência)",
+      "url": "https://api-publica.transferegov.gestao.gov.br/ted/planos-acao?sigla_unidade_descentralizada=UFAL&tamanho_da_pagina=1000",
+      "formato": "json",
+      "perguntas": [
+        "Quanto o governo federal descentraliza para a UFAL por TED?",
+        "Quanto o MEC manda para a Universidade Federal de Alagoas?",
+        "Quais TEDs a UFAL tem, com valor, vigência e objeto?"
+      ],
+      "descricao": "Um registro por plano de ação: vl_total_plano_acao, dt_inicio_vigencia, dt_fim_vigencia, tx_objeto_plano_acao, tx_situacao_plano_acao, sq_instrumento, id_programa. O valor é o do plano de ação, não o já repassado. TEDs registrados só no SIMEC não aparecem.",
+      "cobertura": "Planos de ação em que a UFAL é a unidade descentralizada",
+      "como_extrair": "GET no link (JSON com data, total_items e total_pages). Filtro por ano: aa_ano_plano_acao=2024. O órgão repassador está em /programas?id_programa=<id>.",
+      "licenca": "não declarada",
+      "temas": [
+        "TED",
+        "transferências",
+        "orçamento",
+        "universidade"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "consulta ao vivo com sigla UFAL (ano 2024 e filtro por valor)",
+        "status": "verificado"
+      }
+    },
+    {
+      "id": "planos-acao-ufsc",
+      "titulo": "TEDs recebidos pela UFSC no Transferegov (planos de ação, com valor e vigência)",
+      "url": "https://api-publica.transferegov.gestao.gov.br/ted/planos-acao?sigla_unidade_descentralizada=UFSC&tamanho_da_pagina=1000",
+      "formato": "json",
+      "perguntas": [
+        "Quanto o governo federal descentraliza para a UFSC por TED?",
+        "Quanto o MEC manda para a Universidade Federal de Santa Catarina?",
+        "Quais TEDs a UFSC tem, com valor, vigência e objeto?"
+      ],
+      "descricao": "Um registro por plano de ação: vl_total_plano_acao, dt_inicio_vigencia, dt_fim_vigencia, tx_objeto_plano_acao, tx_situacao_plano_acao, sq_instrumento, id_programa. O valor é o do plano de ação, não o já repassado. TEDs registrados só no SIMEC não aparecem.",
+      "cobertura": "Planos de ação em que a UFSC é a unidade descentralizada",
+      "como_extrair": "GET no link (JSON com data, total_items e total_pages). Filtro por ano: aa_ano_plano_acao=2024. O órgão repassador está em /programas?id_programa=<id>.",
+      "licenca": "não declarada",
+      "temas": [
+        "TED",
+        "transferências",
+        "orçamento",
+        "universidade"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "consulta ao vivo com sigla UFSC: 205 planos",
+        "status": "verificado"
+      }
+    },
+    {
+      "id": "planos-acao-uffs",
+      "titulo": "TEDs recebidos pela UFFS no Transferegov (planos de ação, com valor e vigência)",
+      "url": "https://api-publica.transferegov.gestao.gov.br/ted/planos-acao?sigla_unidade_descentralizada=UFFS&tamanho_da_pagina=1000",
+      "formato": "json",
+      "perguntas": [
+        "Quanto o governo federal descentraliza para a UFFS por TED?",
+        "Quanto o MEC manda para a Universidade Federal da Fronteira Sul?",
+        "Quais TEDs a UFFS tem, com valor, vigência e objeto?"
+      ],
+      "descricao": "Um registro por plano de ação: vl_total_plano_acao, dt_inicio_vigencia, dt_fim_vigencia, tx_objeto_plano_acao, tx_situacao_plano_acao, sq_instrumento, id_programa. O valor é o do plano de ação, não o já repassado. TEDs registrados só no SIMEC não aparecem.",
+      "cobertura": "Planos de ação em que a UFFS é a unidade descentralizada",
+      "como_extrair": "GET no link (JSON com data, total_items e total_pages). Filtro por ano: aa_ano_plano_acao=2024. O órgão repassador está em /programas?id_programa=<id>.",
+      "licenca": "não declarada",
+      "temas": [
+        "TED",
+        "transferências",
+        "orçamento",
+        "universidade"
+      ],
+      "verificacao": {
+        "data": "2026-12-29",
+        "metodo": "consulta ao vivo com sigla UFFS: 23 planos",
+        "status": "verificado"
+      }
+    }
+  ]
+}

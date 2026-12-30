@@ -1,0 +1,34 @@
+{
+  "id": "tcesc-apis",
+  "nome": "TCE-SC: APIs de dados abertos",
+  "nivel": "estadual",
+  "mantenedor": "Tribunal de Contas do Estado de SC",
+  "tipo": "rest",
+  "url": "https://www.tcesc.tc.br/apis-dados-abertos",
+  "api_base": "https://servicos.tcesc.tc.br/endpoints-portal-transparencia/",
+  "endpoints": [
+    "municipios.php",
+    "unidades-gestoras.php"
+  ],
+  "autenticacao": "não informada",
+  "ao_vivo": true,
+  "temas": [
+    "controle externo",
+    "municípios",
+    "unidades gestoras"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio",
+    "cnpj"
+  ],
+  "licenca": "não informada",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "página oficial do TCE-SC",
+    "status": "parcial",
+    "notas": "Só dois endpoints publicados. Dados de despesas e licitações municipais ficam no Portal Transparência do TCE (transparencia.tcesc.tc.br, seção Dados abertos), ainda não mapeado. O mcp-brasil já cobre esses dois endpoints."
+  },
+  "fontes_da_informacao": [
+    "https://www.tcesc.tc.br/apis-dados-abertos"
+  ]
+}

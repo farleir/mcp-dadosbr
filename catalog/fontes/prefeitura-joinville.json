@@ -1,0 +1,177 @@
+{
+  "id": "prefeitura-joinville",
+  "nome": "Prefeitura de Joinville: Joinville Cidade em Dados",
+  "nivel": "municipal",
+  "mantenedor": "Prefeitura de Joinville (SEPUR e SDE)",
+  "tipo": "arquivo",
+  "url": "https://www.joinville.sc.gov.br/",
+  "api_base": null,
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "municipio": { "codigo_ibge": "4209102", "nome": "Joinville", "uf": "SC" },
+  "temas": [
+    "perfil do município",
+    "economia",
+    "assistência social",
+    "saúde",
+    "educação",
+    "mobilidade",
+    "saneamento",
+    "meio ambiente",
+    "finanças municipais"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "aviso no próprio caderno: reprodução permitida com crédito (\"SDE: Joinville Cidade em Dados 2025\" + fonte de cada elemento); uso comercial proibido",
+  "verificacao": {
+    "data": "2026-12-26",
+    "metodo": "página oficial aberta no navegador e PDFs lidos por extração de texto",
+    "status": "parcial",
+    "notas": "Caderno anual publicado em PDF desde 2010/2011, dividido em capítulos desde 2018. Página da série atualizada em 19/12/2025; capítulo Desenvolvimento Social da edição 2025 substituído em 25/05/2026. Tabelas dentro do PDF: precisam de extração (sem CSV)."
+  },
+  "fontes_da_informacao": [
+    "https://www.joinville.sc.gov.br/publicacoes/joinville-cidade-em-dados/",
+    "https://www.joinville.sc.gov.br/publicacoes/joinville-cidade-em-dados-2025/"
+  ],
+  "recursos": [
+    {
+      "id": "cidade-em-dados-serie",
+      "atualizado_em": "2025-12-19",
+      "titulo": "Joinville Cidade em Dados: todas as edições (2010/2011 a 2025)",
+      "url": "https://www.joinville.sc.gov.br/publicacoes/joinville-cidade-em-dados/",
+      "formato": "html",
+      "perguntas": [
+        "Onde estão os anuários estatísticos de Joinville de anos anteriores?",
+        "Como Joinville evoluiu em população, economia e serviços ao longo dos anos?"
+      ],
+      "descricao": "Página que lista as edições do caderno. Até 2017 cada edição é um PDF único; de 2018 em diante cada edição tem página própria com um PDF por capítulo.",
+      "periodo": { "inicio": "2010", "fim": "2025", "notas": "edições anuais; a de 2025 saiu em 19/12/2025" },
+      "codigo_ibge": ["4209102"],
+      "cobertura": "Município de Joinville (SC)",
+      "atualizacao": "anual",
+      "como_extrair": "Abrir a página da edição e baixar o PDF do capítulo; as tabelas precisam ser extraídas do PDF.",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "reprodução com crédito; uso comercial proibido (aviso do caderno)",
+      "temas": ["anuário estatístico", "série histórica"],
+      "verificacao": { "data": "2026-12-26", "metodo": "página aberta no navegador; 14 edições listadas", "status": "verificado" }
+    },
+    {
+      "id": "cidade-em-dados-2025-ambiente-construido",
+      "atualizado_em": "2025-12-19",
+      "titulo": "Joinville Cidade em Dados 2025: Ambiente Construído (território, mobilidade, infraestrutura, patrimônio)",
+      "url": "https://www.joinville.sc.gov.br/wp-content/uploads/2025/12/Joinville-Cidade-em-Dados-2025-Ambiente-Construido.pdf",
+      "formato": "pdf",
+      "perguntas": [
+        "Qual a população e a área de cada bairro de Joinville?",
+        "Quantas viagens o transporte coletivo de Joinville fez em 2024?",
+        "Qual a extensão da rede cicloviária de Joinville?",
+        "Quais as vias com mais acidentes de trânsito em Joinville?",
+        "Qual a cobertura de água e esgoto em Joinville?",
+        "Qual o déficit habitacional de Joinville?"
+      ],
+      "descricao": "Tabelas de população e área por bairro, uso do solo, pavimentação, transporte coletivo, frota, ciclovias, sinalização, atendimentos dos bombeiros e vítimas de trânsito, água, esgoto, gás, habitação e sítios arqueológicos. 87 páginas, 12 MB.",
+      "periodo": { "inicio": "2024", "fim": "2025", "notas": "maioria dos dados de 2024; população do Censo 2022" },
+      "codigo_ibge": ["4209102"],
+      "cobertura": "Município de Joinville (SC), com recortes por bairro",
+      "atualizacao": "anual",
+      "como_extrair": "Baixar o PDF e extrair as tabelas (ex.: pdfplumber ou Tabula); as tabelas são numeradas por capítulo.",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "reprodução com crédito; uso comercial proibido (aviso do caderno)",
+      "temas": ["mobilidade", "saneamento", "habitação", "bairros", "trânsito"],
+      "verificacao": { "data": "2026-12-26", "metodo": "link listado ao vivo na página oficial (19/12/2025, PDF 12 MB); conteúdo lido de cópia de 17/12/2026 por extração de texto", "status": "parcial" }
+    },
+    {
+      "id": "cidade-em-dados-2025-ambiente-natural",
+      "atualizado_em": "2025-12-19",
+      "titulo": "Joinville Cidade em Dados 2025: Ambiente Natural (clima e unidades de conservação)",
+      "url": "https://www.joinville.sc.gov.br/wp-content/uploads/2025/12/Joinville-Cidade-em-Dados-2025-–-Ambiente-Natural.pdf",
+      "formato": "pdf",
+      "perguntas": [
+        "Quais são as unidades de conservação de Joinville?",
+        "Quanto choveu em Joinville em cada mês de 2024?",
+        "Quais foram as temperaturas máximas e mínimas mensais em Joinville em 2024?"
+      ],
+      "descricao": "Relevo, solos, águas, clima, vegetação e fauna. Tabela 2.1 lista as unidades de conservação (2025); gráficos mensais de temperatura e chuva de 2024; mapa das bacias hidrográficas. 3 MB.",
+      "periodo": { "inicio": "2024", "fim": "2025" },
+      "codigo_ibge": ["4209102"],
+      "cobertura": "Município de Joinville (SC)",
+      "atualizacao": "anual",
+      "como_extrair": "Baixar o PDF; a lista de unidades de conservação é uma tabela; clima vem em gráficos (valores não tabulados).",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "reprodução com crédito; uso comercial proibido (aviso do caderno)",
+      "temas": ["meio ambiente", "clima", "unidades de conservação"],
+      "verificacao": { "data": "2026-12-26", "metodo": "link listado ao vivo na página oficial (19/12/2025, PDF 3 MB) e conteúdo lido por extração de texto", "status": "verificado" }
+    },
+    {
+      "id": "cidade-em-dados-2025-desenvolvimento-economico",
+      "atualizado_em": "2025-12-19",
+      "titulo": "Joinville Cidade em Dados 2025: Desenvolvimento Econômico (PIB, emprego, renda, empresas)",
+      "url": "https://www.joinville.sc.gov.br/wp-content/uploads/2025/12/Joinville-Cidade-em-Dados-2025-–-Desenvolvimento-Economico.pdf",
+      "formato": "pdf",
+      "perguntas": [
+        "Qual o PIB e o PIB per capita de Joinville?",
+        "Quais produtos Joinville mais exporta e para quais países?",
+        "Qual o saldo de empregos formais de Joinville por setor?",
+        "Quantas empresas e startups foram abertas em Joinville?"
+      ],
+      "descricao": "PIB (2010 a 2021), comércio exterior por produto e país, patentes, agroindústria, saldo de empregos (CAGED), atendimentos do CEPAT, renda (Censos 2000, 2010, 2022), RAIS, empresas abertas por porte e setor e startups. 4 MB.",
+      "periodo": { "inicio": "2000", "fim": "2024", "notas": "maioria dos dados de 2024; séries históricas variam por tabela" },
+      "codigo_ibge": ["4209102"],
+      "cobertura": "Município de Joinville (SC)",
+      "atualizacao": "anual",
+      "como_extrair": "Baixar o PDF e extrair as tabelas; os números vêm de fontes oficiais citadas em cada tabela (IBGE, CAGED, RAIS, Comex Stat).",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "reprodução com crédito; uso comercial proibido (aviso do caderno)",
+      "temas": ["PIB", "emprego", "renda", "comércio exterior", "empresas"],
+      "verificacao": { "data": "2026-12-26", "metodo": "link listado ao vivo na página oficial (19/12/2025, PDF 4 MB); conteúdo lido de cópia de 23/12/2026 por extração de texto", "status": "parcial" }
+    },
+    {
+      "id": "cidade-em-dados-2025-desenvolvimento-social",
+      "atualizado_em": "2026-05-25",
+      "titulo": "Joinville Cidade em Dados 2025: Desenvolvimento Social (assistência, cultura, educação, esporte, saúde, segurança)",
+      "url": "https://www.joinville.sc.gov.br/wp-content/uploads/2026/05/Joinville-Cidade-em-Dados-2025-Desenvolvimento-Social.pdf",
+      "formato": "pdf",
+      "perguntas": [
+        "Quantos atendimentos os CRAS de Joinville fizeram por ano?",
+        "Qual o IDEB das escolas de Joinville?",
+        "Qual a cobertura vacinal em Joinville?",
+        "Quantos casos de dengue Joinville teve de 2020 a 2024?",
+        "Quantas famílias de Joinville estão no Cadastro Único?"
+      ],
+      "descricao": "População, assistência social (CRAS 2018 a 2024, Cadastro Único, benefícios, segurança alimentar), cultura e turismo, educação (IDEB 2023, oferta, infraestrutura), esporte, saúde (atenção básica a alta complexidade, dengue 2020 a 2024, vacinação) e segurança pública. 119 páginas, 24 MB.",
+      "periodo": { "inicio": "2018", "fim": "2025", "notas": "maioria de 2024; versão de 25/05/2026 substitui a de 19/12/2025" },
+      "codigo_ibge": ["4209102"],
+      "cobertura": "Município de Joinville (SC)",
+      "atualizacao": "anual",
+      "como_extrair": "Baixar o PDF e extrair as tabelas; inclui listas de equipamentos com endereço.",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "reprodução com crédito; uso comercial proibido (aviso do caderno)",
+      "temas": ["assistência social", "educação", "saúde", "cultura", "segurança pública"],
+      "verificacao": { "data": "2026-12-26", "metodo": "link listado ao vivo na página oficial (25/05/2026, PDF 24 MB) e conteúdo lido por extração de texto", "status": "verificado" }
+    },
+    {
+      "id": "cidade-em-dados-2025-gestao-institucional",
+      "atualizado_em": "2025-12-19",
+      "titulo": "Joinville Cidade em Dados 2025: Gestão Institucional (eleições, servidores, receitas e despesas)",
+      "url": "https://www.joinville.sc.gov.br/wp-content/uploads/2025/12/Joinville-Cidade-em-Dados-2025-–-Gestao-Institucional.pdf",
+      "formato": "pdf",
+      "perguntas": [
+        "Quantos servidores a Prefeitura de Joinville tem por secretaria?",
+        "Quais as receitas do município de Joinville por fonte?",
+        "Quanto Joinville gastou por função (saúde, educação...) em 2024?",
+        "Qual a participação de mulheres entre os eleitos em Joinville?"
+      ],
+      "descricao": "Participação eleitoral e mulheres eleitas (2005 a 2024), servidores por secretaria (Tabela 1.3), receitas por fonte em R$ milhões (Tabela 1.4), despesas por natureza e por função (Tabelas 1.5 a 1.7), estrutura do Executivo e do Legislativo. 6 MB.",
+      "periodo": { "inicio": "2005", "fim": "2025", "notas": "despesas de 2024; receitas e servidores de 2025" },
+      "codigo_ibge": ["4209102"],
+      "cobertura": "Prefeitura e Câmara de Joinville (SC)",
+      "atualizacao": "anual",
+      "como_extrair": "Baixar o PDF e extrair as tabelas 1.1 a 1.7.",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "reprodução com crédito; uso comercial proibido (aviso do caderno)",
+      "temas": ["finanças municipais", "servidores", "eleições"],
+      "verificacao": { "data": "2026-12-26", "metodo": "link listado ao vivo na página oficial (19/12/2025, PDF 6 MB) e conteúdo lido por extração de texto", "status": "verificado" }
+    }
+  ]
+}

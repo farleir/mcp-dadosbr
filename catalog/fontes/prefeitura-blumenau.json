@@ -1,0 +1,52 @@
+{
+  "id": "prefeitura-blumenau",
+  "nome": "Prefeitura de Blumenau: arquivos de orçamento (Secretaria de Gestão Governamental)",
+  "nivel": "municipal",
+  "mantenedor": "Prefeitura de Blumenau, Secretaria de Gestão Governamental",
+  "tipo": "arquivo",
+  "url": "https://servicos.blumenau.sc.gov.br/",
+  "api_base": null,
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "municipio": { "codigo_ibge": "4202404", "nome": "Blumenau", "uf": "SC" },
+  "temas": [
+    "orçamento",
+    "finanças municipais"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "não declarada",
+  "verificacao": {
+    "data": "2026-12-26",
+    "metodo": "busca na web e leitura de cópia guardada do PDF",
+    "status": "a_validar",
+    "notas": "O host servicos.blumenau.sc.gov.br não respondeu ao navegador em 26/12/2026 (tempo esgotado). Conferir numa máquina no Brasil."
+  },
+  "fontes_da_informacao": [
+    "https://servicos.blumenau.sc.gov.br/downloads/segg/LOA2025.pdf"
+  ],
+  "recursos": [
+    {
+      "id": "loa-2025-audiencia",
+      "titulo": "LOA 2025 de Blumenau: apresentação da audiência pública (receita e despesa estimadas)",
+      "url": "https://servicos.blumenau.sc.gov.br/downloads/segg/LOA2025.pdf",
+      "formato": "pdf",
+      "perguntas": [
+        "Qual o orçamento previsto de Blumenau para 2025?",
+        "Quanto cada órgão da Prefeitura de Blumenau tem previsto no orçamento de 2025?",
+        "Como a receita prevista de Blumenau em 2025 se compara com a de 2024?"
+      ],
+      "descricao": "Slides da audiência pública do projeto de LOA 2025: receita e despesa estimadas (total de R$ 4.169.534.034,00 segundo a cópia lida), por categoria econômica, por órgão (recursos próprios e vinculados) e comparação 2024 x 2025. Não traz a despesa por função.",
+      "periodo": { "inicio": "2024", "fim": "2025" },
+      "codigo_ibge": ["4202404"],
+      "cobertura": "Município de Blumenau (SC): administração direta, indireta e Câmara",
+      "atualizacao": "anual",
+      "como_extrair": "Baixar o PDF; os valores estão em tabelas nos slides.",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "não declarada",
+      "temas": ["orçamento", "LOA"],
+      "verificacao": { "data": "2026-12-26", "metodo": "conteúdo lido de cópia guardada (data desconhecida); acesso ao vivo esgotou o tempo", "status": "a_validar" }
+    }
+  ]
+}

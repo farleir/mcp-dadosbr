@@ -1,0 +1,33 @@
+name: CI do fork
+
+# Os workflows herdados do projeto de origem usam runners próprios dele. Este roda em runner padrão,
+# grátis em repositório público.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.repository != 'cristianoaredes/mcp-dadosbr'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.x"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/catalog.py validar
+      - run: python -m unittest discover -s tests
+      - run: npm ci
+      - run: npm run build
+      - run: npm run build:worker
+      - run: npm test

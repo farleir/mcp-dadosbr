@@ -1,0 +1,24 @@
+{
+ "host": "www.transparencia.sc.gov.br",
+ "atualizado_em": "2026-12-29T15:24:50+00:00",
+ "achados": [
+  {
+   "url": "http://www.transparencia.sc.gov.br/",
+   "formato": "html",
+   "titulo": "Portal da Transparência do Poder Executivo do Estado de Santa Catarina",
+   "pagina": "https://dados.sc.gov.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:50+00:00",
+   "visto_ultimo_em": "2026-12-29T15:24:11+00:00",
+   "relevancia": 9
+  },
+  {
+   "url": "https://www.transparencia.sc.gov.br/",
+   "formato": "html",
+   "titulo": "Portal da Transparência do Poder Executivo de Santa Catarina",
+   "pagina": "https://www.transparencia.sc.gov.br/",
+   "visto_primeiro_em": "2026-12-29T14:23:21+00:00",
+   "visto_ultimo_em": "2026-12-29T15:16:52+00:00",
+   "relevancia": 9
+  }
+ ]
+}

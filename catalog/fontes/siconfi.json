@@ -1,0 +1,29 @@
+{
+  "id": "siconfi",
+  "nome": "Tesouro Nacional: API do SICONFI (RREO, RGF, DCA)",
+  "nivel": "federal",
+  "mantenedor": "Secretaria do Tesouro Nacional",
+  "tipo": "rest",
+  "url": "https://apidatalake.tesouro.gov.br/docs/siconfi/",
+  "api_base": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "finanças municipais e estaduais",
+    "receita",
+    "despesa",
+    "dívida"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio",
+    "codigo_ibge_uf"
+  ],
+  "licenca": "dados abertos do Tesouro",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; não testado ao vivo nesta sessão",
+    "status": "a_validar",
+    "notas": "Melhor fonte padronizada de finanças dos 295 municípios."
+  },
+  "fontes_da_informacao": []
+}

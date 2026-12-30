@@ -1,0 +1,28 @@
+{
+  "id": "bcb-sgs",
+  "nome": "Banco Central: SGS e portal de dados abertos",
+  "nivel": "federal",
+  "mantenedor": "Banco Central do Brasil",
+  "tipo": "rest",
+  "url": "https://dadosabertos.bcb.gov.br",
+  "api_base": "https://api.bcb.gov.br/dados/serie/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "IPCA",
+    "Selic",
+    "câmbio",
+    "crédito por UF"
+  ],
+  "chaves": [
+    "codigo_ibge_uf"
+  ],
+  "licenca": "dados abertos",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; não testado ao vivo nesta sessão",
+    "status": "a_validar",
+    "notas": "Útil para deflacionar valores de contratos e despesas."
+  },
+  "fontes_da_informacao": []
+}

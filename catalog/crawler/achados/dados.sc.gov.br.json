@@ -1,0 +1,24 @@
+{
+ "host": "dados.sc.gov.br",
+ "atualizado_em": "2026-12-29T15:24:50+00:00",
+ "achados": [
+  {
+   "url": "https://dados.sc.gov.br/",
+   "formato": "html",
+   "titulo": "Bem vindo - Dados Abertos SC",
+   "pagina": "https://dados.sc.gov.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:50+00:00",
+   "visto_ultimo_em": "2026-12-29T15:24:11+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dados.sc.gov.br/about",
+   "formato": "html",
+   "titulo": "Sobre Dados Abertos SC",
+   "pagina": "https://dados.sc.gov.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:50+00:00",
+   "visto_ultimo_em": "2026-12-29T15:24:11+00:00",
+   "relevancia": 5
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "host": "dadosabertos.tse.jus.br",
+ "atualizado_em": "2026-12-29T15:37:42+00:00",
+ "achados": [
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026",
+   "formato": "html",
+   "titulo": "Prestação de Contas...",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 8
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "formato": "html",
+   "titulo": "Prestação de Contas Eleitorais - 2026 - Prestação de contas de órgãos partidários - Portal de Dados Abertos do TSE",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 8
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/dc8c1c26-7df0-4d90-a6da-f567b3f6cc00",
+   "formato": "html",
+   "titulo": "Prestação de contas...",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 8
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/",
+   "formato": "html",
+   "titulo": "Início",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/about",
+   "formato": "html",
+   "titulo": "Sobre",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/",
+   "formato": "html",
+   "titulo": "Conjuntos de dados",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/?tags=Ano+2024+-+Suplementares",
+   "formato": "html",
+   "titulo": "Ano 2024 - Suplementares",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/?tags=Ano+2025",
+   "formato": "html",
+   "titulo": "Ano 2025",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/?tags=Ano+2026",
+   "formato": "html",
+   "titulo": "Ano 2026",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:02+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/?tags=Ano+Atual",
+   "formato": "html",
+   "titulo": "Ano Atual",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/?tags=ano+2022",
+   "formato": "html",
+   "titulo": "ano 2022",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/candidatos-2026",
+   "formato": "html",
+   "titulo": "PDF",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/comparecimento-e-abstencao-2026",
+   "formato": "html",
+   "titulo": "CSV",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/groups/prestacao-de-contas-eleitorais-2026",
+   "formato": "html",
+   "titulo": "Grupos",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:02+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/5014e1ce-cb55-4d73-9c87-3ea55edf3039",
+   "formato": "html",
+   "titulo": "Extratos Bancários de Partidos",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/5f87ece6-91ed-4f36-86ec-6fc7322714cd",
+   "formato": "html",
+   "titulo": "Extratos Bancários de...",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/b663695d-6ba6-4a50-a66b-c43a60685627",
+   "formato": "html",
+   "titulo": "Documentos fiscais de despesa",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/b9ab6dfb-c087-41e2-b209-29d811e5d7fa",
+   "formato": "html",
+   "titulo": "Documentos fiscais de receita",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/e0f2af45-5b0f-48db-b806-ac7ce9119997",
+   "formato": "html",
+   "titulo": "CNPJ – Campanha",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2026",
+   "formato": "html",
+   "titulo": "PDF",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2026-arquivos-transmitidos-para-totalizacao",
+   "formato": "html",
+   "titulo": "ZIP",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2026-boletim-de-urna",
+   "formato": "html",
+   "titulo": "CSV",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2026-correspondencias-esperadas-e-efetivadas-1-turno",
+   "formato": "html",
+   "titulo": "CSV",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2026-correspondencias-esperadas-e-efetivadas-2-turno",
+   "formato": "html",
+   "titulo": "CSV",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2026-logs-do-sistema-de-preparacao-das-urnas-eletronicas-gedai-1-turno",
+   "formato": "html",
+   "titulo": "CSV",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/dataset/resultados-2026-logs-do-sistema-de-preparacao-das-urnas-eletronicas-gedai-2-turno",
+   "formato": "html",
+   "titulo": "ZIP",
+   "pagina": "https://dadosabertos.tse.jus.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:44+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/group/",
+   "formato": "html",
+   "titulo": "Grupos",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/organization/",
+   "formato": "html",
+   "titulo": "Organizações",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/organization/about/tse-asepa",
+   "formato": "html",
+   "titulo": "leia mais",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:02+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/organization/tse-asepa",
+   "formato": "html",
+   "titulo": "TSE/ASEPA",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:42:42+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/pages/perguntasfrequentes",
+   "formato": "html",
+   "titulo": "Perguntas frequentes",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/pages/sobre",
+   "formato": "html",
+   "titulo": "Contato",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.tse.jus.br/user/login",
+   "formato": "html",
+   "titulo": "Entrar",
+   "pagina": "https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2026/resource/4b60ada3-66d9-474d-ba3f-a42a7bbcf90d",
+   "visto_primeiro_em": "2026-12-29T14:29:23+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:37+00:00",
+   "relevancia": 5
+  }
+ ]
+}

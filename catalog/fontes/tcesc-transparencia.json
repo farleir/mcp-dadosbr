@@ -1,0 +1,30 @@
+{
+  "id": "tcesc-transparencia",
+  "nome": "TCE-SC: Portal Transparência (dados abertos)",
+  "nivel": "estadual",
+  "mantenedor": "Tribunal de Contas do Estado de SC",
+  "tipo": "a_definir",
+  "url": "https://transparencia.tcesc.tc.br/",
+  "api_base": null,
+  "autenticacao": "a validar",
+  "ao_vivo": null,
+  "temas": [
+    "despesas municipais",
+    "licitações",
+    "e-Sfinge"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio",
+    "cnpj"
+  ],
+  "licenca": "a validar",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "citado pela página de APIs do TCE-SC",
+    "status": "a_validar",
+    "notas": "Prioridade alta: é a fonte mais rica sobre gasto dos 295 municípios."
+  },
+  "fontes_da_informacao": [
+    "https://www.tcesc.tc.br/apis-dados-abertos"
+  ]
+}

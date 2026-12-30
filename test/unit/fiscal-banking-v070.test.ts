@@ -51,7 +51,7 @@ describe("TCK-0042 / DES-0038: Fiscal, Banking, Calendar & DDD Tools", () => {
   });
 
   describe("Wave-2 integrated registration, Worker compatibility & idempotency", () => {
-    it("keeps zero node:* imports in schemas and tool module and exposes 29 tools via barrel", () => {
+    it("keeps zero node:* imports in schemas and tool module and exposes 31 tools via barrel", () => {
       const schemasSrc = readFileSync(
         resolve(ROOT, "lib/shared/fiscal-banking-schemas.ts"),
         "utf8",
@@ -64,7 +64,7 @@ describe("TCK-0042 / DES-0038: Fiscal, Banking, Calendar & DDD Tools", () => {
       expect(schemasSrc).not.toMatch(/(?:from|import)\s+["']node:/);
       expect(schemasSrc).toMatch(/from ["']zod["']/);
       expect(toolsSrc).not.toMatch(/(?:from|import)\s+["']node:/);
-      expect(getToolCount()).toBe(29);
+      expect(getToolCount()).toBe(31);
       expect(hasTool("cnae_ncm_lookup")).toBe(true);
       expect(hasTool("sistema_financeiro_lookup")).toBe(true);
       expect(hasTool("feriados_ddd_lookup")).toBe(true);
@@ -74,7 +74,7 @@ describe("TCK-0042 / DES-0038: Fiscal, Banking, Calendar & DDD Tools", () => {
       const warnSpy = vi.spyOn(console, "warn").mockImplementation(() => {});
 
       registerFiscalBankingTools();
-      expect(getToolCount()).toBe(29);
+      expect(getToolCount()).toBe(31);
       expect(hasTool("cnae_ncm_lookup")).toBe(true);
       expect(hasTool("sistema_financeiro_lookup")).toBe(true);
       expect(hasTool("feriados_ddd_lookup")).toBe(true);
@@ -84,7 +84,7 @@ describe("TCK-0042 / DES-0038: Fiscal, Banking, Calendar & DDD Tools", () => {
 
       // Subsequent calls must remain no-ops (no overwrite warning, count unchanged)
       registerFiscalBankingTools();
-      expect(getToolCount()).toBe(29);
+      expect(getToolCount()).toBe(31);
       expect(warnSpy).not.toHaveBeenCalled();
 
       for (const tool of [

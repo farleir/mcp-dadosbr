@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   test:
-    if: github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)
+    if: github.repository == 'cristianoaredes/mcp-dadosbr' && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
     name: Test & Build
     runs-on:
       - self-hosted
@@ -77,7 +77,7 @@ jobs:
           '
 
   lint:
-    if: github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)
+    if: github.repository == 'cristianoaredes/mcp-dadosbr' && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
     name: Code Quality
     outputs:
       package-version: ${{ steps.package.outputs.version }}
@@ -141,7 +141,7 @@ jobs:
           fi
 
   cloudflare:
-    if: github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)
+    if: github.repository == 'cristianoaredes/mcp-dadosbr' && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
     name: Cloudflare Workers Build
     runs-on:
       - self-hosted
@@ -313,7 +313,7 @@ jobs:
       - x64
       - ${{ github.event_name == 'pull_request' && format('dadosbr-pr-{0}', github.run_id) || format('dadosbr-ci-{0}', github.run_id) }}
     needs: [test, lint, cloudflare, publish-dev]
-    if: always() && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
+    if: always() && github.repository == 'cristianoaredes/mcp-dadosbr' && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
 
     steps:
       - name: Generate CI summary

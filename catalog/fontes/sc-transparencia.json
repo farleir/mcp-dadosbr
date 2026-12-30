@@ -1,0 +1,28 @@
+{
+  "id": "sc-transparencia",
+  "nome": "Portal da Transparência do Poder Executivo de SC",
+  "nivel": "estadual",
+  "mantenedor": "Governo do Estado de SC",
+  "tipo": "a_definir",
+  "url": "https://www.transparencia.sc.gov.br",
+  "api_base": null,
+  "autenticacao": "a validar",
+  "ao_vivo": null,
+  "temas": [
+    "despesa",
+    "receita",
+    "servidores",
+    "contratos"
+  ],
+  "chaves": [
+    "cnpj"
+  ],
+  "licenca": "a validar",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "nenhum (host fora do alcance desta sessão)",
+    "status": "a_validar",
+    "notas": "Verificar se há API ou só exportação CSV."
+  },
+  "fontes_da_informacao": []
+}

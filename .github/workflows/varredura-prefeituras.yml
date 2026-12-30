@@ -1,0 +1,108 @@
+name: Varredura de portais de prefeituras
+
+# Varre, em rodízio contínuo, os portais das prefeituras atrás de dados sem API (planilhas, CSV, PDFs)
+# e propõe a atualização do catálogo estático num PR (nunca push direto na main).
+#
+# Cota: só roda quando o repositório é público (Actions grátis e sem limite de minutos em runners padrão).
+# Enquanto o repo for privado, o job é pulado antes de pegar um runner, então não gasta minutos.
+# Pré-requisito para o PR automático: Settings > Actions > General > "Allow GitHub Actions to create and
+# approve pull requests". Sem isso, o commit vai para a branch varredura/automatica e o PR fica para abrir à mão.
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # 4 lotes por dia; ~30 municípios por lote cobre SC (295) em cerca de 2,5 dias
+  workflow_dispatch:
+    inputs:
+      uf:
+        description: UF (sigla)
+        default: SC
+      municipios:
+        description: Municípios por execução
+        default: "30"
+      minutos:
+        description: Tempo máximo da varredura (minutos)
+        default: "40"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: varredura-prefeituras
+  cancel-in-progress: false
+
+env:
+  BRANCH: varredura/automatica
+  UF: ${{ inputs.uf || 'SC' }}
+  MUNICIPIOS: ${{ inputs.municipios || '30' }}
+  MINUTOS: ${{ inputs.minutos || '40' }}
+
+jobs:
+  varrer:
+    if: ${{ !github.event.repository.private || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.x"
+
+      - name: Continuar da branch da varredura (ou criar a partir da main)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit origin/main || { echo "::error::conflito ao trazer a main para $BRANCH; resolva à mão"; exit 1; }
+          else
+            git checkout -b "$BRANCH"
+          fi
+
+      - name: Semente de municípios (IBGE), se ainda não existe
+        run: |
+          uf_min=$(echo "$UF" | tr '[:upper:]' '[:lower:]')
+          test -f "catalog/varredura/$uf_min/municipios.json" || python scripts/varrer_portais.py semear --uf "$UF"
+
+      - name: Varrer o próximo lote
+        env:
+          VARREDURA_CONTATO: https://github.com/${{ github.repository }}
+        run: python scripts/varrer_portais.py varrer --uf "$UF" --municipios "$MUNICIPIOS" --minutos "$MINUTOS"
+
+      - name: Validar e regenerar o catálogo
+        run: |
+          python scripts/catalog.py validar
+          python scripts/catalog.py mapa
+          python scripts/catalog.py exportar
+          node scripts/gerar-catalogo.mjs
+          python -m unittest discover -s tests
+
+      - name: Commit e PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add catalog/varredura catalogo.json lib/catalogo/dados.ts docs/CATALOGO_FONTES_SC.md
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "catalogo: varredura de portais ($UF, $(date -u +%Y-%m-%dT%H:%MZ))"
+          git push origin "$BRANCH"
+          if [ -z "$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" \
+              --title "Catálogo: achados da varredura de portais de prefeituras" \
+              --body "PR aberto pela varredura automática (.github/workflows/varredura-prefeituras.yml). Cada execução acrescenta commits aqui.
+
+          Antes: o catálogo não tinha os arquivos achados nos portais das prefeituras desde o último merge.
+          Depois: catalog/varredura/<uf>/municipios/<ibge>.json com os links achados (só metadados), catalogo.json e lib/catalogo/dados.ts regenerados.
+          Porquê: manter o catálogo do MCP em dia sem servidor pago; os achados ficam marcados como não validados até alguém conferir.
+
+          Revise uma amostra dos links antes de fazer merge." \
+              || echo "::warning::não consegui abrir o PR; confira a permissão de PRs pelo Actions ou abra à mão a partir de $BRANCH"
+          fi

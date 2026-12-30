@@ -1,0 +1,29 @@
+{
+  "id": "ibge-servicodados",
+  "nome": "IBGE: API de serviço de dados (localidades, agregados/SIDRA)",
+  "nivel": "federal",
+  "mantenedor": "IBGE",
+  "tipo": "rest",
+  "url": "https://servicodados.ibge.gov.br/api/docs",
+  "api_base": "https://servicodados.ibge.gov.br/api/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "lista mestre de municípios",
+    "população",
+    "PIB municipal",
+    "censo"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio",
+    "codigo_ibge_uf"
+  ],
+  "licenca": "dados públicos do IBGE",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; não testado ao vivo nesta sessão",
+    "status": "a_validar",
+    "notas": "Base da lista mestre dos 295 municípios de SC (mesma ideia do coletor do turismo.sc)."
+  },
+  "fontes_da_informacao": []
+}

@@ -11,6 +11,12 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 ---
 
+## Modifications in this fork
+
+Modified by Farleir Minozzo (<https://github.com/farleir/mcp-dadosbr>), December 2026, also under `AGPL-3.0-only`: a catalogue of public data sources without an API (`catalog/`, `catalogo.json`, `lib/catalogo/`), the tools `catalogo_buscar` and `catalogo_detalhar`, a question page at `/`, a municipal portal scanner (`scripts/varrer_portais.py`) and deployment settings.
+
+---
+
 ## Third-Party Services, Protocols, and APIs
 
 This project integrates with public APIs and open-source components maintained by third parties. Their terms of service and licenses apply independently.

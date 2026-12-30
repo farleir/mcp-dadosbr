@@ -23,6 +23,18 @@ O **MCP DadosBR** é um servidor open source do [Model Context Protocol (MCP)](h
 
 ---
 
+## Neste fork: fontes sem API
+
+Este fork acrescenta o que não tem API (planilhas, PDFs, páginas de transparência, TEDs e fundações de apoio), com foco em Santa Catarina:
+
+- **Página de perguntas** em `/`: você escreve a pergunta e recebe a fonte e um prompt pronto para a sua IA.
+- **2 ferramentas novas** (31 no total): `catalogo_buscar` e `catalogo_detalhar`.
+- **Catálogo em arquivos** (`catalog/`), atualizado por PR, com [varredura de prefeituras](docs/VARREDURA.md) no GitHub Actions.
+
+Como testar: [docs/TESTAR.md](docs/TESTAR.md). O restante deste README é o do projeto de origem.
+
+---
+
 ## O problema
 
 ### Seu assistente sabe falar sobre o Brasil. Não sabe o estado atual de um CNPJ, de uma taxa do Banco Central ou de um edital publicado hoje.

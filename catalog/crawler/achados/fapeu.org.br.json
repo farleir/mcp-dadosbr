@@ -1,0 +1,51 @@
+{
+ "host": "fapeu.org.br",
+ "atualizado_em": "2026-12-29T15:24:50+00:00",
+ "achados": [
+  {
+   "url": "https://fapeu.org.br/projetostransparencia",
+   "formato": "html",
+   "titulo": "Portal da Transparência - Fundação de Amparo à Pesquisa e Extensão Universitária",
+   "pagina": "https://fapeu.org.br/projetostransparencia",
+   "visto_primeiro_em": "2026-12-29T14:29:13+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:34+00:00",
+   "relevancia": 11
+  },
+  {
+   "url": "https://fapeu.org.br/pdfs/Transparencia/Projetos/ResolucaoNormativa/resolu%C3%A7%C3%A3o_13_cun_2011.pdf",
+   "formato": "pdf",
+   "titulo": "Resolução Normativa 13/2011/CUn - Projetos de Ensino Graduação e Pós-Graduação stricto sensu - 1%",
+   "pagina": "https://fapeu.org.br/projetostransparencia",
+   "visto_primeiro_em": "2026-12-29T14:29:13+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:34+00:00",
+   "relevancia": 4
+  },
+  {
+   "url": "https://fapeu.org.br/pdfs/Transparencia/Projetos/ResolucaoNormativa/resoluao_normativa_15_cun_2011_curso_especializacao.pdf",
+   "formato": "pdf",
+   "titulo": "Resolução Normativa 15/2011/CUn - Projetos de Ensino Pós-graduação, latusensu - 15%",
+   "pagina": "https://fapeu.org.br/projetostransparencia",
+   "visto_primeiro_em": "2026-12-29T14:29:13+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:34+00:00",
+   "relevancia": 4
+  },
+  {
+   "url": "https://fapeu.org.br/pdfs/Transparencia/Projetos/ResolucaoNormativa/resolucao_normativa_47_2014_pesquisa.pdf",
+   "formato": "pdf",
+   "titulo": "Resolução Normativa 47/2014/CUn - Projetos de Pesquisa - 10%",
+   "pagina": "https://fapeu.org.br/projetostransparencia",
+   "visto_primeiro_em": "2026-12-29T14:29:13+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:34+00:00",
+   "relevancia": 4
+  },
+  {
+   "url": "https://fapeu.org.br/pdfs/Transparencia/Projetos/ResolucaoNormativa/resolucao_normativa_88_2016_extensao.pdf",
+   "formato": "pdf",
+   "titulo": "Resolução Normativa 88/2016/CUn - Projetos de Extensão - 7%",
+   "pagina": "https://fapeu.org.br/projetostransparencia",
+   "visto_primeiro_em": "2026-12-29T14:29:13+00:00",
+   "visto_ultimo_em": "2026-12-29T15:23:34+00:00",
+   "relevancia": 4
+  }
+ ]
+}

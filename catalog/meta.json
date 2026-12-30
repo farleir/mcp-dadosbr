@@ -1,0 +1,63 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-29",
+  "escopo": "Santa Catarina: municipal, estadual e federal com recorte SC; TEDs e fundações de apoio de universidades federais também de fora de SC (começando por Alagoas)",
+  "chaves_de_juncao": {
+    "codigo_ibge_municipio": "7 dígitos; SC começa com 42. Chave mestra para cruzar fontes municipais.",
+    "codigo_ibge_uf": "42 = Santa Catarina",
+    "cnpj": "Órgãos, fornecedores e entidades. Normalizar só dígitos (14).",
+    "cpf": "Dado pessoal. Não usar como chave de cruzamento no MCP (LGPD)."
+  },
+  "municipios_nota": "Códigos conferidos na API de localidades do IBGE em 26/12/2026; a lista completa vem da varredura (semear).",
+  "municipios": [
+    {"codigo_ibge": "4202909", "nome": "Brusque", "uf": "SC"},
+    {"codigo_ibge": "4204608", "nome": "Criciúma", "uf": "SC"},
+    {"codigo_ibge": "4205407", "nome": "Florianópolis", "uf": "SC"},
+    {"codigo_ibge": "4208203", "nome": "Itajaí", "uf": "SC"},
+    {"codigo_ibge": "4208906", "nome": "Jaraguá do Sul", "uf": "SC"},
+    {"codigo_ibge": "4209300", "nome": "Lages", "uf": "SC"},
+    {"codigo_ibge": "4211900", "nome": "Palhoça", "uf": "SC"},
+    {"codigo_ibge": "4216602", "nome": "São José", "uf": "SC"}
+  ],
+  "categorias": [
+    {"id": "governo", "nome": "Governo e administração pública", "termos": ["transparência", "gestão", "servidores", "licitações", "contratações", "contratos", "atas", "compras", "fornecedores", "diário oficial", "controle externo", "controle interno", "leis", "proposições", "deputados", "votações", "candidaturas", "eleições", "sanções", "prestação de contas", "unidades gestoras", "catálogo de datasets"]},
+    {"id": "economia", "nome": "Economia e finanças", "termos": ["finanças", "orçamento", "receita", "despesa", "dívida", "PIB", "economia", "emprego", "renda", "empresas", "comércio exterior", "IPCA", "Selic", "câmbio", "crédito", "repasses", "convênios", "emendas", "transferências"]},
+    {"id": "saude", "nome": "Saúde", "termos": ["saúde", "vacinação", "internações", "dengue", "estabelecimentos"]},
+    {"id": "educacao", "nome": "Educação e pesquisa", "termos": ["educação", "escolas", "IDEB", "universidade", "pesquisa", "matrículas", "bolsas"]},
+    {"id": "meio-ambiente", "nome": "Meio ambiente", "termos": ["meio ambiente", "clima", "unidades de conservação", "chuva"]},
+    {"id": "energia-saneamento", "nome": "Energia e saneamento", "termos": ["energia", "saneamento", "água", "esgoto", "resíduos", "lixo", "gás"]},
+    {"id": "mobilidade", "nome": "Mobilidade e infraestrutura", "termos": ["mobilidade", "trânsito", "transporte", "frota", "combustível", "infraestrutura", "habitação", "pavimentação", "manutenção de frota"]},
+    {"id": "geografia", "nome": "Geografia e território", "termos": ["geografia", "território", "mapas", "bairros", "geoprocessamento", "lista mestre de municípios"]},
+    {"id": "ciencia", "nome": "Ciência e tecnologia", "termos": ["ciência", "tecnologia", "startups", "patentes", "inovação"]},
+    {"id": "sociedade", "nome": "Sociedade e indicadores sociais", "termos": ["assistência social", "cultura", "segurança pública", "população", "censo", "indicadores", "perfil do município", "esporte", "cadastro único"]}
+  ],
+  "ordem": [
+    "sc-dados-abertos",
+    "ciga-dados",
+    "tcesc-apis",
+    "tcesc-transparencia",
+    "sc-transparencia",
+    "sef-sc-api-portal",
+    "alesc",
+    "municipios-portais-proprios",
+    "prefeitura-joinville",
+    "prefeitura-blumenau",
+    "prefeitura-chapeco",
+    "prefeitura-balneario-camboriu",
+    "transferegov-ted",
+    "ufsc-transparencia",
+    "ufal-transparencia",
+    "fundepes-transparencia",
+    "ibge-servicodados",
+    "siconfi",
+    "pncp",
+    "compras-gov",
+    "dados-gov-br",
+    "portal-transparencia-federal",
+    "camara-deputados",
+    "tse-dados",
+    "querido-diario",
+    "bcb-sgs",
+    "opendatasus"
+  ]
+}

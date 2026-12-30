@@ -1,0 +1,29 @@
+{
+  "id": "portal-transparencia-federal",
+  "nome": "Portal da Transparência do Governo Federal: API",
+  "nivel": "federal",
+  "mantenedor": "CGU",
+  "tipo": "rest",
+  "url": "https://portaldatransparencia.gov.br/api-de-dados",
+  "api_base": "https://api.portaldatransparencia.gov.br/api-de-dados/",
+  "autenticacao": "chave gratuita (cabeçalho chave-api-dados), a confirmar",
+  "ao_vivo": true,
+  "temas": [
+    "transferências a municípios de SC",
+    "convênios",
+    "emendas",
+    "sanções (CEIS/CNEP)"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio",
+    "cnpj"
+  ],
+  "licenca": "dados abertos",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; não testado ao vivo nesta sessão",
+    "status": "a_validar",
+    "notas": "Chave seria segredo do Worker (nunca no repo). Sanções CEIS/CNEP cruzadas com fornecedores do PNCP em SC é caso de uso forte."
+  },
+  "fontes_da_informacao": []
+}

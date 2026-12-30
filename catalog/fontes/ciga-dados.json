@@ -1,0 +1,31 @@
+{
+  "id": "ciga-dados",
+  "nome": "CIGA Dados (Consórcio de Informática na Gestão Pública Municipal)",
+  "nivel": "municipal",
+  "mantenedor": "CIGA (consórcio de municípios de SC)",
+  "tipo": "ckan",
+  "url": "https://dados.ciga.sc.gov.br",
+  "api_base": "https://dados.ciga.sc.gov.br/api/3/action/",
+  "autenticacao": "nenhuma para leitura (presumida, padrão CKAN)",
+  "ao_vivo": true,
+  "temas": [
+    "DOM/SC (Diário Oficial dos Municípios)",
+    "consumo de combustível",
+    "manutenção de frota"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio",
+    "cnpj"
+  ],
+  "licenca": "nenhuma declarada (\"No License Provided\") no recurso consultado",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "página inicial e página de recurso do portal",
+    "status": "parcial",
+    "notas": "CKAN 2.9.2, 598 datasets, 4 organizações (ex.: CINCATARINA). Publicações do DOM/SC em ZIP por janela de horário (ex.: 05/01/2026 12:00 a 15:59, 373 publicações). Sem DataStore visível: o MCP precisa baixar e indexar o ZIP. Licença ausente é risco para revenda."
+  },
+  "fontes_da_informacao": [
+    "https://dados.ciga.sc.gov.br/en/",
+    "https://dados.ciga.sc.gov.br/en/dataset/domsc-publicacoes-de-01-2026/resource/7e021ba4-47a2-449c-84be-1a03bd2bdb37"
+  ]
+}

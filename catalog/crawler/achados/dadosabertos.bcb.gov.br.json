@@ -1,0 +1,2706 @@
+{
+ "host": "dadosabertos.bcb.gov.br",
+ "atualizado_em": "2026-12-29T15:46:56+00:00",
+ "achados": [
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "formato": "html",
+   "titulo": "Dívida bruta do governo geral (% PIB) - Metodologia utilizada a partir de 2008 - Conjunto de dados - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:46:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "visto_primeiro_em": "2026-12-29T14:53:08+00:00",
+   "visto_ultimo_em": "2026-12-29T14:53:18+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/51bb4791-ff03-416f-895d-a7cb9754a221",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:46:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/51bb4791-ff03-416f-895d-a7cb9754a221?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "visto_primeiro_em": "2026-12-29T14:53:08+00:00",
+   "visto_ultimo_em": "2026-12-29T14:53:18+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total",
+   "formato": "html",
+   "titulo": "Inadimplência da carteira...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/2c399efa-5bd0-44b8-a443-2df5a3e84ea7",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total",
+   "visto_primeiro_em": "2026-12-29T14:46:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:27+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/2c399efa-5bd0-44b8-a443-2df5a3e84ea7?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:52:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "formato": "html",
+   "titulo": "Inadimplência da carteira de crédito - Total - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:46:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:52:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a",
+   "formato": "html",
+   "titulo": "Taxa média mensal de juros...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "formato": "html",
+   "titulo": "Taxa média mensal de juros das operações de crédito com recursos livres - Pessoas físicas - Aquisição de veículos - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:45:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:52:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/84783604-de48-4364-9f04-72d8b7af45d5",
+   "formato": "html",
+   "titulo": "Taxa média mensal de juros das operações de crédito com recursos livres - Pessoas físicas - Aquisição de veículos - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/84783604-de48-4364-9f04-72d8b7af45d5",
+   "visto_primeiro_em": "2026-12-29T14:45:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/84783604-de48-4364-9f04-72d8b7af45d5?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:52:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes",
+   "formato": "html",
+   "titulo": "Taxa de juros - Selic...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "formato": "html",
+   "titulo": "Taxa de juros - Selic acumulada no mês - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:45:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:52:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/8d89e97c-b09f-4d89-a49e-21d6fde0db70",
+   "formato": "html",
+   "titulo": "Taxa de juros - Selic acumulada no mês - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/8d89e97c-b09f-4d89-a49e-21d6fde0db70",
+   "visto_primeiro_em": "2026-12-29T14:45:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:16+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/8d89e97c-b09f-4d89-a49e-21d6fde0db70?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:52:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da base monetária ampliada - Juros sobre depósitos compulsórios (saldo em final de período) - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:45:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:51:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/ba974894-677f-455e-b02d-4837b8735b8b",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da base monetária ampliada - Juros sobre depósitos compulsórios (saldo em final de período) - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/ba974894-677f-455e-b02d-4837b8735b8b",
+   "visto_primeiro_em": "2026-12-29T14:45:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/ba974894-677f-455e-b02d-4837b8735b8b?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:51:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da base monetária ampliada - Juros total (saldo em final de período) - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:45:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:51:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/a1bde957-56f0-4f8a-b372-7a05b51519eb",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da base monetária ampliada - Juros total (saldo em final de período) - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/a1bde957-56f0-4f8a-b372-7a05b51519eb",
+   "visto_primeiro_em": "2026-12-29T14:45:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:36+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/a1bde957-56f0-4f8a-b372-7a05b51519eb?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:51:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da base monetária ampliada - Variação da base ampliada (saldo em final de período) - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:51:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/c33c93ba-841d-437e-9e2a-c5f9d37e8cb9",
+   "formato": "html",
+   "titulo": "Fatores condicionantes da base monetária ampliada - Variação da base ampliada (saldo em final de período) - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/c33c93ba-841d-437e-9e2a-c5f9d37e8cb9",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:16+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/c33c93ba-841d-437e-9e2a-c5f9d37e8cb9?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:51:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "formato": "html",
+   "titulo": "Taxas de juros - TJLP mensal",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "formato": "html",
+   "titulo": "Taxas de juros - TJLP mensal - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:50:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/a262a548-c7de-4d0e-a108-49a2b43f7b0d",
+   "formato": "html",
+   "titulo": "Taxas de juros - TJLP mensal - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/a262a548-c7de-4d0e-a108-49a2b43f7b0d",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/a262a548-c7de-4d0e-a108-49a2b43f7b0d?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:50:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "formato": "html",
+   "titulo": "Saldo mensal de depósitos...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "formato": "html",
+   "titulo": "Saldo mensal de depósitos de poupança - SBPE e rural - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:50:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/e6998aec-9979-4192-b3dc-e06627bd5e5a",
+   "formato": "html",
+   "titulo": "Saldo mensal de depósitos de poupança - SBPE e rural - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/e6998aec-9979-4192-b3dc-e06627bd5e5a",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/e6998aec-9979-4192-b3dc-e06627bd5e5a?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:50:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss",
+   "formato": "html",
+   "titulo": "NFSP - Fluxo mensal...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "formato": "html",
+   "titulo": "NFSP - Fluxo mensal corrente - Resultado primário - Total - Governo Federal sem INSS - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:44:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:50:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/ee94aec8-647a-45bd-99c4-098de21b5a4a",
+   "formato": "html",
+   "titulo": "NFSP - Fluxo mensal corrente - Resultado primário - Total - Governo Federal sem INSS - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/ee94aec8-647a-45bd-99c4-098de21b5a4a",
+   "visto_primeiro_em": "2026-12-29T14:44:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:16+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/ee94aec8-647a-45bd-99c4-098de21b5a4a?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:50:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss",
+   "formato": "html",
+   "titulo": "NFSP - Fluxo mensal...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "formato": "html",
+   "titulo": "NFSP - Fluxo mensal corrente - Resultado primário - Total - INSS - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:44:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:49:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/79d882ba-8fc0-47a9-814b-cc5e73b63863",
+   "formato": "html",
+   "titulo": "NFSP - Fluxo mensal corrente - Resultado primário - Total - INSS - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/79d882ba-8fc0-47a9-814b-cc5e73b63863",
+   "visto_primeiro_em": "2026-12-29T14:44:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:57+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/79d882ba-8fc0-47a9-814b-cc5e73b63863?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:49:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins",
+   "formato": "html",
+   "titulo": "NFSP (% PIB) - Fluxo...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "formato": "html",
+   "titulo": "NFSP (% PIB) - Fluxo acumulado em 12 meses - Resultado primário - Total - Governo Federal sem INSS - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:44:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:49:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/5400f7c1-95d3-4d3d-bb9d-f1347206d3a0",
+   "formato": "html",
+   "titulo": "NFSP (% PIB) - Fluxo acumulado em 12 meses - Resultado primário - Total - Governo Federal sem INSS - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/5400f7c1-95d3-4d3d-bb9d-f1347206d3a0",
+   "visto_primeiro_em": "2026-12-29T14:44:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/5400f7c1-95d3-4d3d-bb9d-f1347206d3a0?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:49:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss",
+   "formato": "html",
+   "titulo": "NFSP (% PIB) - Fluxo...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "formato": "html",
+   "titulo": "NFSP (% PIB) - Fluxo acumulado em 12 meses - Resultado primário - Total - INSS - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:49:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/7e23732c-d6bc-4c62-89b1-75c8980974e0",
+   "formato": "html",
+   "titulo": "NFSP (% PIB) - Fluxo acumulado em 12 meses - Resultado primário - Total - INSS - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/7e23732c-d6bc-4c62-89b1-75c8980974e0",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:16+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/7e23732c-d6bc-4c62-89b1-75c8980974e0?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:49:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios",
+   "formato": "html",
+   "titulo": "Dólar comercial (venda e...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/061ad7c7-0228-4c33-92ff-b6b3aa0235d2",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/061ad7c7-0228-4c33-92ff-b6b3aa0235d2",
+   "formato": "html",
+   "titulo": "Dólar comercial (venda e compra) - cotações diárias - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/061ad7c7-0228-4c33-92ff-b6b3aa0235d2",
+   "visto_primeiro_em": "2026-12-29T14:44:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/061ad7c7-0228-4c33-92ff-b6b3aa0235d2?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/061ad7c7-0228-4c33-92ff-b6b3aa0235d2",
+   "visto_primeiro_em": "2026-12-29T14:48:38+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/472f1280-edb1-4cc2-ba36-7bfdd04c1fef",
+   "formato": "html",
+   "titulo": "Dólar comercial (venda e compra) - cotações diárias - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/472f1280-edb1-4cc2-ba36-7bfdd04c1fef",
+   "visto_primeiro_em": "2026-12-29T14:44:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/472f1280-edb1-4cc2-ba36-7bfdd04c1fef?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/061ad7c7-0228-4c33-92ff-b6b3aa0235d2",
+   "visto_primeiro_em": "2026-12-29T14:48:38+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/ae69aa94-4194-45a6-8bae-12904af7e176",
+   "formato": "html",
+   "titulo": "Dólar comercial (venda e compra) - cotações diárias - API - Navegador de Dados - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/ae69aa94-4194-45a6-8bae-12904af7e176",
+   "visto_primeiro_em": "2026-12-29T14:44:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/ae69aa94-4194-45a6-8bae-12904af7e176?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Navegador de Dados",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios/resource/061ad7c7-0228-4c33-92ff-b6b3aa0235d2",
+   "visto_primeiro_em": "2026-12-29T14:48:38+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos",
+   "formato": "html",
+   "titulo": "Estatísticas do SPI -...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/38562567-8958-4d5f-93a8-947d5eedd07f",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:36+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/38562567-8958-4d5f-93a8-947d5eedd07f",
+   "formato": "html",
+   "titulo": "Estatísticas do SPI - Sistema de Pagamentos Instantâneos - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/38562567-8958-4d5f-93a8-947d5eedd07f",
+   "visto_primeiro_em": "2026-12-29T14:43:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:36+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/38562567-8958-4d5f-93a8-947d5eedd07f?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/38562567-8958-4d5f-93a8-947d5eedd07f",
+   "visto_primeiro_em": "2026-12-29T14:47:58+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:36+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/6646bf98-ac08-4417-bb1c-b3a48bbb6a0c",
+   "formato": "html",
+   "titulo": "Estatísticas do SPI - Sistema de Pagamentos Instantâneos - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/6646bf98-ac08-4417-bb1c-b3a48bbb6a0c",
+   "visto_primeiro_em": "2026-12-29T14:43:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/6646bf98-ac08-4417-bb1c-b3a48bbb6a0c?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/38562567-8958-4d5f-93a8-947d5eedd07f",
+   "visto_primeiro_em": "2026-12-29T14:47:58+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:36+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/cbf3fcba-60b9-4d58-814e-4c23952e1890",
+   "formato": "html",
+   "titulo": "Estatísticas do SPI - Sistema de Pagamentos Instantâneos - API - Navegador de Dados - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/cbf3fcba-60b9-4d58-814e-4c23952e1890",
+   "visto_primeiro_em": "2026-12-29T14:43:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:16+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/cbf3fcba-60b9-4d58-814e-4c23952e1890?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Navegador de Dados",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/38562567-8958-4d5f-93a8-947d5eedd07f",
+   "visto_primeiro_em": "2026-12-29T14:47:58+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:36+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "formato": "html",
+   "titulo": "Matriz de Dados do Crédito...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "formato": "html",
+   "titulo": "Matriz de Dados do Crédito Rural - MDCR - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/49877b13-be6b-43ec-8bf8-a048c9c0c5aa",
+   "formato": "html",
+   "titulo": "Matriz de Dados do Crédito Rural - MDCR - API - Navegador de Dados - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/49877b13-be6b-43ec-8bf8-a048c9c0c5aa",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/49877b13-be6b-43ec-8bf8-a048c9c0c5aa?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Navegador de Dados",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/4fc1ebee-7fba-4e58-84c4-2fee839bda0d",
+   "formato": "html",
+   "titulo": "Matriz de Dados do Crédito Rural - MDCR - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/4fc1ebee-7fba-4e58-84c4-2fee839bda0d",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/4fc1ebee-7fba-4e58-84c4-2fee839bda0d?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/pix",
+   "formato": "html",
+   "titulo": "Estatísticas do Pix",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "formato": "html",
+   "titulo": "Estatísticas do Pix - API - Navegador de Dados - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Navegador de Dados",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "visto_primeiro_em": "2026-12-29T14:46:58+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/4729e00c-0043-4c3e-ae56-fc5f04682f19",
+   "formato": "html",
+   "titulo": "Estatísticas do Pix - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/4729e00c-0043-4c3e-ae56-fc5f04682f19",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:26+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/4729e00c-0043-4c3e-ae56-fc5f04682f19?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "visto_primeiro_em": "2026-12-29T14:46:58+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/ad02192b-67c7-47bf-b8c3-c90e2a54c5eb",
+   "formato": "html",
+   "titulo": "Estatísticas do Pix - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/ad02192b-67c7-47bf-b8c3-c90e2a54c5eb",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:16+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/ad02192b-67c7-47bf-b8c3-c90e2a54c5eb?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/346d0fb2-3c75-405e-83db-1099507fe42f",
+   "visto_primeiro_em": "2026-12-29T14:46:58+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:37+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
+   "formato": "html",
+   "titulo": "Taxas de Câmbio - todos os...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/31c63037-2ae9-497a-bcb6-0cc70b1cf77f",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/31c63037-2ae9-497a-bcb6-0cc70b1cf77f",
+   "formato": "html",
+   "titulo": "Taxas de Câmbio - todos os boletins diários - API - Navegador de Dados - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/31c63037-2ae9-497a-bcb6-0cc70b1cf77f",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/31c63037-2ae9-497a-bcb6-0cc70b1cf77f?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Navegador de Dados",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/31c63037-2ae9-497a-bcb6-0cc70b1cf77f",
+   "visto_primeiro_em": "2026-12-29T14:46:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/61318ccb-db9d-4d6c-87f5-d8013af7a401",
+   "formato": "html",
+   "titulo": "Taxas de Câmbio - todos os boletins diários - API - Documentação Swagger - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/61318ccb-db9d-4d6c-87f5-d8013af7a401",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:56+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/61318ccb-db9d-4d6c-87f5-d8013af7a401?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Documentação Swagger",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/31c63037-2ae9-497a-bcb6-0cc70b1cf77f",
+   "visto_primeiro_em": "2026-12-29T14:46:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/a97a50fe-e12a-4cf4-b7e9-6575a2e2ece0",
+   "formato": "html",
+   "titulo": "Taxas de Câmbio - todos os boletins diários - API - Endpoint OData - Portal de Dados Abertos do Banco Central do Brasil",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/a97a50fe-e12a-4cf4-b7e9-6575a2e2ece0",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:46+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/a97a50fe-e12a-4cf4-b7e9-6575a2e2ece0?inner_span=True",
+   "formato": "html",
+   "titulo": "API - Endpoint OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios/resource/31c63037-2ae9-497a-bcb6-0cc70b1cf77f",
+   "visto_primeiro_em": "2026-12-29T14:46:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:41:06+00:00",
+   "relevancia": 7
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/01a21961-b32d-4691-9fa7-7c2849230e1c",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/01a21961-b32d-4691-9fa7-7c2849230e1c?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Tipo de...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/190a42a7-b49b-41b6-9ff5-b6b14f6c612b",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/190a42a7-b49b-41b6-9ff5-b6b14f6c612b?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Faixa de Valores",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/321a1638-9139-4fdd-b190-07c1babcc68c",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/321a1638-9139-4fdd-b190-07c1babcc68c?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Fonte...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/349acd67-0d40-40db-9f51-4f202e5c0ca2",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/349acd67-0d40-40db-9f51-4f202e5c0ca2?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Fonte...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/34da3179-e841-470a-a345-68ddfa52049b",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/34da3179-e841-470a-a345-68ddfa52049b?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Segmento e IF",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/50a78d8d-e8f3-42e0-80ba-4eaef2d86d7a",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/50a78d8d-e8f3-42e0-80ba-4eaef2d86d7a?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos de...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/5e70f0f7-61ea-4c39-b7ed-2dae9166bdca",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/5e70f0f7-61ea-4c39-b7ed-2dae9166bdca?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos de Custeio...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/789df5a7-5b9c-4128-88b0-96db41846c0e",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/789df5a7-5b9c-4128-88b0-96db41846c0e?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos de...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/7fc7648f-db43-408c-8431-c7b7809421ec",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/7fc7648f-db43-408c-8431-c7b7809421ec?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos de...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/92320a8b-a023-45b8-abde-b2ecd6db40f2",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/92320a8b-a023-45b8-abde-b2ecd6db40f2?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/9e07c722-76be-4c70-ba01-3a963ca07655",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/9e07c722-76be-4c70-ba01-3a963ca07655?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/9f7c9d6f-3339-415f-83a3-058cc30ba2cf",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/9f7c9d6f-3339-415f-83a3-058cc30ba2cf?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos de Custeio...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/a2133b2e-e212-4d11-b67b-6c2bd785bff0",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/a2133b2e-e212-4d11-b67b-6c2bd785bff0?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Região e UF",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/c8c64db1-17e7-4bb7-a0d5-7be34fb47e34",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/c8c64db1-17e7-4bb7-a0d5-7be34fb47e34?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Município",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/cc5c3be7-b645-4641-a3ce-a3f912392fbe",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/cc5c3be7-b645-4641-a3ce-a3f912392fbe?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Faixa...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/cf459be2-2525-42e4-a1bd-340c1c0c8064",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/cf459be2-2525-42e4-a1bd-340c1c0c8064?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Região,...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/e8dbe1c3-443d-42dd-9e67-0e1e7b6b3213",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/e8dbe1c3-443d-42dd-9e67-0e1e7b6b3213?inner_span=True",
+   "formato": "html",
+   "titulo": "Contratos por Região,...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural/resource/16bf76a9-c17a-4f64-8cc2-a900d0437096",
+   "visto_primeiro_em": "2026-12-29T14:47:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:42:06+00:00",
+   "relevancia": 6
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/",
+   "formato": "html",
+   "titulo": "Início",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset",
+   "formato": "html",
+   "titulo": "Dados",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/4dce1117-a46a-4d49-972c-084200928c1d",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:46:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/4dce1117-a46a-4d49-972c-084200928c1d?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-13762...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "visto_primeiro_em": "2026-12-29T14:53:08+00:00",
+   "visto_ultimo_em": "2026-12-29T14:53:18+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/597740e4-a243-4f3f-9cbe-2f3cb5010f73",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:46:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/597740e4-a243-4f3f-9cbe-2f3cb5010f73?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "visto_primeiro_em": "2026-12-29T14:53:08+00:00",
+   "visto_ultimo_em": "2026-12-29T14:53:18+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/724044f1-9e69-48a6-922f-e0bc9d72cb64",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:46:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/724044f1-9e69-48a6-922f-e0bc9d72cb64?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-13762",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "visto_primeiro_em": "2026-12-29T14:53:08+00:00",
+   "visto_ultimo_em": "2026-12-29T14:53:18+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/89591eb1-175e-4b38-bf8a-5df0257a0444",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:46:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/89591eb1-175e-4b38-bf8a-5df0257a0444?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "visto_primeiro_em": "2026-12-29T14:53:08+00:00",
+   "visto_ultimo_em": "2026-12-29T14:53:18+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/938b08f5-2aed-4f96-87e1-f669cc7ba999",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:46:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/938b08f5-2aed-4f96-87e1-f669cc7ba999?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-13762",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008/resource/1fe64e10-f915-4118-b488-478478e5d274",
+   "visto_primeiro_em": "2026-12-29T14:53:08+00:00",
+   "visto_ultimo_em": "2026-12-29T14:53:18+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/3d97bc36-586e-4846-a36c-ca3430ad743c",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total",
+   "visto_primeiro_em": "2026-12-29T14:46:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/3d97bc36-586e-4846-a36c-ca3430ad743c?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-21082",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:52:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/498f0663-cfb9-4732-9ca2-69e0e2aa9edc",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total",
+   "visto_primeiro_em": "2026-12-29T14:46:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/498f0663-cfb9-4732-9ca2-69e0e2aa9edc?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:52:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/75bc94a5-6ff2-49c7-a914-66976db8ca8c",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total",
+   "visto_primeiro_em": "2026-12-29T14:46:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/75bc94a5-6ff2-49c7-a914-66976db8ca8c?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-21082",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:52:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/9b5b170c-b96a-4a14-bed7-f0c89784dfed",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total",
+   "visto_primeiro_em": "2026-12-29T14:46:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/9b5b170c-b96a-4a14-bed7-f0c89784dfed?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:52:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/ace3029c-b950-4fe5-9d11-256e8be94038",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total",
+   "visto_primeiro_em": "2026-12-29T14:46:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/ace3029c-b950-4fe5-9d11-256e8be94038?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-21082...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/21082-inadimplencia-da-carteira-de-credito---total/resource/b0b0d570-adc5-4030-b41e-4bc908c4496a",
+   "visto_primeiro_em": "2026-12-29T14:52:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:56+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/0c0f5d53-7d3a-43ee-a083-1f9c7d3c519e",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a",
+   "visto_primeiro_em": "2026-12-29T14:45:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/0c0f5d53-7d3a-43ee-a083-1f9c7d3c519e?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:52:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/73db0133-75fe-4c06-9bd6-7196b28170c1",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a",
+   "visto_primeiro_em": "2026-12-29T14:45:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/73db0133-75fe-4c06-9bd6-7196b28170c1?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-25471",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:52:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/af971e81-4f16-4f80-a5c6-e2c733fa11b1",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a",
+   "visto_primeiro_em": "2026-12-29T14:45:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/af971e81-4f16-4f80-a5c6-e2c733fa11b1?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-25471...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:52:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/b7a3f0b0-9759-4e92-b023-f3c1f7da7745",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a",
+   "visto_primeiro_em": "2026-12-29T14:45:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/b7a3f0b0-9759-4e92-b023-f3c1f7da7745?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:52:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/d3fcff88-817d-4f54-99da-afcdc5042144",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a",
+   "visto_primeiro_em": "2026-12-29T14:45:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/d3fcff88-817d-4f54-99da-afcdc5042144?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-25471",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/25471-taxa-media-mensal-de-juros-das-operacoes-de-credito-com-recursos-livres---pessoas-fisicas---a/resource/22b13a92-1afc-46da-b106-452518129cff",
+   "visto_primeiro_em": "2026-12-29T14:52:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/449efbb5-366b-4907-820f-8143a63733e1",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes",
+   "visto_primeiro_em": "2026-12-29T14:45:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/449efbb5-366b-4907-820f-8143a63733e1?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-4390",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:52:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/45be5e05-91b2-4b67-89ea-37193a2e2f91",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes",
+   "visto_primeiro_em": "2026-12-29T14:45:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/45be5e05-91b2-4b67-89ea-37193a2e2f91?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:52:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/4b9810f7-8271-42eb-9722-141c1549c675",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes",
+   "visto_primeiro_em": "2026-12-29T14:45:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/4b9810f7-8271-42eb-9722-141c1549c675?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-4390...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:52:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/b23e8315-df0a-44ff-b1c8-2333399359ec",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes",
+   "visto_primeiro_em": "2026-12-29T14:45:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/b23e8315-df0a-44ff-b1c8-2333399359ec?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:52:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/db8e4db8-4f47-438f-a19c-756ca140b6ee",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes",
+   "visto_primeiro_em": "2026-12-29T14:45:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/db8e4db8-4f47-438f-a19c-756ca140b6ee?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-4390",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/4390-taxa-de-juros---selic-acumulada-no-mes/resource/600f2782-59bf-43a8-b6a8-38d5edbadb3a",
+   "visto_primeiro_em": "2026-12-29T14:52:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/1cdec939-886e-4016-983b-fe848b6d6423",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/1cdec939-886e-4016-983b-fe848b6d6423?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:51:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/31748372-1c91-4781-bfd2-0c7b73da46fa",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/31748372-1c91-4781-bfd2-0c7b73da46fa?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7539",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:51:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/8954e5ea-4e86-4abc-b888-d26b2f8dc8ca",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/8954e5ea-4e86-4abc-b888-d26b2f8dc8ca?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7539",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:51:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/b048ba8a-3111-4a09-ae90-8e67c1ca98d7",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/b048ba8a-3111-4a09-ae90-8e67c1ca98d7?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7539...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:51:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/c1d09bec-71b3-41de-872d-dee3306c6b11",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/c1d09bec-71b3-41de-872d-dee3306c6b11?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e/resource/7c04320d-9288-45c9-a699-2628b24d4f76",
+   "visto_primeiro_em": "2026-12-29T14:51:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:46:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/83142b0b-53c5-4fb8-bd29-f26d37d38e2b",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo",
+   "visto_primeiro_em": "2026-12-29T14:45:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/83142b0b-53c5-4fb8-bd29-f26d37d38e2b?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:51:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/8f667218-a8dd-4b13-b39e-9a6e2a387034",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo",
+   "visto_primeiro_em": "2026-12-29T14:45:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/8f667218-a8dd-4b13-b39e-9a6e2a387034?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7540",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:51:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/99ae9e5f-eb3c-449e-8a6b-e8d10eb6d420",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo",
+   "visto_primeiro_em": "2026-12-29T14:45:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/99ae9e5f-eb3c-449e-8a6b-e8d10eb6d420?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:51:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/9a063e2b-df57-4a6c-95f5-950a154500a1",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo",
+   "visto_primeiro_em": "2026-12-29T14:45:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/9a063e2b-df57-4a6c-95f5-950a154500a1?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7540...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:51:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/c836a81c-7480-421c-9e52-5de7655f6521",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo",
+   "visto_primeiro_em": "2026-12-29T14:45:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/c836a81c-7480-421c-9e52-5de7655f6521?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7540",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7540-fatores-condicionantes-da-base-monetaria-ampliada---juros-total-saldo-em-final-de-periodo/resource/20e20dae-36d7-4392-80ea-9f4fc66252da",
+   "visto_primeiro_em": "2026-12-29T14:51:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/15221238-9e14-42e6-9cf3-af4bbd031ebe",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/15221238-9e14-42e6-9cf3-af4bbd031ebe?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7541",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:51:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/93361b45-0c44-403e-b889-beef110dc4c0",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/93361b45-0c44-403e-b889-beef110dc4c0?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7541...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:51:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/96d68797-b655-4f4b-8c51-39ed39a88067",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/96d68797-b655-4f4b-8c51-39ed39a88067?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:51:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/f9f7ee7d-d4d3-4674-8160-46a45b2a5fc1",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/f9f7ee7d-d4d3-4674-8160-46a45b2a5fc1?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:51:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/ffd66c9b-04a3-46bd-9444-d2f0fdb54c18",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/ffd66c9b-04a3-46bd-9444-d2f0fdb54c18?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7541",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7541-fatores-condicionantes-da-base-monetaria-ampliada---variacao-da-base-ampliada-saldo-em-final-d/resource/0519fa93-9c2e-43d0-95f6-daedca292353",
+   "visto_primeiro_em": "2026-12-29T14:51:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/5ba3b006-ea9e-43d0-a300-2da61c5febda",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/5ba3b006-ea9e-43d0-a300-2da61c5febda?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7815",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:50:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/7854630b-1c2e-4f4c-9952-119544e5cdba",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/7854630b-1c2e-4f4c-9952-119544e5cdba?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7815...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:50:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/8592267a-8546-4955-8066-80c406e5144c",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/8592267a-8546-4955-8066-80c406e5144c?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:50:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/878dcde7-edf8-41fb-a05b-5f8e7a185801",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/878dcde7-edf8-41fb-a05b-5f8e7a185801?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:50:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/f5c04156-c38f-469e-b201-521ff47f8efb",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/f5c04156-c38f-469e-b201-521ff47f8efb?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7815",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal/resource/6e72fc8c-714d-4342-b7fc-03eff2816731",
+   "visto_primeiro_em": "2026-12-29T14:50:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:45:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/1fddbd69-b604-4d69-9a5c-de2aa073c270",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/1fddbd69-b604-4d69-9a5c-de2aa073c270?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7836",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:50:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/964c521d-f38f-4ec6-9493-46c47849b6f0",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/964c521d-f38f-4ec6-9493-46c47849b6f0?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:50:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/ccb4b5d7-28dc-4917-b483-e3fdfd6eaa3b",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/ccb4b5d7-28dc-4917-b483-e3fdfd6eaa3b?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7836",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:50:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/ec4873dc-d3a1-4314-9249-8b2837493c4f",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/ec4873dc-d3a1-4314-9249-8b2837493c4f?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:50:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/f815cc70-d885-45f2-a9f5-382aa6c7ae16",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/f815cc70-d885-45f2-a9f5-382aa6c7ae16?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7836...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural/resource/0bbe21c2-5ce6-4986-9b66-b5cbb0be674c",
+   "visto_primeiro_em": "2026-12-29T14:50:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/1e4fac90-72b5-42ad-8b4d-a0753a0d37d1",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss",
+   "visto_primeiro_em": "2026-12-29T14:44:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/1e4fac90-72b5-42ad-8b4d-a0753a0d37d1?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:50:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/634ebbaa-088f-4de7-960e-38c3c9e11a8a",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss",
+   "visto_primeiro_em": "2026-12-29T14:44:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/634ebbaa-088f-4de7-960e-38c3c9e11a8a?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7853",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:50:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/89e733c3-df93-4cf5-b148-f51925fe6c62",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss",
+   "visto_primeiro_em": "2026-12-29T14:44:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/89e733c3-df93-4cf5-b148-f51925fe6c62?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7853",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:50:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/e675e0b4-de1e-4e92-b699-84b1b0abc4d0",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss",
+   "visto_primeiro_em": "2026-12-29T14:44:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/e675e0b4-de1e-4e92-b699-84b1b0abc4d0?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:50:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/f4b7a075-82da-4bfb-8849-7e6e412248e0",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss",
+   "visto_primeiro_em": "2026-12-29T14:44:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/f4b7a075-82da-4bfb-8849-7e6e412248e0?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7853...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7853-nfsp---fluxo-mensal-corrente---resultado-primario---total---governo-federal-sem-inss/resource/c4111893-5ce1-499e-ba9e-7cf8786ef5b9",
+   "visto_primeiro_em": "2026-12-29T14:50:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/1c6ca3d4-b18c-445a-9507-34093d51b89f",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/1c6ca3d4-b18c-445a-9507-34093d51b89f?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7854",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:49:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/3dee1464-9e01-4729-a978-d8f6767930ae",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/3dee1464-9e01-4729-a978-d8f6767930ae?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:49:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/a1f424bf-71f9-47f7-b805-2ef3704983b1",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/a1f424bf-71f9-47f7-b805-2ef3704983b1?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7854...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:49:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/bba38442-9f7c-43d2-a427-63a84bca2b35",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/bba38442-9f7c-43d2-a427-63a84bca2b35?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7854",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:49:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/cad4bde4-7721-4a13-95bd-0b163a2c0a53",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/cad4bde4-7721-4a13-95bd-0b163a2c0a53?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7854-nfsp---fluxo-mensal-corrente---resultado-primario---total---inss/resource/201a13a2-6853-42ce-8a6e-fe8cbb622d67",
+   "visto_primeiro_em": "2026-12-29T14:49:48+00:00",
+   "visto_ultimo_em": "2026-12-29T15:44:06+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/15c21ef3-d36f-4fe6-9444-4c3bbb641cb5",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins",
+   "visto_primeiro_em": "2026-12-29T14:44:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/15c21ef3-d36f-4fe6-9444-4c3bbb641cb5?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7869...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:49:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/15d926d5-6605-4ccc-99a9-dd9326bcfe01",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins",
+   "visto_primeiro_em": "2026-12-29T14:44:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/15d926d5-6605-4ccc-99a9-dd9326bcfe01?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7869",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:49:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/307a8581-3903-4df9-815b-059c41a01805",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins",
+   "visto_primeiro_em": "2026-12-29T14:44:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/307a8581-3903-4df9-815b-059c41a01805?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7869",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:49:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/44f55c5e-4835-4229-9772-47dda814d34c",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins",
+   "visto_primeiro_em": "2026-12-29T14:44:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/44f55c5e-4835-4229-9772-47dda814d34c?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:49:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/9614c4f3-ec74-4c6d-aa64-39bf91ba7b09",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins",
+   "visto_primeiro_em": "2026-12-29T14:44:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/9614c4f3-ec74-4c6d-aa64-39bf91ba7b09?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7869-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---governo-federal-sem-ins/resource/364c6b6b-daf0-4c78-bfae-2cd1c4894017",
+   "visto_primeiro_em": "2026-12-29T14:49:28+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:46+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/2027b182-6975-4e59-8e20-185b079e3043",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/2027b182-6975-4e59-8e20-185b079e3043?inner_span=True",
+   "formato": "html",
+   "titulo": "Informações da série no SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:49:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/56eaa0ed-0e6e-4836-89c5-98b7eaf12d17",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/56eaa0ed-0e6e-4836-89c5-98b7eaf12d17?inner_span=True",
+   "formato": "html",
+   "titulo": "Consulta completa OData",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:49:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/5cc6279a-d533-4791-a960-c08a8773a857",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/5cc6279a-d533-4791-a960-c08a8773a857?inner_span=True",
+   "formato": "html",
+   "titulo": "wsdl_serie-sgs-7870...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:49:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/893cf161-2d27-46a0-9aa3-70510b918e3f",
+   "formato": "html",
+   "titulo": "Mais informações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/893cf161-2d27-46a0-9aa3-70510b918e3f?inner_span=True",
+   "formato": "html",
+   "titulo": "json_serie-sgs-7870",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:49:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/d17baa83-97ad-4580-a095-7f87ed724a21",
+   "formato": "html",
+   "titulo": "Pré-visualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/d17baa83-97ad-4580-a095-7f87ed724a21?inner_span=True",
+   "formato": "html",
+   "titulo": "csv_serie-sgs-7870",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7870-nfsp--pib---fluxo-acumulado-em-12-meses---resultado-primario---total---inss/resource/497c313f-0ee0-4521-ac3a-7d08e5d42c36",
+   "visto_primeiro_em": "2026-12-29T14:49:08+00:00",
+   "visto_ultimo_em": "2026-12-29T15:43:26+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?sort=metadata_modified+desc",
+   "formato": "html",
+   "titulo": "Ultima atualização",
+   "pagina": "https://dadosabertos.bcb.gov.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:24:00+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?sort=views_recent+desc",
+   "formato": "html",
+   "titulo": "Popular",
+   "pagina": "https://dadosabertos.bcb.gov.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:24:00+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Agregados+monet%C3%A1rios",
+   "formato": "html",
+   "titulo": "Agregados monetários",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Chaves+Pix",
+   "formato": "html",
+   "titulo": "Chaves Pix",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Dados+Abertos+SFN",
+   "formato": "html",
+   "titulo": "Dados Abertos SFN",
+   "pagina": "https://dadosabertos.bcb.gov.br/",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:24:00+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Dep%C3%B3sitos+de+poupan%C3%A7a",
+   "formato": "html",
+   "titulo": "Depósitos de poupança",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Dict",
+   "formato": "html",
+   "titulo": "Dict",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Estat%C3%ADsticas+monet%C3%A1rias",
+   "formato": "html",
+   "titulo": "Estatísticas monetárias",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Fatores+condicionantes+da+base+monet%C3%A1ria+ampliada",
+   "formato": "html",
+   "titulo": "Fatores...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Indicadores+do+mercado+financeiro",
+   "formato": "html",
+   "titulo": "Indicadores do...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Mercados+financeiros+e+de+capitais",
+   "formato": "html",
+   "titulo": "Mercados...",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Olinda",
+   "formato": "html",
+   "titulo": "Olinda",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=PDA2527.07",
+   "formato": "html",
+   "titulo": "PDA2527.07",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7539-fatores-condicionantes-da-base-monetaria-ampliada---juros-sobre-depositos-compulsorios-saldo-e",
+   "visto_primeiro_em": "2026-12-29T14:45:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=PDA2527.18",
+   "formato": "html",
+   "titulo": "PDA2527.18",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=PDA2527.19",
+   "formato": "html",
+   "titulo": "PDA2527.19",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=PIX",
+   "formato": "html",
+   "titulo": "PIX",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos",
+   "visto_primeiro_em": "2026-12-29T14:43:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Pix",
+   "formato": "html",
+   "titulo": "Pix",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/pix",
+   "visto_primeiro_em": "2026-12-29T14:43:39+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:57+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=SGS",
+   "formato": "html",
+   "titulo": "SGS",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:29:40+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=SPI",
+   "formato": "html",
+   "titulo": "SPI",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos",
+   "visto_primeiro_em": "2026-12-29T14:43:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Saldo",
+   "formato": "html",
+   "titulo": "Saldo",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7836-saldo-mensal-de-depositos-de-poupanca-sbpe-e-rural",
+   "visto_primeiro_em": "2026-12-29T14:44:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=Taxas+de+juros",
+   "formato": "html",
+   "titulo": "Taxas de juros",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/7815-taxas-de-juros-tjlp-mensal",
+   "visto_primeiro_em": "2026-12-29T14:45:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:39:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=agr%C3%ADcola",
+   "formato": "html",
+   "titulo": "agrícola",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=boletim",
+   "formato": "html",
+   "titulo": "boletim",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=boletins",
+   "formato": "html",
+   "titulo": "boletins",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=boletins+di%C3%A1rios",
+   "formato": "html",
+   "titulo": "boletins diários",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=c%C3%A2mbio",
+   "formato": "html",
+   "titulo": "câmbio",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=comercial",
+   "formato": "html",
+   "titulo": "comercial",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:44:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=cota%C3%A7%C3%B5es",
+   "formato": "html",
+   "titulo": "cotações",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:44:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=cr%C3%A9dito",
+   "formato": "html",
+   "titulo": "crédito",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/matrizdadoscreditorural",
+   "visto_primeiro_em": "2026-12-29T14:43:49+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:07+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=d%C3%B3lar",
+   "formato": "html",
+   "titulo": "dólar",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:44:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=di%C3%A1rias",
+   "formato": "html",
+   "titulo": "diárias",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:44:09+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:27+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=di%C3%A1rios",
+   "formato": "html",
+   "titulo": "diários",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
+   "visto_primeiro_em": "2026-12-29T14:43:29+00:00",
+   "visto_ultimo_em": "2026-12-29T15:37:47+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=economia",
+   "formato": "html",
+   "titulo": "economia",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos",
+   "visto_primeiro_em": "2026-12-29T14:43:59+00:00",
+   "visto_ultimo_em": "2026-12-29T15:38:17+00:00",
+   "relevancia": 5
+  },
+  {
+   "url": "https://dadosabertos.bcb.gov.br/dataset/?tags=finan%C3%A7as+p%C3%BAblicas",
+   "formato": "html",
+   "titulo": "finanças públicas",
+   "pagina": "https://dadosabertos.bcb.gov.br/dataset/13762-divida-bruta-do-governo-geral--pib---metodologia-utilizada-a-partir-de-2008",
+   "visto_primeiro_em": "2026-12-29T14:44:19+00:00",
+   "visto_ultimo_em": "2026-12-29T15:40:37+00:00",
+   "relevancia": 5
+  }
+ ]
+}

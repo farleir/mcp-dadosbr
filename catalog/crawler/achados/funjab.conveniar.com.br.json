@@ -1,0 +1,15 @@
+{
+ "host": "funjab.conveniar.com.br",
+ "atualizado_em": "2026-12-29T15:37:42+00:00",
+ "achados": [
+  {
+   "url": "https://funjab.conveniar.com.br/portaltransparencia/Default.aspx?txtNomeProjeto=&txtNomePessoaResponsavel=&txtNomePessoaFinanciador=&txtDataAssinatura=&ddlCodStatusConvenio=10&ddlFiltroClassificacao=0&pagina=projetos",
+   "formato": "html",
+   "titulo": "NOVO PORTAL DA TRANSPARÊNCIA",
+   "pagina": "https://funjab.ufsc.br/wp/?page_id=2273",
+   "visto_primeiro_em": "2026-12-29T14:42:10+00:00",
+   "visto_ultimo_em": "2026-12-29T15:36:27+00:00",
+   "relevancia": 9
+  }
+ ]
+}

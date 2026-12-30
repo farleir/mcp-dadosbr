@@ -1,0 +1,29 @@
+{
+  "id": "tse-dados",
+  "nome": "TSE: Portal de Dados Abertos",
+  "nivel": "federal",
+  "mantenedor": "Tribunal Superior Eleitoral",
+  "tipo": "ckan",
+  "url": "https://dadosabertos.tse.jus.br",
+  "api_base": "https://dadosabertos.tse.jus.br/api/3/action/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "temas": [
+    "candidaturas",
+    "resultados",
+    "prestação de contas",
+    "doadores e fornecedores de campanha"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio",
+    "cnpj"
+  ],
+  "licenca": "dados abertos",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "conhecimento prévio; não testado ao vivo nesta sessão",
+    "status": "a_validar",
+    "notas": "Arquivos em lote (CSV/ZIP): ingestão prévia, não consulta ao vivo. Código de município do TSE difere do IBGE: precisa de tabela de equivalência."
+  },
+  "fontes_da_informacao": []
+}

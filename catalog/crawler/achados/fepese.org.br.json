@@ -1,0 +1,24 @@
+{
+ "host": "fepese.org.br",
+ "atualizado_em": "2026-12-29T15:37:42+00:00",
+ "achados": [
+  {
+   "url": "https://fepese.org.br/transparencia/",
+   "formato": "html",
+   "titulo": "Portal da Transparência",
+   "pagina": "https://propesquisador.ufsc.br/fundacao-de-apoio/",
+   "visto_primeiro_em": "2026-12-29T14:28:13+00:00",
+   "visto_ultimo_em": "2026-12-29T15:22:00+00:00",
+   "relevancia": 9
+  },
+  {
+   "url": "https://fepese.org.br/transparencia-contato/",
+   "formato": "html",
+   "titulo": "Projetos – Formulário de Contato | Fundação de Estudos e Pesquisas Socioeconômicos",
+   "pagina": "https://fepese.org.br/transparencia-contato/",
+   "visto_primeiro_em": "2026-12-29T14:42:05+00:00",
+   "visto_ultimo_em": "2026-12-29T15:36:22+00:00",
+   "relevancia": 6
+  }
+ ]
+}

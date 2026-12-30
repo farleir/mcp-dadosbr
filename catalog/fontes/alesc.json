@@ -1,0 +1,27 @@
+{
+  "id": "alesc",
+  "nome": "ALESC: dados legislativos",
+  "nivel": "estadual",
+  "mantenedor": "Assembleia Legislativa de SC",
+  "tipo": "a_definir",
+  "url": "https://portalelegis.alesc.sc.gov.br",
+  "api_base": null,
+  "autenticacao": "a validar",
+  "ao_vivo": null,
+  "temas": [
+    "leis estaduais",
+    "proposições",
+    "deputados estaduais"
+  ],
+  "chaves": [],
+  "licenca": "a validar",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "portal e-Legis apareceu em buscas",
+    "status": "a_validar",
+    "notas": ""
+  },
+  "fontes_da_informacao": [
+    "https://portalelegis.alesc.sc.gov.br/documentos/l7AnX"
+  ]
+}

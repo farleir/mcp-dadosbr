@@ -1,0 +1,30 @@
+{
+  "id": "pncp",
+  "nome": "PNCP: API de Consulta",
+  "nivel": "federal",
+  "mantenedor": "Ministério da Gestão e da Inovação",
+  "tipo": "rest",
+  "url": "https://pncp.gov.br/api/consulta/swagger-ui/index.html",
+  "api_base": "https://pncp.gov.br/api/consulta/",
+  "autenticacao": "nenhuma",
+  "ao_vivo": true,
+  "temas": [
+    "contratações de todas as esferas",
+    "contratos",
+    "atas"
+  ],
+  "chaves": [
+    "cnpj",
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "dados abertos",
+  "verificacao": {
+    "data": "2026-12-24",
+    "metodo": "já consumida por scripts/collect_contracts.py neste repo",
+    "status": "verificado",
+    "notas": "Hoje o coletor filtra esfera federal; para SC, filtrar por UF/município do órgão (inclui municípios e estado)."
+  },
+  "fontes_da_informacao": [
+    "https://www.gov.br/pncp/pt-br/acesso-a-informacao/dados-abertos"
+  ]
+}

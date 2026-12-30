@@ -19,11 +19,13 @@ import { registerTcuTool } from "./tcu.js";
 import { registerFiscalBankingTools } from "./fiscal-banking.js";
 import { registerOlindaTool } from "./olinda.js";
 import { registerIbgeIndicadoresTool } from "./ibge-indicadores.js";
+import { registerCatalogoTools } from "./catalogo.js";
 
 registerTcuTool();
 registerFiscalBankingTools();
 registerOlindaTool();
 registerIbgeIndicadoresTool();
+registerCatalogoTools();
 
 // Re-export registry API for consumers
 export {

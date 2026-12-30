@@ -1,0 +1,54 @@
+{
+  "id": "prefeitura-balneario-camboriu",
+  "nome": "Prefeitura de Balneário Camboriú: Controladoria Geral do Município",
+  "nivel": "municipal",
+  "mantenedor": "Controladoria Geral do Município de Balneário Camboriú",
+  "tipo": "arquivo",
+  "url": "https://controladoria.bc.sc.gov.br/",
+  "api_base": null,
+  "autenticacao": "nenhuma",
+  "ao_vivo": false,
+  "municipio": { "codigo_ibge": "4202008", "nome": "Balneário Camboriú", "uf": "SC" },
+  "temas": [
+    "prestação de contas",
+    "finanças municipais",
+    "controle interno"
+  ],
+  "chaves": [
+    "codigo_ibge_municipio"
+  ],
+  "licenca": "não declarada",
+  "verificacao": {
+    "data": "2026-12-26",
+    "metodo": "página inicial aberta no navegador e PDF lido por extração de texto",
+    "status": "parcial",
+    "notas": "O site da Controladoria publica em wp-content/uploads relatórios de prestação de contas do prefeito (as buscas mostram arquivos de exercícios entre 2017 e 2023). A página inicial esconde o menu; os links vêm das buscas."
+  },
+  "fontes_da_informacao": [
+    "https://controladoria.bc.sc.gov.br/"
+  ],
+  "recursos": [
+    {
+      "id": "prestacao-contas-prefeito-2023",
+      "titulo": "Prestação de Contas do Prefeito de Balneário Camboriú, exercício 2023 (relatório do TCE-SC)",
+      "url": "https://controladoria.bc.sc.gov.br/wp-content/uploads/2025/02/Prestacao_de_Contas_de_Prefeito_2023.pdf",
+      "formato": "pdf",
+      "perguntas": [
+        "Balneário Camboriú aplicou o mínimo em saúde e educação em 2023?",
+        "Qual foi o resultado orçamentário de Balneário Camboriú em 2023?",
+        "Quanto Balneário Camboriú gastou por função de 2019 a 2023?",
+        "A despesa com pessoal de Balneário Camboriú ficou dentro do limite da LRF?"
+      ],
+      "descricao": "Relatório nº 308/2024 do TCE-SC (processo PCP 24/00358952). Quadros: resultado orçamentário, receita prevista e arrecadada, dívida ativa, despesa por função (2019 a 2023), receita corrente líquida, balanço patrimonial, aplicação em saúde (Quadro 15), em educação e FUNDEB (Quadros 16 e 17), limites de pessoal (Quadro 18) e transparência (Quadro 19).",
+      "periodo": { "inicio": "2019", "fim": "2023", "notas": "exercício 2023, com séries de cinco anos em alguns quadros" },
+      "codigo_ibge": ["4202008"],
+      "cobertura": "Município de Balneário Camboriú (SC), administração consolidada",
+      "atualizacao": "anual (um relatório por exercício)",
+      "como_extrair": "Baixar o PDF e extrair os quadros numerados. O mesmo tipo de relatório existe para todos os municípios no TCE-SC.",
+      "chaves": ["codigo_ibge_municipio"],
+      "licenca": "não declarada",
+      "temas": ["contas públicas", "saúde", "educação", "LRF", "FUNDEB"],
+      "verificacao": { "data": "2026-12-26", "metodo": "PDF lido por extração de texto (acesso ao vivo)", "status": "verificado" }
+    }
+  ]
+}
