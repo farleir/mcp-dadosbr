@@ -1,0 +1,18 @@
+{
+  "incluir_fontes_do_catalogo": true,
+  "sufixos": [".gov.br", ".edu.br", ".conveniar.com.br"],
+  "excluir_hosts": [],
+  "sementes": [
+    { "url": "https://api-publica.transferegov.gestao.gov.br/", "nome": "Transferegov: APIs abertas" },
+    { "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/convenios-e-transferencias", "nome": "FNDE: convênios e transferências" },
+    { "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/pnae/consultas/termos-de-execucao-descentralizada-1", "nome": "FNDE: TEDs do PNAE" },
+    { "url": "https://www.gov.br/gestao/pt-br/acesso-a-informacao/convenios-e-transferencias/termos-de-execucao-descentralizada", "nome": "MGI: TEDs" },
+    { "url": "https://ufal.br/transparencia/parcerias", "nome": "Ufal: parcerias" },
+    { "url": "https://www.fundepes.br/", "nome": "Fundepes" },
+    { "url": "https://propesquisador.ufsc.br/fundacao-de-apoio/", "nome": "UFSC: fundações de apoio" },
+    { "url": "https://projetos.ufsc.br/transparencia/contratos-fundacionais/fapeu/", "nome": "UFSC: contratos com a FAPEU" },
+    { "url": "https://www.ifsc.edu.br/web/campus-florianopolis-continente/relacao-com-fundacao-de-apoio", "nome": "IFSC: fundação de apoio" },
+    { "url": "https://www.ufmg.br/proplan/convenios/celebracao_ted/", "nome": "UFMG: TEDs" },
+    { "url": "https://proplan.ufba.br/ted", "nome": "UFBA: TEDs" }
+  ]
+}

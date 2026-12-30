@@ -1,0 +1,35 @@
+<h1 class="titulo-ficha">Documentação: usar com a sua IA</h1>
+<p class="lead">Há três caminhos. O primeiro funciona com qualquer assistente e não instala nada.</p>
+
+<section class="secao">
+  <h2>1. Copiar um prompt ou o contexto</h2>
+  <p>Escolha um dos <a href="/">prompts prontos</a>, ou, no <a href="/catalogo/">catálogo</a>, faça uma pergunta, marque as fontes e use <strong>Pesquisar com minha IA</strong>. O texto leva a pergunta, o endereço original, o formato, o período, como acessar, as limitações e a situação da verificação. ChatGPT e Claude recebem o texto já preenchido pelo endereço (recurso que eles não documentam e podem mudar); no Gemini é preciso colar.</p>
+</section>
+
+<section class="secao">
+  <h2>2. MCP local, na sua máquina</h2>
+  <p>Precisa de Node.js 22.12 ou mais novo.</p>
+  <div class="codigo"><button type="button" class="copiar" hidden>Copiar</button><pre><code>git clone https://github.com/farleir/mcp-dadosbr
+cd mcp-dadosbr &amp;&amp; npm ci &amp;&amp; npm run build
+claude mcp add dadosbr -- node "$PWD/build/lib/adapters/cli.js"</code></pre></div>
+</section>
+
+<section class="secao">
+  <h2>3. Sem MCP, num chat como o Google AI Studio</h2>
+  <p>Gere um texto com o catálogo e cole nas instruções de sistema:</p>
+  <div class="codigo"><button type="button" class="copiar" hidden>Copiar</button><pre><code>python scripts/gerar_prompt_aistudio.py --saida prompt-ai-studio.txt</code></pre></div>
+  <p class="nota">O endereço <code>/mcp</code> deste site existe, mas com o acesso restrito os assistentes de IA não conseguem conectar.</p>
+</section>
+
+<section class="secao" id="ferramentas">
+  <h2>As {{N_FERRAMENTAS}} ferramentas do catálogo</h2>
+  <p>O mesmo servidor tem também as consultas por API do MCP DadosBR (CNPJ, CEP, IBGE, Banco Central, PNCP e outras).</p>
+  <div class="grade">
+{{FERRAMENTAS}}
+  </div>
+</section>
+
+<section class="secao" id="api">
+  <h2>Dados abertos do catálogo</h2>
+  <p><a href="/catalogo.json">catalogo.json</a> (o que o MCP lê), <a href="/dcat.jsonld">dcat.jsonld</a> (vocabulário DCAT do W3C) e <a href="/prompts.json">prompts.json</a> (a biblioteca de prompts).</p>
+</section>

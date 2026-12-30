@@ -46,6 +46,7 @@ export interface Env {
   PERPLEXITY_API_KEY?: string; // Perplexity search API key (secret)
   TRANSPARENCIA_API_KEY?: string; // Portal da Transparência API key (secret)
   DATAJUD_API_KEY?: string; // CNJ Datajud API key (secret)
+  ASSETS?: { fetch: (request: Request) => Promise<Response> }; // portal estático (wrangler.toml)
 }
 
 const WORKER_ENV_KEYS = [

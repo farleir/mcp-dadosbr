@@ -1,0 +1,77 @@
+<div class="inicio">
+  <p class="etiqueta">Catálogo · Santa Catarina primeiro</p>
+  <h1>Encontre dados públicos. Descubra o que eles podem revelar.</h1>
+  <p class="lead">Um catálogo inteligente para descobrir, compreender e utilizar dados abertos de governos, universidades, instituições e outras fontes públicas, inclusive o que <strong>não tem API</strong>.</p>
+  <form class="busca" role="search" action="/catalogo/" method="get">
+    <label class="visivel-so-leitor" for="q">Pergunta, tema, instituição, município ou conjunto de dados</label>
+    <input id="q" name="q" type="search" maxlength="300" autocomplete="off" placeholder="Quanto Joinville gastou com saúde?">
+    <button type="submit" class="pill principal">Buscar</button>
+  </form>
+  <p class="nota">Escreva a pergunta do seu jeito, ou procure direto por um órgão, município ou assunto.</p>
+  <ul class="exemplos" aria-label="Exemplos de perguntas">
+    <li><button type="button">Quanto Florianópolis gastou com saúde?</button></li>
+    <li><button type="button">Quais municípios de Santa Catarina possuem dados de saneamento?</button></li>
+    <li><button type="button">Onde encontrar dados de consumo de água?</button></li>
+    <li><button type="button">Quais são os dados de despesas públicas municipais?</button></li>
+    <li><button type="button">Quais universidades disponibilizam dados de pesquisa?</button></li>
+  </ul>
+</div>
+
+<section aria-labelledby="t-categorias">
+  <h2 id="t-categorias">Categorias</h2>
+  <div class="categorias" role="group" aria-label="Filtrar por categoria">
+{{CATEGORIAS}}
+  </div>
+</section>
+
+<section id="catalogo" aria-labelledby="t-catalogo">
+  <h2 id="t-catalogo">Catálogo</h2>
+  <details class="gaveta">
+    <summary>Refinar resultados</summary>
+    <form class="campos" id="filtros">
+{{FILTROS}}
+      <button type="reset" class="pill">Limpar filtros</button>
+    </form>
+  </details>
+  <p class="resumo" id="resumo" role="status">{{TOTAL_ITENS}} itens no catálogo.</p>
+  <p class="alerta" id="alerta" hidden></p>
+  <div class="grade" id="resultados">
+{{CARTOES}}
+  </div>
+  <div class="mais"><button type="button" class="pill" id="mais" hidden>Mostrar mais resultados</button></div>
+  <div class="barra" id="barra" hidden>
+    <span id="barra-texto"></span>
+    <div>
+      <button type="button" class="pill" id="limpar-selecao">Limpar seleção</button>
+      <button type="button" class="pill principal" id="abrir-ia">Pesquisar com minha IA</button>
+    </div>
+  </div>
+  <noscript><p class="alerta">A busca e os filtros precisam de JavaScript. Os itens do catálogo estão todos listados acima.</p></noscript>
+</section>
+
+<section aria-labelledby="t-confianca">
+  <h2 id="t-confianca">Como ler a verificação</h2>
+  <div class="grade">
+    <article class="card"><h3>Verificado</h3><p>O endereço ou o conteúdo foi testado na data que a ficha mostra. Não garante que os dados estejam completos ou corretos.</p></article>
+    <article class="card"><h3>Parcialmente verificado</h3><p>Só parte foi conferida. Veja as limitações na ficha.</p></article>
+    <article class="card"><h3>A validar</h3><p>Ainda não foi testado. Confira o endereço e o conteúdo antes de usar.</p></article>
+    <article class="card"><h3>Descoberto automaticamente</h3><p>Uma varredura achou o link e ninguém conferiu o conteúdo. Trate como pista.</p></article>
+    <article class="card"><h3>Indisponível</h3><p>Estava fora do ar na última conferência.</p></article>
+  </div>
+  <p class="nota">Este catálogo aponta onde a informação está. Ele não hospeda as bases originais, e quem vale é a fonte que publica, com as condições de uso dela.</p>
+</section>
+
+<section aria-labelledby="t-numeros">
+  <h2 id="t-numeros">O catálogo em números</h2>
+  <dl class="numeros estatisticas">
+    <div><dt>fontes</dt><dd>{{N_FONTES}}</dd></div>
+    <div><dt>conjuntos de dados</dt><dd>{{N_CONJUNTOS}}</dd></div>
+    <div><dt>instituições</dt><dd>{{N_INSTITUICOES}}</dd></div>
+    <div><dt>municípios com dados próprios</dt><dd>{{N_MUNICIPIOS}}</dd></div>
+    <div><dt>fontes com API</dt><dd>{{N_COM_API}}</dd></div>
+    <div><dt>fontes sem API</dt><dd>{{N_SEM_API}}</dd></div>
+    <div><dt>fontes com API a confirmar</dt><dd>{{N_API_A_CONFIRMAR}}</dd></div>
+    <div><dt>itens verificados</dt><dd>{{N_VERIFICADOS}}</dd></div>
+  </dl>
+  <p class="nota">Números contados dos registros do catálogo, atualizado em {{ATUALIZADO_EM}}. “Verificado” quer dizer testado ao vivo; outros {{N_PARCIAIS}} itens foram conferidos em parte.</p>
+</section>

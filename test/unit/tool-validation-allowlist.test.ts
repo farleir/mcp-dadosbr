@@ -12,14 +12,14 @@ import { TOOL_SCHEMAS } from "../../lib/core/tool-schemas.js";
 import { CNPJ_INTELLIGENCE_TOOL } from "../../lib/core/intelligence.js";
 import { resolveApiConfig } from "../../lib/config/index.js";
 
-describe("TCK-0016 / TCK-0044: Runtime Zod Validation Across All 31 MCP Tools", () => {
+describe("TCK-0016 / TCK-0044: Runtime Zod Validation Across All 38 MCP Tools", () => {
   afterEach(() => {
     vi.restoreAllMocks();
   });
 
-  it("registers all 31 tools with a runtime Zod schema and zero api_key parameters", () => {
-    expect(getToolCount()).toBe(31);
-    expect(TOOL_DEFINITIONS).toHaveLength(31);
+  it("registers all 38 tools with a runtime Zod schema and zero api_key parameters", () => {
+    expect(getToolCount()).toBe(38);
+    expect(TOOL_DEFINITIONS).toHaveLength(38);
 
     for (const def of TOOL_DEFINITIONS) {
       expect(hasToolSchema(def.name)).toBe(true);
@@ -84,13 +84,20 @@ describe("TCK-0016 / TCK-0044: Runtime Zod Validation Across All 31 MCP Tools", 
       { tool: "feriados_ddd_lookup", args: { tipo: "ddd" }, label: "missing ddd" },
       { tool: "bcb_olinda", args: { consulta: "ptax", data: "2026-02-30" }, label: "invalid calendar date" },
       { tool: "ibge_indicadores", args: { codigo_ibge: "123" }, label: "invalid codigo_ibge length" },
-      { tool: "catalogo_buscar", args: { pergunta: "a" }, label: "question too short" },
-      { tool: "catalogo_detalhar", args: {}, label: "missing id" },
+      { tool: "buscar_catalogo", args: { q: "a" }, label: "question too short" },
+      { tool: "descrever_item", args: { id: "../etc/passwd" }, label: "id without known prefix" },
+      { tool: "listar_fontes", args: { nivel: "mundial" }, label: "invalid nivel" },
+      { tool: "sugerir_cruzamentos", args: {}, label: "missing fonte_id" },
+      { tool: "resolver_municipio", args: { municipio: "Itajaí", uf: "Santa Catarina" }, label: "invalid uf" },
+      { tool: "buscar_teds", args: { sigla: "UFSC", ano: 1900 }, label: "ano out of range" },
+      { tool: "buscar_ckan_ao_vivo", args: { q: "leitos", limite: 999 }, label: "unbounded limite" },
+      { tool: "descrever_dataset_ckan", args: { portal: "dados-sc" }, label: "missing dataset" },
+      { tool: "ler_amostra", args: { limite: 1000 }, label: "unbounded limite" },
     ];
 
-    // Confirm invalidCases covers all 31 registered tools at least once
+    // Confirm invalidCases covers all 38 registered tools at least once
     const testedTools = new Set(invalidCases.map((c) => c.tool));
-    expect(testedTools.size).toBe(31);
+    expect(testedTools.size).toBe(38);
 
     for (const { tool, args, label } of invalidCases) {
       const res = await executeRegisteredTool(tool, args, apiConfig);
@@ -103,7 +110,7 @@ describe("TCK-0016 / TCK-0044: Runtime Zod Validation Across All 31 MCP Tools", 
     expect(fetchSpy).not.toHaveBeenCalled();
   });
 
-  it("versions valid .archagents/_capabilities.json and .archagents/mcp-tool-allowlist.json matching all 31 tools", () => {
+  it("versions valid .archagents/_capabilities.json and .archagents/mcp-tool-allowlist.json matching all 38 tools", () => {
     const capPath = resolve(process.cwd(), ".archagents/_capabilities.json");
     const allowlistPath = resolve(
       process.cwd(),
@@ -113,7 +120,7 @@ describe("TCK-0016 / TCK-0044: Runtime Zod Validation Across All 31 MCP Tools", 
     const cap = JSON.parse(readFileSync(capPath, "utf-8"));
     expect(cap.enabled).toBe(false);
     expect(cap.agentic?.mcp).toBe(true);
-    expect(cap.agentic?.tool_count).toBe(31);
+    expect(cap.agentic?.tool_count).toBe(38);
 
     const allowlist = JSON.parse(readFileSync(allowlistPath, "utf-8"));
     expect(
@@ -123,7 +130,7 @@ describe("TCK-0016 / TCK-0044: Runtime Zod Validation Across All 31 MCP Tools", 
     ).toBe(true);
 
     const entries = allowlist.entries as Array<Record<string, unknown>>;
-    expect(entries).toHaveLength(31);
+    expect(entries).toHaveLength(38);
 
     const ids = new Set<string>();
     const names: string[] = [];
@@ -136,7 +143,7 @@ describe("TCK-0016 / TCK-0044: Runtime Zod Validation Across All 31 MCP Tools", 
       ids.add(String(entry.id));
       names.push(String(entry.name));
     }
-    expect(ids.size).toBe(31);
+    expect(ids.size).toBe(38);
 
     const registeredNames = TOOL_DEFINITIONS.map((t) => t.name).sort();
     expect(names.sort()).toEqual(registeredNames);

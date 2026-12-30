@@ -63,7 +63,7 @@ jobs:
           if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
             git fetch origin "$BRANCH"
             git checkout -B "$BRANCH" "origin/$BRANCH"
-            git merge --no-edit origin/main || { echo "::error::conflito ao trazer a main para $BRANCH; resolva à mão"; exit 1; }
+            git merge --no-edit -X theirs origin/main || { echo "::error::conflito ao trazer a main para $BRANCH; resolva à mão"; exit 1; }
           else
             git checkout -b "$BRANCH"
           fi

@@ -1,0 +1,87 @@
+name: Crawler de fontes de dados
+
+# Roda scripts/crawler.py e propõe os achados num PR (nunca push direto na main). Só por comando:
+# Actions > Crawler de fontes de dados > Run workflow. Para rodar sozinho, acrescente um "schedule".
+# Para o PR automático: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+
+on:
+  workflow_dispatch:
+    inputs:
+      horas:
+        description: Tempo máximo do crawler (horas)
+        default: "0.75"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: crawler-fontes
+  cancel-in-progress: false
+
+env:
+  BRANCH: crawler/automatico
+  HORAS: ${{ inputs.horas || '0.75' }}
+
+jobs:
+  crawler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.x"
+
+      - name: Continuar da branch do crawler (ou criar a partir da main)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit -X theirs origin/main || { echo "::error::conflito ao trazer a main para $BRANCH; resolva à mão"; exit 1; }
+          else
+            git checkout -b "$BRANCH"
+          fi
+
+      - name: Rodar o crawler
+        run: python scripts/crawler.py --horas "$HORAS"
+
+      - name: O que faltou
+        if: always()
+        run: cat catalog/crawler/relatorio.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Validar e regenerar o catálogo
+        run: |
+          python scripts/catalog.py validar
+          python scripts/catalog.py mapa
+          python scripts/catalog.py exportar
+          node scripts/gerar-catalogo.mjs
+          python -m unittest discover -s tests
+
+      - name: Commit e PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add catalog/crawler catalogo.json lib/catalogo/dados.ts docs/CATALOGO_FONTES_SC.md
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "catalogo: achados do crawler ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git push origin "$BRANCH"
+          if [ -z "$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "Catálogo: achados do crawler" \
+              --body "Antes: o catálogo não tinha os links achados pelo crawler desde o último merge.
+          Depois: catalog/crawler/achados/<site>.json (só metadados) e catalogo.json regenerado.
+          Porquê: manter o catálogo em dia sem servidor pago; os achados ficam como não validados.
+
+          Revise uma amostra dos links antes do merge." \
+              || echo "::warning::não consegui abrir o PR; abra à mão a partir de $BRANCH"
+          fi

@@ -16,10 +16,17 @@ MCP_HTTP_PORT = "8787"
 MCP_CACHE_SIZE = "256"
 MCP_CACHE_TTL = "60000"
 
+# Portal (portal/montar.mjs). A raiz passa pelo Worker, que responde JSON a quem não é navegador; os
+# arquivos do portal são servidos direto e o que não for arquivo cai no Worker (API e MCP).
+[assets]
+directory = "./portal/dist"
+binding = "ASSETS"
+run_worker_first = ["/"]
+
 [build]
-command = "npm run build:worker"
+command = "npm run build:worker && npm run build:portal"
 cwd = "."
-watch_dir = "lib"
+watch_dir = ["lib", "portal/site", "portal/prompts", "catalog"]
 
 # Sem KV: cache e limite de pedidos ficam desligados. Para ligar, crie um namespace na sua conta e
 # declare os bindings MCP_CACHE e MCP_KV.

@@ -19,6 +19,7 @@
     "dev": "tsx lib/adapters/cli.ts",
     "build": "tsc && npm run build:apps",
     "build:worker": "tsc -p tsconfig.worker.json",
+    "build:portal": "node portal/montar.mjs",
     "start": "node build/lib/adapters/cli.js",
     "test": "vitest run",
     "test:watch": "vitest",

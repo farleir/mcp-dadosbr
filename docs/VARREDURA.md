@@ -16,7 +16,7 @@ Com 30 municípios por lote e 4 lotes por dia, SC (295 municípios) é coberto e
 2. **Portal:** o primeiro candidato que responde e continua num domínio `.gov.br` vira o portal.
 3. **Páginas:** visita até 25 páginas por município, do mesmo site, em ordem de pistas (transparência, dados abertos, planilha, relatório, orçamento...).
 4. **Arquivos:** links para csv, xls, xlsx, ods, json, xml, zip, shp e PDFs com cara de dado (relatório, balanço, RREO, RGF, LOA...) viram achados. Arquivos do próprio site recebem só `HEAD` (tamanho, data, tipo). Atos administrativos em PDF ficam de fora.
-5. **Saída:** o arquivo do município guarda o portal, as páginas visitadas (com ETag e Last-Modified) e até 400 achados. O pacote do MCP leva os 150 mais relevantes por município.
+5. **Saída:** o arquivo do município guarda o portal, as páginas visitadas (com ETag e Last-Modified) e até 400 achados. O `catalogo.json` leva os 150 mais relevantes por município; o Worker e a página, os 8 primeiros.
 
 ## Boas práticas
 

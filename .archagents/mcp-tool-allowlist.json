@@ -334,24 +334,101 @@
     },
     {
       "id": "MCP-TOOL-30",
-      "name": "catalogo_buscar",
+      "name": "buscar_catalogo",
       "risk_level": "low",
       "destructive": false,
       "requires_approval": false,
       "description": "Find where a public dataset is, in a bundled catalogue of sources.",
-      "rationale": "Read-only search over data bundled with the server; no network access.",
+      "rationale": "Read-only search over data bundled with the server; no network access; inputs validated by CATALOGO_SCHEMAS.strict().",
       "network_access": "none",
       "api_key_env": null
     },
     {
       "id": "MCP-TOOL-31",
-      "name": "catalogo_detalhar",
+      "name": "descrever_item",
       "risk_level": "low",
       "destructive": false,
       "requires_approval": false,
       "description": "Details of one bundled catalogue item.",
-      "rationale": "Read-only search over data bundled with the server; no network access.",
+      "rationale": "Read-only search over data bundled with the server; no network access; inputs validated by CATALOGO_SCHEMAS.strict().",
       "network_access": "none",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-32",
+      "name": "listar_fontes",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "List bundled catalogue sources by level and topic.",
+      "rationale": "Read-only search over data bundled with the server; no network access; inputs validated by CATALOGO_SCHEMAS.strict().",
+      "network_access": "none",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-33",
+      "name": "sugerir_cruzamentos",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "Suggest which bundled sources can be joined, and by which key.",
+      "rationale": "Read-only search over data bundled with the server; no network access; inputs validated by CATALOGO_SCHEMAS.strict().",
+      "network_access": "none",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-34",
+      "name": "resolver_municipio",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "Resolve a municipality to IBGE and SUS codes (bundled list, then IBGE API).",
+      "rationale": "Read-only HTTPS requests to hosts taken from the bundled catalogue (public CSV links and CKAN/IBGE/Transferegov APIs); IP addresses and internal names are refused, inputs validated by CATALOGO_SCHEMAS.strict().",
+      "network_access": "external-https",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-35",
+      "name": "buscar_teds",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "Sum federal decentralised credit agreements (TED) from the Transferegov API.",
+      "rationale": "Read-only HTTPS requests to hosts taken from the bundled catalogue (public CSV links and CKAN/IBGE/Transferegov APIs); IP addresses and internal names are refused, inputs validated by CATALOGO_SCHEMAS.strict().",
+      "network_access": "external-https",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-36",
+      "name": "buscar_ckan_ao_vivo",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "Live dataset search on the CKAN portals listed in the catalogue.",
+      "rationale": "Read-only HTTPS requests to hosts taken from the bundled catalogue (public CSV links and CKAN/IBGE/Transferegov APIs); IP addresses and internal names are refused, inputs validated by CATALOGO_SCHEMAS.strict().",
+      "network_access": "external-https",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-37",
+      "name": "descrever_dataset_ckan",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "Files of one dataset on a catalogued CKAN portal.",
+      "rationale": "Read-only HTTPS requests to hosts taken from the bundled catalogue (public CSV links and CKAN/IBGE/Transferegov APIs); IP addresses and internal names are refused, inputs validated by CATALOGO_SCHEMAS.strict().",
+      "network_access": "external-https",
+      "api_key_env": null
+    },
+    {
+      "id": "MCP-TOOL-38",
+      "name": "ler_amostra",
+      "risk_level": "low",
+      "destructive": false,
+      "requires_approval": false,
+      "description": "First rows of a catalogued CSV or CKAN resource.",
+      "rationale": "Read-only HTTPS requests to hosts taken from the bundled catalogue (public CSV links and CKAN/IBGE/Transferegov APIs); IP addresses and internal names are refused, inputs validated by CATALOGO_SCHEMAS.strict().",
+      "network_access": "external-https",
       "api_key_env": null
     }
   ]

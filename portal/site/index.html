@@ -1,0 +1,38 @@
+<div class="inicio">
+  <p class="etiqueta">MCP DadosBR · Ache dados públicos. Use com sua IA.</p>
+  <h1>Encontre dados públicos. Investigue com sua IA.</h1>
+  <p class="lead">Prompts e ferramentas para ajudar sua inteligência artificial a descobrir, consultar e analisar dados públicos com fontes verificáveis.</p>
+  <form class="busca" role="search" action="/catalogo/" method="get">
+    <label class="visivel-so-leitor" for="q">Sua pergunta</label>
+    <input id="q" name="q" type="search" required maxlength="300" autocomplete="off" placeholder="Faça sua pergunta: quanto Joinville gastou com saúde?">
+    <button type="submit" class="pill principal">Onde perguntar</button>
+  </form>
+  <div class="acoes centro">
+    <a class="pill principal" href="#prompts">Escolher um prompt</a>
+    <a class="pill" href="/catalogo/">Ver o catálogo</a>
+  </div>
+</div>
+
+<section aria-labelledby="t-como">
+  <h2 id="t-como">Como usar</h2>
+  <ol class="grade passos">
+    <li class="card"><h3>1. Escolha um prompt</h3><p>Pelo assunto ou pela tarefa que você tem.</p></li>
+    <li class="card"><h3>2. Copie e ajuste</h3><p>Troque o que está entre colchetes pela sua pergunta.</p></li>
+    <li class="card"><h3>3. Cole na sua IA</h3><p>ChatGPT, Gemini, Claude ou outra. Depois confira os links que ela citar.</p></li>
+  </ol>
+  <p class="nota">{{RECOMENDADO}}</p>
+  <p class="alerta">Copiar o prompt <strong>não conecta</strong> a IA a este catálogo. Ele funciona como roteiro de investigação com o que a sua IA já consegue fazer. Para ela usar as ferramentas do catálogo, é preciso <a href="/ia/">conectar o MCP</a>; enquanto este site estiver com acesso restrito, só o MCP instalado no seu computador funciona.</p>
+</section>
+
+<section id="prompts" aria-labelledby="t-prompts">
+  <h2 id="t-prompts">{{TOTAL_PROMPTS}} prompts prontos</h2>
+  <div class="filtros" id="categorias" role="group" aria-label="Filtrar prompts por categoria" hidden>
+    <button type="button" data-categoria="" aria-pressed="true">Todos</button>
+{{CATEGORIAS}}
+  </div>
+  <label class="procurar" hidden>Procurar nos prompts <input id="procurar" type="search" maxlength="100" autocomplete="off" placeholder="saúde, orçamento, município…"></label>
+  <p class="resumo" id="resumo" role="status"></p>
+  <div class="grade">
+{{PROMPTS}}
+  </div>
+</section>
