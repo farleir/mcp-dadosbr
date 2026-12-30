@@ -40,7 +40,7 @@ npm test
 
 ## 4. Publicar
 
-Com o Access já criado para o domínio: `npx wrangler deploy` (usa o `wrangler.toml`).
+O Cloudflare Workers Builds compila, roda os testes e publica em `mcp.ifsc.forum` a cada push no branch `feat/bases-sem-api` (configuração no `wrangler.toml`). Depois do merge, o gatilho passa para a `main`. O domínio só pode receber publicação com o aplicativo do Access criado.
 
 ## 5. Varredura de mais cidades (GitHub Actions)
 
