@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4206652",
+  "nome": "Guatambú",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.guatambu.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   },
+   {
+    "url": "https://guatambu.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T19:58:43+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4208500",
+  "nome": "Ituporanga",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.ituporanga.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://ituporanga.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T20:10:19+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
