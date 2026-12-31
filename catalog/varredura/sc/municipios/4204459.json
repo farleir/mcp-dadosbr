@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4204459",
+  "nome": "Coronel Martins",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.coronelmartins.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://coronelmartins.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T06:47:43+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
