@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4214904",
+  "nome": "Rio Fortuna",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.riofortuna.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   },
+   {
+    "url": "https://riofortuna.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-02T07:00:05+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

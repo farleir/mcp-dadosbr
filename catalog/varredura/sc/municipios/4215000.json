@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4215000",
+  "nome": "Rio Negrinho",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.rionegrinho.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   },
+   {
+    "url": "https://rionegrinho.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-02T07:00:45+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4213500",
+  "nome": "Porto Belo",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.portobelo.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://portobelo.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-02T06:54:17+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
