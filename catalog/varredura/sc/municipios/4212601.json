@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4212601",
+  "nome": "Peritiba",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.peritiba.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   },
+   {
+    "url": "https://peritiba.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-02T06:44:41+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

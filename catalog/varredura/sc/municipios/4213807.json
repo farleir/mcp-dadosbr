@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4213807",
+  "nome": "Praia Grande",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.praiagrande.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   },
+   {
+    "url": "https://praiagrande.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-02T06:55:21+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

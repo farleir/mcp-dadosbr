@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4213708",
+  "nome": "Pouso Redondo",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.pousoredondo.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://pousoredondo.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-02T06:54:59+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
