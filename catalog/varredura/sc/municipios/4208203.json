@@ -1,0 +1,29 @@
+{
+ "municipio": {
+  "codigo_ibge": "4208203",
+  "nome": "Itajaí",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": "https://itajai.sc.gov.br/",
+  "status": "ok",
+  "tentativas": [],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T20:10:08+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [
+  {
+   "url": "https://itajai.sc.gov.br/",
+   "visitada_em": "2026-12-31T20:10:08+00:00",
+   "status": 200,
+   "titulo": "Município de Itajaí",
+   "etag": "\"6b2400d2-ff7\"",
+   "modificado_em": "Thu, 17 Dec 2026 15:33:38 GMT",
+   "links_internos": []
+  }
+ ],
+ "achados": [],
+ "paginas_visitadas_nesta_execucao": 1,
+ "requisicoes": 103
+}

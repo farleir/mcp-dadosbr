@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4211603",
+  "nome": "Nova Veneza",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.novaveneza.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://novaveneza.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-01T20:03:15+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

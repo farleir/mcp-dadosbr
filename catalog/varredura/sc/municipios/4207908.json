@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4207908",
+  "nome": "Irineópolis",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.irineopolis.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   },
+   {
+    "url": "https://irineopolis.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T20:09:55+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

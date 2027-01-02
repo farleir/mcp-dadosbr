@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4205555",
+  "nome": "Frei Rogério",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.freirogerio.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   },
+   {
+    "url": "https://freirogerio.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T06:58:40+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

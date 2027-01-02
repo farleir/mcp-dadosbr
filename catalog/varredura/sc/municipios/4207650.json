@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4207650",
+  "nome": "Iporã do Oeste",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.iporadooeste.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   },
+   {
+    "url": "https://iporadooeste.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T20:06:28+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

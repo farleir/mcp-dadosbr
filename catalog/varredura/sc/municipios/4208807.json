@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4208807",
+  "nome": "Jaguaruna",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.jaguaruna.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   },
+   {
+    "url": "https://jaguaruna.sc.gov.br/",
+    "resultado": "robots_bloqueia_ou_sem_robots_legivel"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-01T07:13:16+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

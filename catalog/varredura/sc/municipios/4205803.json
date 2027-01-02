@@ -1,0 +1,29 @@
+{
+ "municipio": {
+  "codigo_ibge": "4205803",
+  "nome": "Garuva",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": "https://www.garuva.sc.gov.br/",
+  "status": "ok",
+  "tentativas": [],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T07:00:06+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [
+  {
+   "url": "https://www.garuva.sc.gov.br/",
+   "visitada_em": "2026-12-31T07:00:06+00:00",
+   "status": 200,
+   "titulo": "Portal do Cidadão - MUNICIPIO DE GARUVA/SC",
+   "etag": null,
+   "modificado_em": null,
+   "links_internos": []
+  }
+ ],
+ "achados": [],
+ "paginas_visitadas_nesta_execucao": 1,
+ "requisicoes": 97
+}

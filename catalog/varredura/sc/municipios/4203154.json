@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4203154",
+  "nome": "Calmon",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.calmon.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://calmon.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T23:50:34+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

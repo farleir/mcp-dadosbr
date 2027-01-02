@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4203402",
+  "nome": "Campo Belo do Sul",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.campobelodosul.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://campobelodosul.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-30T23:53:40+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

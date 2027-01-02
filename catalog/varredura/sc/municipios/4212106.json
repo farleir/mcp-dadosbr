@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4212106",
+  "nome": "Palmitos",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.palmitos.sc.gov.br/",
+    "resultado": "http 403"
+   },
+   {
+    "url": "https://palmitos.sc.gov.br/",
+    "resultado": "http 403"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2027-01-01T20:06:10+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}

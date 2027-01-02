@@ -1,0 +1,34 @@
+{
+ "municipio": {
+  "codigo_ibge": "4207502",
+  "nome": "Indaial",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": "https://indaial.sc.gov.br/",
+  "status": "ok",
+  "tentativas": [
+   {
+    "url": "https://www.indaial.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T20:04:40+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [
+  {
+   "url": "https://indaial.sc.gov.br/",
+   "visitada_em": "2026-12-31T20:04:40+00:00",
+   "status": 200,
+   "titulo": "Portal do Cidadão - MUNICIPIO DE INDAIAL/SC",
+   "etag": null,
+   "modificado_em": null,
+   "links_internos": []
+  }
+ ],
+ "achados": [],
+ "paginas_visitadas_nesta_execucao": 1,
+ "requisicoes": 75
+}

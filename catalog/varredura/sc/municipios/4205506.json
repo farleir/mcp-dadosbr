@@ -1,0 +1,26 @@
+{
+ "municipio": {
+  "codigo_ibge": "4205506",
+  "nome": "Fraiburgo",
+  "uf": "SC"
+ },
+ "portal": {
+  "url": null,
+  "status": "nao_encontrado",
+  "tentativas": [
+   {
+    "url": "https://www.fraiburgo.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   },
+   {
+    "url": "https://fraiburgo.sc.gov.br/",
+    "resultado": "saiu_de_gov_br"
+   }
+  ],
+  "origem": "padrao_de_dominio"
+ },
+ "varrido_em": "2026-12-31T06:58:31+00:00",
+ "coletor": "varrer_portais.py 0.1",
+ "paginas": [],
+ "achados": []
+}
